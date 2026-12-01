@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T06:01:31.719Z",
-  "total": 24,
+  "updated_at": "2026-12-01T06:15:58.845Z",
+  "total": 26,
   "entities": [
     {
       "id": "btc",
@@ -9,6 +9,13 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
+      "count": 30
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "type": "topic",
+      "icon": "",
       "count": 29
     },
     {
@@ -16,14 +23,14 @@
       "name": "Crypto",
       "type": "topic",
       "icon": "",
-      "count": 28
+      "count": 29
     },
     {
-      "id": "ai",
-      "name": "AI",
+      "id": "regulation",
+      "name": "Regulation",
       "type": "topic",
       "icon": "",
-      "count": 28
+      "count": 10
     },
     {
       "id": "anthropic",
@@ -35,11 +42,11 @@
       "count": 10
     },
     {
-      "id": "regulation",
-      "name": "Regulation",
+      "id": "blockchain",
+      "name": "Blockchain",
       "type": "topic",
       "icon": "",
-      "count": 9
+      "count": 8
     },
     {
       "id": "nvda",
@@ -48,13 +55,6 @@
       "type": "company",
       "path": "tickers/nvda.json",
       "icon": "https://logo.clearbit.com/nvidia.com",
-      "count": 8
-    },
-    {
-      "id": "blockchain",
-      "name": "Blockchain",
-      "type": "topic",
-      "icon": "",
       "count": 8
     },
     {
@@ -124,6 +124,20 @@
       "type": "topic",
       "icon": "",
       "count": 2
+    },
+    {
+      "id": "defi",
+      "name": "DeFi",
+      "type": "topic",
+      "icon": "",
+      "count": 1
+    },
+    {
+      "id": "web3",
+      "name": "Web3",
+      "type": "topic",
+      "icon": "",
+      "count": 1
     },
     {
       "id": "mining",

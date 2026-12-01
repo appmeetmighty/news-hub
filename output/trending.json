@@ -1,15 +1,29 @@
 {
-  "updated_at": "2026-12-01T11:31:14.141Z",
+  "updated_at": "2026-12-01T11:45:59.573Z",
   "articles": {
-    "generated_at": "2026-12-01T11:31:14.141Z",
+    "generated_at": "2026-12-01T11:45:59.573Z",
     "topics": [
       {
         "id": "btc",
         "name": "Bitcoin",
         "type": "crypto",
         "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-        "count": 32,
+        "count": 33,
         "articles": [
+          {
+            "id": "10d97c0210de593f4f5fb44683cc0d3b",
+            "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+            "image": "",
+            "source": {
+              "id": "coindesk",
+              "name": "CoinDesk",
+              "website": "https://www.coindesk.com",
+              "icon": "https://logo.clearbit.com/coindesk.com"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-01T11:43:15.000Z",
+            "path": "articles/10d97c0210de593f4f5fb44683cc0d3b.json"
+          },
           {
             "id": "d179ccb3e85cbd306690d804ebb62d6f",
             "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
@@ -135,20 +149,6 @@
             "category": "crypto",
             "published_at": "2026-11-30T22:37:43.000Z",
             "path": "articles/28ceef588961030f3d2fa8674628e424.json"
-          },
-          {
-            "id": "bcf8d32e9f3cd4cb386f14e14aa734d5",
-            "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-            "image": "",
-            "source": {
-              "id": "coindesk",
-              "name": "CoinDesk",
-              "website": "https://www.coindesk.com",
-              "icon": "https://logo.clearbit.com/coindesk.com"
-            },
-            "category": "crypto",
-            "published_at": "2026-11-30T20:38:01.000Z",
-            "path": "articles/bcf8d32e9f3cd4cb386f14e14aa734d5.json"
           }
         ]
       },
@@ -157,7 +157,7 @@
         "name": "AI",
         "type": "topic",
         "icon": "",
-        "count": 30,
+        "count": 29,
         "articles": [
           {
             "id": "a53edb8449994dbf4aa8402d9f24af05",
@@ -306,7 +306,7 @@
         "name": "Crypto",
         "type": "topic",
         "icon": "",
-        "count": 28,
+        "count": 27,
         "articles": [
           {
             "id": "e3ca20449d02e48e21c5599f420bc7b6",
@@ -1223,6 +1223,43 @@
         ]
       },
       {
+        "id": "etf",
+        "name": "ETF",
+        "type": "topic",
+        "icon": "",
+        "count": 2,
+        "articles": [
+          {
+            "id": "10d97c0210de593f4f5fb44683cc0d3b",
+            "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+            "image": "",
+            "source": {
+              "id": "coindesk",
+              "name": "CoinDesk",
+              "website": "https://www.coindesk.com",
+              "icon": "https://logo.clearbit.com/coindesk.com"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-01T11:43:15.000Z",
+            "path": "articles/10d97c0210de593f4f5fb44683cc0d3b.json"
+          },
+          {
+            "id": "58043974e4081a012b74369bb1a11c4e",
+            "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+            "image": "",
+            "source": {
+              "id": "coindesk",
+              "name": "CoinDesk",
+              "website": "https://www.coindesk.com",
+              "icon": "https://logo.clearbit.com/coindesk.com"
+            },
+            "category": "crypto",
+            "published_at": "2026-11-30T15:25:16.000Z",
+            "path": "articles/58043974e4081a012b74369bb1a11c4e.json"
+          }
+        ]
+      },
+      {
         "id": "mining",
         "name": "Mining",
         "type": "topic",
@@ -1551,29 +1588,6 @@
             "category": "stocks",
             "published_at": "2026-11-30T20:13:09.000Z",
             "path": "articles/8d0886e28ddd66bb402a3cf819bd9d53.json"
-          }
-        ]
-      },
-      {
-        "id": "etf",
-        "name": "ETF",
-        "type": "topic",
-        "icon": "",
-        "count": 1,
-        "articles": [
-          {
-            "id": "58043974e4081a012b74369bb1a11c4e",
-            "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-            "image": "",
-            "source": {
-              "id": "coindesk",
-              "name": "CoinDesk",
-              "website": "https://www.coindesk.com",
-              "icon": "https://logo.clearbit.com/coindesk.com"
-            },
-            "category": "crypto",
-            "published_at": "2026-11-30T15:25:16.000Z",
-            "path": "articles/58043974e4081a012b74369bb1a11c4e.json"
           }
         ]
       },

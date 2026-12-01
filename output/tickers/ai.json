@@ -1,10 +1,126 @@
 {
-  "updated_at": "2026-12-01T18:15:55.690Z",
+  "updated_at": "2026-12-01T18:31:16.359Z",
   "id": "ai",
   "name": "AI",
   "type": "topic",
-  "total": 31,
+  "total": 32,
   "articles": [
+    {
+      "id": "56672a8b7580ab258a6208976974544e",
+      "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+      "description": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+      "reading_time_minutes": 1,
+      "breaking_score": 40,
+      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-01T18:23:26.000Z",
+      "related": [
+        {
+          "id": "bc09b5958e8c2b11c52acc66bc5d1d72",
+          "title": "Nvidia develops GPU system for space that will launch next year with SpaceX ",
+          "image": "https://image.cnbcfm.com/api/v1/image/108369873-17907160632026-09-29t210354z_2006332199_rc28tnaciom1_rtrmadp_0_usa-ai-whitehouse.jpeg?v=1795450583&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-01T13:12:22.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/bc09b5958e8c2b11c52acc66bc5d1d72.json"
+        },
+        {
+          "id": "f1c3403c8b7b6f6701966e4a4c523c3d",
+          "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+          "image": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-01T18:21:16.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f1c3403c8b7b6f6701966e4a4c523c3d.json"
+        },
+        {
+          "id": "22f67b3bfd6e69afd8dc9276b15e1730",
+          "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+          "image": "https://image.cnbcfm.com/api/v1/image/108522628-1793842915678-gettyimages-2276184284-aw1a5970_r6lydbm8.jpeg?v=1793842950&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-01T09:32:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/22f67b3bfd6e69afd8dc9276b15e1730.json"
+        },
+        {
+          "id": "c16afa09e30c4c29bdf9fd30cb0b908e",
+          "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/nvidia-logo-decrypt-style-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T18:06:51.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/c16afa09e30c4c29bdf9fd30cb0b908e.json"
+        },
+        {
+          "id": "9adc68f4b0cd9c5748d2a1b8c2eec0d0",
+          "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T17:19:37.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9adc68f4b0cd9c5748d2a1b8c2eec0d0.json"
+        }
+      ],
+      "path": "articles/56672a8b7580ab258a6208976974544e.json"
+    },
     {
       "id": "c16afa09e30c4c29bdf9fd30cb0b908e",
       "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
@@ -171,9 +287,9 @@
           "path": "articles/02f4f6c479c6fe69c78fb3dfd6293316.json"
         },
         {
-          "id": "8f16b93894028568caa6ce21ecd368cd",
-          "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
-          "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1783348294&w=1920&h=1080",
+          "id": "56672a8b7580ab258a6208976974544e",
+          "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+          "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -181,10 +297,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T18:00:14.000Z",
+          "published_at": "2026-12-01T18:23:26.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/8f16b93894028568caa6ce21ecd368cd.json"
+          "breaking_score": 40,
+          "path": "articles/56672a8b7580ab258a6208976974544e.json"
         },
         {
           "id": "f1c3403c8b7b6f6701966e4a4c523c3d",
@@ -197,15 +313,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:59:39.000Z",
+          "published_at": "2026-12-01T18:21:16.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f1c3403c8b7b6f6701966e4a4c523c3d.json"
         },
         {
-          "id": "2ec6549dbcc42723ae3e658941c5404d",
-          "title": "Meta is testing whether AI agents can sell hardware",
-          "image": "https://image.cnbcfm.com/api/v1/image/108438649-17925244782026-09-24t001014z_1035213067_rc2cpna0vcag_rtrmadp_0_meta-platforms-conference.jpeg?v=1792524628&w=1920&h=1080",
+          "id": "1f0cb66268d00f2e9a74d2a7d9245b78",
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -213,15 +329,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:42:22.000Z",
+          "published_at": "2026-12-01T18:16:10.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/2ec6549dbcc42723ae3e658941c5404d.json"
+          "path": "articles/1f0cb66268d00f2e9a74d2a7d9245b78.json"
         },
         {
-          "id": "bfd0e42e25ae1ce9a75df8709ea39d7e",
-          "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-          "image": "https://image.cnbcfm.com/api/v1/image/108205932-1759257459835-gettyimages-2235428958-SPORTS_BETTING_APPS.jpeg?v=1796141442&w=1920&h=1080",
+          "id": "8f16b93894028568caa6ce21ecd368cd",
+          "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+          "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1796149518&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -229,10 +345,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:09:44.000Z",
+          "published_at": "2026-12-01T18:00:14.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/bfd0e42e25ae1ce9a75df8709ea39d7e.json"
+          "path": "articles/8f16b93894028568caa6ce21ecd368cd.json"
         }
       ],
       "path": "articles/60edb4a9b77abaeece9e5fce0776fd5d.json"
@@ -287,9 +403,9 @@
           "path": "articles/06f214016ac57ce7e034394884d47fdf.json"
         },
         {
-          "id": "8f16b93894028568caa6ce21ecd368cd",
-          "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
-          "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1783348294&w=1920&h=1080",
+          "id": "56672a8b7580ab258a6208976974544e",
+          "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+          "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -297,10 +413,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T18:00:14.000Z",
+          "published_at": "2026-12-01T18:23:26.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/8f16b93894028568caa6ce21ecd368cd.json"
+          "breaking_score": 40,
+          "path": "articles/56672a8b7580ab258a6208976974544e.json"
         },
         {
           "id": "f1c3403c8b7b6f6701966e4a4c523c3d",
@@ -313,15 +429,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:59:39.000Z",
+          "published_at": "2026-12-01T18:21:16.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f1c3403c8b7b6f6701966e4a4c523c3d.json"
         },
         {
-          "id": "60edb4a9b77abaeece9e5fce0776fd5d",
-          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-          "image": "https://image.cnbcfm.com/api/v1/image/108561109-1796079232281-gettyimages-2249060109-776419988_09.jpeg?v=1796079299&w=1920&h=1080",
+          "id": "1f0cb66268d00f2e9a74d2a7d9245b78",
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -329,15 +445,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:45:01.000Z",
+          "published_at": "2026-12-01T18:16:10.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/60edb4a9b77abaeece9e5fce0776fd5d.json"
+          "path": "articles/1f0cb66268d00f2e9a74d2a7d9245b78.json"
         },
         {
-          "id": "bfd0e42e25ae1ce9a75df8709ea39d7e",
-          "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-          "image": "https://image.cnbcfm.com/api/v1/image/108205932-1759257459835-gettyimages-2235428958-SPORTS_BETTING_APPS.jpeg?v=1796141442&w=1920&h=1080",
+          "id": "8f16b93894028568caa6ce21ecd368cd",
+          "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+          "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1796149518&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -345,10 +461,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:09:44.000Z",
+          "published_at": "2026-12-01T18:00:14.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/bfd0e42e25ae1ce9a75df8709ea39d7e.json"
+          "path": "articles/8f16b93894028568caa6ce21ecd368cd.json"
         }
       ],
       "path": "articles/2ec6549dbcc42723ae3e658941c5404d.json"
@@ -535,9 +651,9 @@
           "path": "articles/49e5bc398d793c91eee625ff1f56cff7.json"
         },
         {
-          "id": "8f16b93894028568caa6ce21ecd368cd",
-          "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
-          "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1783348294&w=1920&h=1080",
+          "id": "56672a8b7580ab258a6208976974544e",
+          "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+          "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -545,10 +661,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T18:00:14.000Z",
+          "published_at": "2026-12-01T18:23:26.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/8f16b93894028568caa6ce21ecd368cd.json"
+          "breaking_score": 40,
+          "path": "articles/56672a8b7580ab258a6208976974544e.json"
         },
         {
           "id": "f1c3403c8b7b6f6701966e4a4c523c3d",
@@ -561,15 +677,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:59:39.000Z",
+          "published_at": "2026-12-01T18:21:16.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f1c3403c8b7b6f6701966e4a4c523c3d.json"
         },
         {
-          "id": "60edb4a9b77abaeece9e5fce0776fd5d",
-          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-          "image": "https://image.cnbcfm.com/api/v1/image/108561109-1796079232281-gettyimages-2249060109-776419988_09.jpeg?v=1796079299&w=1920&h=1080",
+          "id": "1f0cb66268d00f2e9a74d2a7d9245b78",
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -577,10 +693,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:45:01.000Z",
+          "published_at": "2026-12-01T18:16:10.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/60edb4a9b77abaeece9e5fce0776fd5d.json"
+          "path": "articles/1f0cb66268d00f2e9a74d2a7d9245b78.json"
         }
       ],
       "path": "articles/89ce3c9d0ac164452ea0155caddaa5b6.json"
@@ -611,6 +727,22 @@
       "published_at": "2026-12-01T16:45:23.000Z",
       "related": [
         {
+          "id": "56672a8b7580ab258a6208976974544e",
+          "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+          "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-01T18:23:26.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 40,
+          "path": "articles/56672a8b7580ab258a6208976974544e.json"
+        },
+        {
           "id": "f1c3403c8b7b6f6701966e4a4c523c3d",
           "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
           "image": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
@@ -621,7 +753,7 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:59:39.000Z",
+          "published_at": "2026-12-01T18:21:16.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f1c3403c8b7b6f6701966e4a4c523c3d.json"
@@ -643,9 +775,25 @@
           "path": "articles/06c78a5c7bedcd0ad4e24f8319e8a60c.json"
         },
         {
+          "id": "1f0cb66268d00f2e9a74d2a7d9245b78",
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-01T18:16:10.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/1f0cb66268d00f2e9a74d2a7d9245b78.json"
+        },
+        {
           "id": "8f16b93894028568caa6ce21ecd368cd",
           "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
-          "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1783348294&w=1920&h=1080",
+          "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1796149518&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -657,38 +805,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/8f16b93894028568caa6ce21ecd368cd.json"
-        },
-        {
-          "id": "60edb4a9b77abaeece9e5fce0776fd5d",
-          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-          "image": "https://image.cnbcfm.com/api/v1/image/108561109-1796079232281-gettyimages-2249060109-776419988_09.jpeg?v=1796079299&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-01T17:45:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/60edb4a9b77abaeece9e5fce0776fd5d.json"
-        },
-        {
-          "id": "2ec6549dbcc42723ae3e658941c5404d",
-          "title": "Meta is testing whether AI agents can sell hardware",
-          "image": "https://image.cnbcfm.com/api/v1/image/108438649-17925244782026-09-24t001014z_1035213067_rc2cpna0vcag_rtrmadp_0_meta-platforms-conference.jpeg?v=1792524628&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-01T17:42:22.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/2ec6549dbcc42723ae3e658941c5404d.json"
         }
       ],
       "path": "articles/d7d5920b7b41a9fa3d62b57dbe3207ef.json"
@@ -1441,9 +1557,25 @@
       "published_at": "2026-12-01T11:53:11.000Z",
       "related": [
         {
+          "id": "1f0cb66268d00f2e9a74d2a7d9245b78",
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-01T18:16:10.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/1f0cb66268d00f2e9a74d2a7d9245b78.json"
+        },
+        {
           "id": "8f16b93894028568caa6ce21ecd368cd",
           "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
-          "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1783348294&w=1920&h=1080",
+          "image": "https://image.cnbcfm.com/api/v1/image/108330858-1783348267692-gettyimages-2284334499-AFP_B9DX2YZ.jpeg?v=1796149518&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -1455,22 +1587,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/8f16b93894028568caa6ce21ecd368cd.json"
-        },
-        {
-          "id": "1f0cb66268d00f2e9a74d2a7d9245b78",
-          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-          "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-01T16:57:54.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/1f0cb66268d00f2e9a74d2a7d9245b78.json"
         },
         {
           "id": "e2595dc9f03716338bcc812791b0048b",
@@ -1489,6 +1605,22 @@
           "path": "articles/e2595dc9f03716338bcc812791b0048b.json"
         },
         {
+          "id": "56672a8b7580ab258a6208976974544e",
+          "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+          "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-01T18:23:26.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 40,
+          "path": "articles/56672a8b7580ab258a6208976974544e.json"
+        },
+        {
           "id": "f1c3403c8b7b6f6701966e4a4c523c3d",
           "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
           "image": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
@@ -1499,26 +1631,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:59:39.000Z",
+          "published_at": "2026-12-01T18:21:16.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f1c3403c8b7b6f6701966e4a4c523c3d.json"
-        },
-        {
-          "id": "60edb4a9b77abaeece9e5fce0776fd5d",
-          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-          "image": "https://image.cnbcfm.com/api/v1/image/108561109-1796079232281-gettyimages-2249060109-776419988_09.jpeg?v=1796079299&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-01T17:45:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/60edb4a9b77abaeece9e5fce0776fd5d.json"
         }
       ],
       "path": "articles/690780e24628fe2dc754982ffa8744d8.json"
@@ -1811,10 +1927,26 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T17:59:39.000Z",
+          "published_at": "2026-12-01T18:21:16.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f1c3403c8b7b6f6701966e4a4c523c3d.json"
+        },
+        {
+          "id": "56672a8b7580ab258a6208976974544e",
+          "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+          "image": "https://image.cnbcfm.com/api/v1/image/108526738-1793896871976-gettyimages-2299540672-TECHCRUNCH_DISRUPT.jpeg?v=1793896900&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-01T18:23:26.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 40,
+          "path": "articles/56672a8b7580ab258a6208976974544e.json"
         },
         {
           "id": "bc09b5958e8c2b11c52acc66bc5d1d72",
@@ -1863,22 +1995,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/9adc68f4b0cd9c5748d2a1b8c2eec0d0.json"
-        },
-        {
-          "id": "17cd7c70e316049d56abd0fb4b9b43ef",
-          "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-01T15:38:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/17cd7c70e316049d56abd0fb4b9b43ef.json"
         }
       ],
       "path": "articles/22f67b3bfd6e69afd8dc9276b15e1730.json"

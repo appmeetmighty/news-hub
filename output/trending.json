@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T21:01:24.200Z",
+  "updated_at": "2026-12-01T21:15:55.422Z",
   "articles": {
-    "generated_at": "2026-12-01T21:01:24.200Z",
+    "generated_at": "2026-12-01T21:15:55.422Z",
     "topics": [
       {
         "id": "btc",
@@ -157,8 +157,22 @@
         "name": "AI",
         "type": "topic",
         "icon": "",
-        "count": 29,
+        "count": 30,
         "articles": [
+          {
+            "id": "44e800016fb2265f908aa36dbd1fe874",
+            "title": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
+            "image": "https://image.cnbcfm.com/api/v1/image/108026679-1724864737408-gettyimages-1239761005-OKTA_MCKINNON.jpeg?v=1724864772&w=1920&h=1080",
+            "source": {
+              "id": "cnbc",
+              "name": "CNBC",
+              "website": "https://www.cnbc.com",
+              "icon": "https://logo.clearbit.com/cnbc.com"
+            },
+            "category": "stocks",
+            "published_at": "2026-12-01T21:09:31.000Z",
+            "path": "articles/44e800016fb2265f908aa36dbd1fe874.json"
+          },
           {
             "id": "169bf5af79ffc7a138cdc5177fa0898e",
             "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
@@ -284,20 +298,6 @@
             "category": "crypto",
             "published_at": "2026-12-01T13:53:35.000Z",
             "path": "articles/f45543e0f076f9147a97580724136399.json"
-          },
-          {
-            "id": "f947f2b7dd9e7e1e0b895dec7334a8f1",
-            "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-            "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6QG003R8ZCE5QP9PXM52EXH/cryptography.jpg",
-            "source": {
-              "id": "cointelegraph",
-              "name": "Cointelegraph",
-              "website": "https://cointelegraph.com",
-              "icon": "https://logo.clearbit.com/cointelegraph.com"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-01T13:30:00.000Z",
-            "path": "articles/f947f2b7dd9e7e1e0b895dec7334a8f1.json"
           }
         ]
       },
@@ -1376,43 +1376,6 @@
         ]
       },
       {
-        "id": "aapl",
-        "name": "Apple",
-        "type": "company",
-        "icon": "https://logo.clearbit.com/apple.com",
-        "count": 2,
-        "articles": [
-          {
-            "id": "d7c95980f5203db6ce99af1b687bf5d3",
-            "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-            "image": "https://image.cnbcfm.com/api/v1/image/108561266-1796109369291-gettyimages-2290416457-INDIA_TATA.jpeg?v=1796109396&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-01T08:33:20.000Z",
-            "path": "articles/d7c95980f5203db6ce99af1b687bf5d3.json"
-          },
-          {
-            "id": "286dd44ca7683ed2c9717caf11bccbe4",
-            "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/Open-AI-decrypt-style-01-gID_7.png@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-11-27T21:46:03.000Z",
-            "path": "articles/286dd44ca7683ed2c9717caf11bccbe4.json"
-          }
-        ]
-      },
-      {
         "id": "amzn",
         "name": "Amazon",
         "type": "company",
@@ -1616,6 +1579,29 @@
             "category": "crypto",
             "published_at": "2026-11-29T16:01:02.000Z",
             "path": "articles/06f214016ac57ce7e034394884d47fdf.json"
+          }
+        ]
+      },
+      {
+        "id": "aapl",
+        "name": "Apple",
+        "type": "company",
+        "icon": "https://logo.clearbit.com/apple.com",
+        "count": 1,
+        "articles": [
+          {
+            "id": "286dd44ca7683ed2c9717caf11bccbe4",
+            "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
+            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/Open-AI-decrypt-style-01-gID_7.png@png",
+            "source": {
+              "id": "decrypt",
+              "name": "Decrypt",
+              "website": "https://decrypt.co",
+              "icon": "https://logo.clearbit.com/decrypt.co"
+            },
+            "category": "crypto",
+            "published_at": "2026-11-27T21:46:03.000Z",
+            "path": "articles/286dd44ca7683ed2c9717caf11bccbe4.json"
           }
         ]
       }

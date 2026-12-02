@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T04:16:06.560Z",
+  "updated_at": "2026-12-02T04:31:12.452Z",
   "id": "mstr",
   "symbol": "MSTR",
   "name": "Strategy",
   "type": "company",
-  "total": 2,
+  "total": 3,
   "articles": [
     {
       "id": "4673c1071fc89cf0cba1860a3b984179",
@@ -47,6 +47,22 @@
       ],
       "published_at": "2026-12-01T12:51:11.000Z",
       "related": [
+        {
+          "id": "31867788241413e8e44407fd9fbcf333",
+          "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/michael-saylor-microstrategy-youtube-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-11-30T13:37:59.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/31867788241413e8e44407fd9fbcf333.json"
+        },
         {
           "id": "6c1572d7cb4716f21a6eaa9f540a3167",
           "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
@@ -110,10 +126,64 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/10d97c0210de593f4f5fb44683cc0d3b.json"
+        }
+      ],
+      "path": "articles/4673c1071fc89cf0cba1860a3b984179.json"
+    },
+    {
+      "id": "31867788241413e8e44407fd9fbcf333",
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "description": "MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/michael-saylor-microstrategy-youtube-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
         },
         {
-          "id": "f9259523243dd7406677b2da564430ca",
-          "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+          "id": "mstr",
+          "symbol": "MSTR",
+          "name": "Strategy",
+          "type": "company",
+          "path": "tickers/mstr.json",
+          "icon": "https://logo.clearbit.com/strategy.com"
+        }
+      ],
+      "published_at": "2026-11-30T13:37:59.000Z",
+      "related": [
+        {
+          "id": "6c1572d7cb4716f21a6eaa9f540a3167",
+          "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3V0V4DAMBZA0R7RFXS3ES6D/hi-why-low-latency-is-important-for-cryptocurrency-exchanges-explained-strategy.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-11-30T13:21:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/6c1572d7cb4716f21a6eaa9f540a3167.json"
+        },
+        {
+          "id": "4673c1071fc89cf0cba1860a3b984179",
+          "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -122,13 +192,61 @@
             "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-01T06:35:42.000Z",
+          "published_at": "2026-12-01T12:51:11.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/4673c1071fc89cf0cba1860a3b984179.json"
+        },
+        {
+          "id": "22d742b435c27077b62a2a39e746dd01",
+          "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T14:01:03.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/f9259523243dd7406677b2da564430ca.json"
+          "path": "articles/22d742b435c27077b62a2a39e746dd01.json"
+        },
+        {
+          "id": "b82621d9d4d9f68bda44980f13ef1484",
+          "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T11:50:50.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b82621d9d4d9f68bda44980f13ef1484.json"
+        },
+        {
+          "id": "4d4183415459626092ee4c39ff4a04bf",
+          "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-pixel-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-11-30T23:26:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4d4183415459626092ee4c39ff4a04bf.json"
         }
       ],
-      "path": "articles/4673c1071fc89cf0cba1860a3b984179.json"
+      "path": "articles/31867788241413e8e44407fd9fbcf333.json"
     },
     {
       "id": "6c1572d7cb4716f21a6eaa9f540a3167",
@@ -165,6 +283,22 @@
       ],
       "published_at": "2026-11-30T13:21:58.000Z",
       "related": [
+        {
+          "id": "31867788241413e8e44407fd9fbcf333",
+          "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/michael-saylor-microstrategy-youtube-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-11-30T13:37:59.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/31867788241413e8e44407fd9fbcf333.json"
+        },
         {
           "id": "4673c1071fc89cf0cba1860a3b984179",
           "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
@@ -228,22 +362,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/d179ccb3e85cbd306690d804ebb62d6f.json"
-        },
-        {
-          "id": "3980a5a490d835cf54f611ebb7765279",
-          "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8R7Y5ZD9RP8333SM9FACCPR/11111111-1.png",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-01T08:49:40.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/3980a5a490d835cf54f611ebb7765279.json"
         }
       ],
       "path": "articles/6c1572d7cb4716f21a6eaa9f540a3167.json"

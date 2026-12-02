@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02T03:46:05.560Z",
+  "updated_at": "2026-12-02T04:01:21.838Z",
   "id": "mining",
   "name": "Mining",
   "type": "topic",
-  "total": 3,
+  "total": 4,
   "articles": [
     {
       "id": "ac70c996dce18997818866de88762f7a",
@@ -63,6 +63,22 @@
           "path": "articles/f4aa40055bf9f6eaee4881311a65a633.json"
         },
         {
+          "id": "7ad8cce0385f6ba2cda02a134e9ca724",
+          "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T10:28:51.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7ad8cce0385f6ba2cda02a134e9ca724.json"
+        },
+        {
           "id": "5eed9d6405f50d0788694e5d1b69c16f",
           "title": "Core Scientific secures $1.125B loan for AI data center expansion",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA13K80D33H5HK6YVS85ZC/hi-what-nyse-exploring-on-chain-systems-means-for-financial-markets.jpg",
@@ -93,22 +109,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/9250e4fb4ddd6594d893eba4e43b1eec.json"
-        },
-        {
-          "id": "630637ed202aae1e05040cfbafc2fbef",
-          "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-01T23:23:33.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/630637ed202aae1e05040cfbafc2fbef.json"
         }
       ],
       "path": "articles/ac70c996dce18997818866de88762f7a.json"
@@ -150,6 +150,22 @@
       ],
       "published_at": "2026-12-01T14:05:47.000Z",
       "related": [
+        {
+          "id": "7ad8cce0385f6ba2cda02a134e9ca724",
+          "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T10:28:51.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7ad8cce0385f6ba2cda02a134e9ca724.json"
+        },
         {
           "id": "8c9d75611e86860e5d61cf1ef43a6020",
           "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
@@ -213,10 +229,50 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/1b6ddc7b166b1545a23a9ad1b390a622.json"
+        }
+      ],
+      "path": "articles/f4aa40055bf9f6eaee4881311a65a633.json"
+    },
+    {
+      "id": "7ad8cce0385f6ba2cda02a134e9ca724",
+      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+      "description": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
         },
         {
-          "id": "e3ca20449d02e48e21c5599f420bc7b6",
-          "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "mining",
+          "name": "Mining",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-01T10:28:51.000Z",
+      "related": [
+        {
+          "id": "f4aa40055bf9f6eaee4881311a65a633",
+          "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -225,13 +281,77 @@
             "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-01T10:46:47.000Z",
+          "published_at": "2026-12-01T14:05:47.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/e3ca20449d02e48e21c5599f420bc7b6.json"
+          "path": "articles/f4aa40055bf9f6eaee4881311a65a633.json"
+        },
+        {
+          "id": "ac70c996dce18997818866de88762f7a",
+          "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T19:26:48.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/ac70c996dce18997818866de88762f7a.json"
+        },
+        {
+          "id": "8c9d75611e86860e5d61cf1ef43a6020",
+          "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T05:41:39.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c9d75611e86860e5d61cf1ef43a6020.json"
+        },
+        {
+          "id": "e80fee3778f53299fc45de5c9349d5b0",
+          "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T13:21:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/e80fee3778f53299fc45de5c9349d5b0.json"
+        },
+        {
+          "id": "12a462e240df696c6d581ff81445b744",
+          "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-11-30T16:36:27.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/12a462e240df696c6d581ff81445b744.json"
         }
       ],
-      "path": "articles/f4aa40055bf9f6eaee4881311a65a633.json"
+      "path": "articles/7ad8cce0385f6ba2cda02a134e9ca724.json"
     },
     {
       "id": "8c9d75611e86860e5d61cf1ef43a6020",
@@ -291,6 +411,22 @@
           "path": "articles/f4aa40055bf9f6eaee4881311a65a633.json"
         },
         {
+          "id": "7ad8cce0385f6ba2cda02a134e9ca724",
+          "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T10:28:51.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7ad8cce0385f6ba2cda02a134e9ca724.json"
+        },
+        {
           "id": "e3ca20449d02e48e21c5599f420bc7b6",
           "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
           "image": "",
@@ -321,22 +457,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f9259523243dd7406677b2da564430ca.json"
-        },
-        {
-          "id": "9250e4fb4ddd6594d893eba4e43b1eec",
-          "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8T632W74DJM1ZHC9JVWEEKZ/hi-will-ai-talent-marketplaces-replace-traditional-employment-models2.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-02T01:42:59.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/9250e4fb4ddd6594d893eba4e43b1eec.json"
         }
       ],
       "path": "articles/8c9d75611e86860e5d61cf1ef43a6020.json"

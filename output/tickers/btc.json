@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-03T14:31:17.318Z",
+  "updated_at": "2026-12-03T14:45:56.689Z",
   "id": "btc",
   "symbol": "BTC",
   "name": "Bitcoin",
   "type": "crypto",
-  "total": 33,
+  "total": 34,
   "articles": [
     {
-      "id": "ef5f93ba0ad212688090599910b3f0cb",
-      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "description": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+      "id": "cf18f35d8e1ebb4d609d31c7df4dfd1a",
+      "title": "Gold jumps 2% as bitcoin slides on latest encryption panic ",
+      "description": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108360980-1789007313713-gettyimages-2290597034-AFP_C62U9KQ.jpeg?v=1796301713&w=1920&h=1080",
+      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108184328-1754934160177-gettyimages-2207845202-20090101250404-99-437465.jpeg?v=1796013610&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -31,35 +31,63 @@
           "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
         },
         {
-          "id": "crypto",
-          "name": "Crypto",
-          "type": "topic",
-          "icon": ""
-        },
-        {
-          "id": "blockchain",
-          "name": "Blockchain",
-          "type": "topic",
+          "id": "gold",
+          "symbol": "GOLD",
+          "name": "Gold",
+          "type": "commodity",
+          "path": "tickers/gold.json",
           "icon": ""
         }
       ],
-      "published_at": "2026-12-03T14:23:01.000Z",
+      "published_at": "2026-12-03T14:40:08.000Z",
       "related": [
         {
-          "id": "c61ab72e2ea2a23d1fb95fc6e39452c4",
-          "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-          "image": "",
+          "id": "90601cca4a8a44b6cc6fe07f9baa7aa1",
+          "title": "Bitcoin plunges 13% as quantum security worries grow",
+          "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
           },
-          "category": "crypto",
-          "published_at": "2026-12-03T05:14:43.000Z",
+          "category": "stocks",
+          "published_at": "2026-12-03T14:33:05.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/90601cca4a8a44b6cc6fe07f9baa7aa1.json"
+        },
+        {
+          "id": "7ba0a455da55ab5d09e87fec8c440288",
+          "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+          "image": "https://image.cnbcfm.com/api/v1/image/108562921-1796247020572-gettyimages-2164916507-w575_1.jpeg?v=1796247245&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T12:00:01.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/c61ab72e2ea2a23d1fb95fc6e39452c4.json"
+          "path": "articles/7ba0a455da55ab5d09e87fec8c440288.json"
+        },
+        {
+          "id": "ef5f93ba0ad212688090599910b3f0cb",
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "image": "https://image.cnbcfm.com/api/v1/image/108360980-1789007313713-gettyimages-2290597034-AFP_C62U9KQ.jpeg?v=1796301713&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T14:23:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/ef5f93ba0ad212688090599910b3f0cb.json"
         },
         {
           "id": "95b54ec67644a380daa9f4d0b7293b0e",
@@ -78,165 +106,23 @@
           "path": "articles/95b54ec67644a380daa9f4d0b7293b0e.json"
         },
         {
-          "id": "90601cca4a8a44b6cc6fe07f9baa7aa1",
-          "title": "Bitcoin plunges 13% as quantum security worries grow",
-          "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
+          "id": "0986bfa8751d251f56e621843f31d895",
+          "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+          "image": "",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-03T13:49:43.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 60,
-          "path": "articles/90601cca4a8a44b6cc6fe07f9baa7aa1.json"
-        },
-        {
-          "id": "7ba0a455da55ab5d09e87fec8c440288",
-          "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-          "image": "https://image.cnbcfm.com/api/v1/image/108562921-1796247020572-gettyimages-2164916507-w575_1.jpeg?v=1796247245&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-03T12:00:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/7ba0a455da55ab5d09e87fec8c440288.json"
-        },
-        {
-          "id": "5280e1f5ccede951b77fdc0a3f97d3b2",
-          "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-03T13:19:41.000Z",
+          "published_at": "2026-12-03T10:27:34.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/5280e1f5ccede951b77fdc0a3f97d3b2.json"
+          "breaking_score": 50,
+          "path": "articles/0986bfa8751d251f56e621843f31d895.json"
         }
       ],
-      "path": "articles/ef5f93ba0ad212688090599910b3f0cb.json"
-    },
-    {
-      "id": "95b54ec67644a380daa9f4d0b7293b0e",
-      "title": "Our top 10 things to watch in the stock market Thursday",
-      "description": "Cybersecurity concerns are crushing bitcoin and hurting the stock market.",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/107420718-1716909881251-gettyimages-1247605254-jung-thirdday230301_np0Lv.jpeg?v=1723835035&w=1920&h=1080",
-      "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
-      },
-      "category": "stocks",
-      "entities": [
-        {
-          "id": "btc",
-          "symbol": "BTC",
-          "name": "Bitcoin",
-          "type": "crypto",
-          "path": "tickers/btc.json",
-          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
-        }
-      ],
-      "published_at": "2026-12-03T14:05:32.000Z",
-      "related": [
-        {
-          "id": "ef5f93ba0ad212688090599910b3f0cb",
-          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "image": "https://image.cnbcfm.com/api/v1/image/108360980-1789007313713-gettyimages-2290597034-AFP_C62U9KQ.jpeg?v=1796301713&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-03T14:23:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/ef5f93ba0ad212688090599910b3f0cb.json"
-        },
-        {
-          "id": "90601cca4a8a44b6cc6fe07f9baa7aa1",
-          "title": "Bitcoin plunges 13% as quantum security worries grow",
-          "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-03T13:49:43.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 60,
-          "path": "articles/90601cca4a8a44b6cc6fe07f9baa7aa1.json"
-        },
-        {
-          "id": "7ba0a455da55ab5d09e87fec8c440288",
-          "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-          "image": "https://image.cnbcfm.com/api/v1/image/108562921-1796247020572-gettyimages-2164916507-w575_1.jpeg?v=1796247245&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-03T12:00:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/7ba0a455da55ab5d09e87fec8c440288.json"
-        },
-        {
-          "id": "b82621d9d4d9f68bda44980f13ef1484",
-          "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-01T11:50:50.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/b82621d9d4d9f68bda44980f13ef1484.json"
-        },
-        {
-          "id": "5280e1f5ccede951b77fdc0a3f97d3b2",
-          "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T13:19:41.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/5280e1f5ccede951b77fdc0a3f97d3b2.json"
-        }
-      ],
-      "path": "articles/95b54ec67644a380daa9f4d0b7293b0e.json"
+      "path": "articles/cf18f35d8e1ebb4d609d31c7df4dfd1a.json"
     },
     {
       "id": "90601cca4a8a44b6cc6fe07f9baa7aa1",
@@ -269,8 +155,24 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-12-03T13:49:43.000Z",
+      "published_at": "2026-12-03T14:33:05.000Z",
       "related": [
+        {
+          "id": "cf18f35d8e1ebb4d609d31c7df4dfd1a",
+          "title": "Gold jumps 2% as bitcoin slides on latest encryption panic ",
+          "image": "https://image.cnbcfm.com/api/v1/image/108184328-1754934160177-gettyimages-2207845202-20090101250404-99-437465.jpeg?v=1796013610&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T14:40:08.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/cf18f35d8e1ebb4d609d31c7df4dfd1a.json"
+        },
         {
           "id": "7ba0a455da55ab5d09e87fec8c440288",
           "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
@@ -334,6 +236,214 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/ef5f93ba0ad212688090599910b3f0cb.json"
+        }
+      ],
+      "path": "articles/90601cca4a8a44b6cc6fe07f9baa7aa1.json"
+    },
+    {
+      "id": "432945b46eae5b8255a51dae905e70cf",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "description": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
+      "reading_time_minutes": 1,
+      "breaking_score": 5,
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "image": "",
+      "source": {
+        "id": "coindesk",
+        "name": "CoinDesk",
+        "website": "https://www.coindesk.com",
+        "icon": "https://logo.clearbit.com/coindesk.com"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "mstr",
+          "symbol": "MSTR",
+          "name": "Strategy",
+          "type": "company",
+          "path": "tickers/mstr.json",
+          "icon": "https://logo.clearbit.com/strategy.com"
+        }
+      ],
+      "published_at": "2026-12-03T14:32:11.000Z",
+      "related": [
+        {
+          "id": "7f6ab13c29190e1bf5cf17912ba0fc60",
+          "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T07:28:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7f6ab13c29190e1bf5cf17912ba0fc60.json"
+        },
+        {
+          "id": "3d3e9d37b57e7fccdbcb0df592860f23",
+          "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T12:38:49.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/3d3e9d37b57e7fccdbcb0df592860f23.json"
+        },
+        {
+          "id": "802ea3e00852e51d97c8396cee9ab812",
+          "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T11:48:26.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/802ea3e00852e51d97c8396cee9ab812.json"
+        },
+        {
+          "id": "0986bfa8751d251f56e621843f31d895",
+          "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T10:27:34.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 50,
+          "path": "articles/0986bfa8751d251f56e621843f31d895.json"
+        },
+        {
+          "id": "9d7639d868c32fefa8bd895d2bb3d462",
+          "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T10:00:49.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9d7639d868c32fefa8bd895d2bb3d462.json"
+        }
+      ],
+      "path": "articles/432945b46eae5b8255a51dae905e70cf.json"
+    },
+    {
+      "id": "ef5f93ba0ad212688090599910b3f0cb",
+      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+      "description": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108360980-1789007313713-gettyimages-2290597034-AFP_C62U9KQ.jpeg?v=1796301713&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "blockchain",
+          "name": "Blockchain",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-03T14:23:01.000Z",
+      "related": [
+        {
+          "id": "c61ab72e2ea2a23d1fb95fc6e39452c4",
+          "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T05:14:43.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/c61ab72e2ea2a23d1fb95fc6e39452c4.json"
+        },
+        {
+          "id": "cf18f35d8e1ebb4d609d31c7df4dfd1a",
+          "title": "Gold jumps 2% as bitcoin slides on latest encryption panic ",
+          "image": "https://image.cnbcfm.com/api/v1/image/108184328-1754934160177-gettyimages-2207845202-20090101250404-99-437465.jpeg?v=1796013610&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T14:40:08.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/cf18f35d8e1ebb4d609d31c7df4dfd1a.json"
+        },
+        {
+          "id": "90601cca4a8a44b6cc6fe07f9baa7aa1",
+          "title": "Bitcoin plunges 13% as quantum security worries grow",
+          "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T14:33:05.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/90601cca4a8a44b6cc6fe07f9baa7aa1.json"
         },
         {
           "id": "95b54ec67644a380daa9f4d0b7293b0e",
@@ -350,9 +460,135 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/95b54ec67644a380daa9f4d0b7293b0e.json"
+        },
+        {
+          "id": "7ba0a455da55ab5d09e87fec8c440288",
+          "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+          "image": "https://image.cnbcfm.com/api/v1/image/108562921-1796247020572-gettyimages-2164916507-w575_1.jpeg?v=1796247245&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T12:00:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7ba0a455da55ab5d09e87fec8c440288.json"
         }
       ],
-      "path": "articles/90601cca4a8a44b6cc6fe07f9baa7aa1.json"
+      "path": "articles/ef5f93ba0ad212688090599910b3f0cb.json"
+    },
+    {
+      "id": "95b54ec67644a380daa9f4d0b7293b0e",
+      "title": "Our top 10 things to watch in the stock market Thursday",
+      "description": "Cybersecurity concerns are crushing bitcoin and hurting the stock market.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/107420718-1716909881251-gettyimages-1247605254-jung-thirdday230301_np0Lv.jpeg?v=1723835035&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        }
+      ],
+      "published_at": "2026-12-03T14:05:32.000Z",
+      "related": [
+        {
+          "id": "cf18f35d8e1ebb4d609d31c7df4dfd1a",
+          "title": "Gold jumps 2% as bitcoin slides on latest encryption panic ",
+          "image": "https://image.cnbcfm.com/api/v1/image/108184328-1754934160177-gettyimages-2207845202-20090101250404-99-437465.jpeg?v=1796013610&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T14:40:08.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/cf18f35d8e1ebb4d609d31c7df4dfd1a.json"
+        },
+        {
+          "id": "90601cca4a8a44b6cc6fe07f9baa7aa1",
+          "title": "Bitcoin plunges 13% as quantum security worries grow",
+          "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T14:33:05.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/90601cca4a8a44b6cc6fe07f9baa7aa1.json"
+        },
+        {
+          "id": "ef5f93ba0ad212688090599910b3f0cb",
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "image": "https://image.cnbcfm.com/api/v1/image/108360980-1789007313713-gettyimages-2290597034-AFP_C62U9KQ.jpeg?v=1796301713&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T14:23:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/ef5f93ba0ad212688090599910b3f0cb.json"
+        },
+        {
+          "id": "7ba0a455da55ab5d09e87fec8c440288",
+          "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+          "image": "https://image.cnbcfm.com/api/v1/image/108562921-1796247020572-gettyimages-2164916507-w575_1.jpeg?v=1796247245&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T12:00:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7ba0a455da55ab5d09e87fec8c440288.json"
+        },
+        {
+          "id": "b82621d9d4d9f68bda44980f13ef1484",
+          "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-01T11:50:50.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b82621d9d4d9f68bda44980f13ef1484.json"
+        }
+      ],
+      "path": "articles/95b54ec67644a380daa9f4d0b7293b0e.json"
     },
     {
       "id": "5280e1f5ccede951b77fdc0a3f97d3b2",
@@ -882,6 +1118,22 @@
       "published_at": "2026-12-03T12:00:01.000Z",
       "related": [
         {
+          "id": "cf18f35d8e1ebb4d609d31c7df4dfd1a",
+          "title": "Gold jumps 2% as bitcoin slides on latest encryption panic ",
+          "image": "https://image.cnbcfm.com/api/v1/image/108184328-1754934160177-gettyimages-2207845202-20090101250404-99-437465.jpeg?v=1796013610&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-03T14:40:08.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/cf18f35d8e1ebb4d609d31c7df4dfd1a.json"
+        },
+        {
           "id": "90601cca4a8a44b6cc6fe07f9baa7aa1",
           "title": "Bitcoin plunges 13% as quantum security worries grow",
           "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
@@ -892,7 +1144,7 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-03T13:49:43.000Z",
+          "published_at": "2026-12-03T14:33:05.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 60,
           "path": "articles/90601cca4a8a44b6cc6fe07f9baa7aa1.json"
@@ -944,22 +1196,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/5280e1f5ccede951b77fdc0a3f97d3b2.json"
-        },
-        {
-          "id": "3d3e9d37b57e7fccdbcb0df592860f23",
-          "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T12:38:49.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/3d3e9d37b57e7fccdbcb0df592860f23.json"
         }
       ],
       "path": "articles/7ba0a455da55ab5d09e87fec8c440288.json"
@@ -1444,22 +1680,6 @@
       "published_at": "2026-12-03T10:00:49.000Z",
       "related": [
         {
-          "id": "c06a0b43e26705a056371568b1c8f022",
-          "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-02T13:09:40.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/c06a0b43e26705a056371568b1c8f022.json"
-        },
-        {
           "id": "2dfc5a44c0402ea7842778bb03e27311",
           "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XD0YY6KW7S94THPP0FV176/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022-1280x853.webp",
@@ -1522,6 +1742,22 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/3d3e9d37b57e7fccdbcb0df592860f23.json"
+        },
+        {
+          "id": "4edd9c09f9d8e1c6bfb8d54135e63b10",
+          "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XSTBK0P99WN4FCZVGDY08E/article-covers-237133-is-bitcoin-mining-still-profitable-btc-miners-winter-and-the-ai-lifeline-960x640.webp",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T12:02:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4edd9c09f9d8e1c6bfb8d54135e63b10.json"
         }
       ],
       "path": "articles/9d7639d868c32fefa8bd895d2bb3d462.json"
@@ -1794,6 +2030,22 @@
       "published_at": "2026-12-03T07:28:07.000Z",
       "related": [
         {
+          "id": "432945b46eae5b8255a51dae905e70cf",
+          "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T14:32:11.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 5,
+          "path": "articles/432945b46eae5b8255a51dae905e70cf.json"
+        },
+        {
           "id": "9d7639d868c32fefa8bd895d2bb3d462",
           "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
           "image": "",
@@ -1856,22 +2108,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/2dfc5a44c0402ea7842778bb03e27311.json"
-        },
-        {
-          "id": "a31c4bda565f94e92f93696f476f7273",
-          "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T05:45:09.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/a31c4bda565f94e92f93696f476f7273.json"
         }
       ],
       "path": "articles/7f6ab13c29190e1bf5cf17912ba0fc60.json"
@@ -3025,116 +3261,6 @@
         }
       ],
       "path": "articles/3a04b58bbd7322164b3ca6805fded7b9.json"
-    },
-    {
-      "id": "c06a0b43e26705a056371568b1c8f022",
-      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-      "description": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
-      "image": "",
-      "source": {
-        "id": "coindesk",
-        "name": "CoinDesk",
-        "website": "https://www.coindesk.com",
-        "icon": "https://logo.clearbit.com/coindesk.com"
-      },
-      "category": "crypto",
-      "entities": [
-        {
-          "id": "btc",
-          "symbol": "BTC",
-          "name": "Bitcoin",
-          "type": "crypto",
-          "path": "tickers/btc.json",
-          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
-        }
-      ],
-      "published_at": "2026-12-02T13:09:40.000Z",
-      "related": [
-        {
-          "id": "9d7639d868c32fefa8bd895d2bb3d462",
-          "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T10:00:49.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/9d7639d868c32fefa8bd895d2bb3d462.json"
-        },
-        {
-          "id": "3d3e9d37b57e7fccdbcb0df592860f23",
-          "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T12:38:49.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/3d3e9d37b57e7fccdbcb0df592860f23.json"
-        },
-        {
-          "id": "802ea3e00852e51d97c8396cee9ab812",
-          "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T11:48:26.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/802ea3e00852e51d97c8396cee9ab812.json"
-        },
-        {
-          "id": "0986bfa8751d251f56e621843f31d895",
-          "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T10:27:34.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 50,
-          "path": "articles/0986bfa8751d251f56e621843f31d895.json"
-        },
-        {
-          "id": "99fd308c560c6c74cd180326de6d61ad",
-          "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T06:46:21.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/99fd308c560c6c74cd180326de6d61ad.json"
-        }
-      ],
-      "path": "articles/c06a0b43e26705a056371568b1c8f022.json"
     },
     {
       "id": "ad02e329fb8403ba6e3cf60f950c562a",

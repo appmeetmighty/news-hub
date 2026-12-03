@@ -1,10 +1,132 @@
 {
-  "updated_at": "2026-12-03T09:45:53.893Z",
+  "updated_at": "2026-12-03T10:01:31.464Z",
   "id": "ai",
   "name": "AI",
   "type": "topic",
-  "total": 26,
+  "total": 27,
   "articles": [
+    {
+      "id": "9d7639d868c32fefa8bd895d2bb3d462",
+      "title": "Live updates: Bitcoin nosedives below $53,000 as quantum fears grip crypto",
+      "description": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+      "image": "",
+      "source": {
+        "id": "coindesk",
+        "name": "CoinDesk",
+        "website": "https://www.coindesk.com",
+        "icon": "https://logo.clearbit.com/coindesk.com"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-03T10:00:49.000Z",
+      "related": [
+        {
+          "id": "a31c4bda565f94e92f93696f476f7273",
+          "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T05:45:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/a31c4bda565f94e92f93696f476f7273.json"
+        },
+        {
+          "id": "c06a0b43e26705a056371568b1c8f022",
+          "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-02T13:09:40.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/c06a0b43e26705a056371568b1c8f022.json"
+        },
+        {
+          "id": "2dfc5a44c0402ea7842778bb03e27311",
+          "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XD0YY6KW7S94THPP0FV176/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022-1280x853.webp",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T08:21:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2dfc5a44c0402ea7842778bb03e27311.json"
+        },
+        {
+          "id": "7a4d98d0c8b309a79a6c28b2d2973a1a",
+          "title": "Four 'Satoshi-era' wallets move 50 BTC each after NSA quantum alert",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T08:56:27.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7a4d98d0c8b309a79a6c28b2d2973a1a.json"
+        },
+        {
+          "id": "7f6ab13c29190e1bf5cf17912ba0fc60",
+          "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T07:28:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7f6ab13c29190e1bf5cf17912ba0fc60.json"
+        }
+      ],
+      "path": "articles/9d7639d868c32fefa8bd895d2bb3d462.json"
+    },
     {
       "id": "e10c21db846df3307b8be3803aaca255",
       "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
@@ -139,7 +261,7 @@
     },
     {
       "id": "7f6ab13c29190e1bf5cf17912ba0fc60",
-      "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
       "description": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the warning means for Bitcoin and Ethereum, and why researchers disagree over the risks.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
@@ -211,8 +333,24 @@
           "path": "articles/12a462e240df696c6d581ff81445b744.json"
         },
         {
+          "id": "9d7639d868c32fefa8bd895d2bb3d462",
+          "title": "Live updates: Bitcoin nosedives below $53,000 as quantum fears grip crypto",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T10:00:49.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9d7639d868c32fefa8bd895d2bb3d462.json"
+        },
+        {
           "id": "7a4d98d0c8b309a79a6c28b2d2973a1a",
-          "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
+          "title": "Four 'Satoshi-era' wallets move 50 BTC each after NSA quantum alert",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -241,22 +379,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/2dfc5a44c0402ea7842778bb03e27311.json"
-        },
-        {
-          "id": "99fd308c560c6c74cd180326de6d61ad",
-          "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T06:46:21.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/99fd308c560c6c74cd180326de6d61ad.json"
         }
       ],
       "path": "articles/7f6ab13c29190e1bf5cf17912ba0fc60.json"
@@ -317,6 +439,22 @@
           "path": "articles/c1051db9a93f79d1743801f878846e1f.json"
         },
         {
+          "id": "9d7639d868c32fefa8bd895d2bb3d462",
+          "title": "Live updates: Bitcoin nosedives below $53,000 as quantum fears grip crypto",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T10:00:49.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9d7639d868c32fefa8bd895d2bb3d462.json"
+        },
+        {
           "id": "a31c4bda565f94e92f93696f476f7273",
           "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
           "image": "",
@@ -363,22 +501,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/c06a0b43e26705a056371568b1c8f022.json"
-        },
-        {
-          "id": "c9342c3abcafa9956fe7b4cfa67357c9",
-          "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-02T12:33:53.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/c9342c3abcafa9956fe7b4cfa67357c9.json"
         }
       ],
       "path": "articles/99fd308c560c6c74cd180326de6d61ad.json"
@@ -798,7 +920,7 @@
         },
         {
           "id": "7f6ab13c29190e1bf5cf17912ba0fc60",
-          "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+          "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -2576,7 +2698,7 @@
         },
         {
           "id": "7f6ab13c29190e1bf5cf17912ba0fc60",
-          "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+          "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -2930,7 +3052,7 @@
         },
         {
           "id": "7f6ab13c29190e1bf5cf17912ba0fc60",
-          "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+          "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -2943,6 +3065,22 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/7f6ab13c29190e1bf5cf17912ba0fc60.json"
+        },
+        {
+          "id": "9d7639d868c32fefa8bd895d2bb3d462",
+          "title": "Live updates: Bitcoin nosedives below $53,000 as quantum fears grip crypto",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T10:00:49.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9d7639d868c32fefa8bd895d2bb3d462.json"
         },
         {
           "id": "a31c4bda565f94e92f93696f476f7273",
@@ -2975,22 +3113,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/79294a80aea2281eb42f7f5ee2d26c61.json"
-        },
-        {
-          "id": "8b733b2cacac00d14d90f521c37093d7",
-          "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/binance-decrypt-style-02-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-02T17:36:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 85,
-          "path": "articles/8b733b2cacac00d14d90f521c37093d7.json"
         }
       ],
       "path": "articles/ebaf749eb79c9875b0ace75e03d797ae.json"

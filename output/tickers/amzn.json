@@ -1,11 +1,143 @@
 {
-  "updated_at": "2026-12-04T12:45:58.693Z",
+  "updated_at": "2026-12-04T13:01:38.690Z",
   "id": "amzn",
   "symbol": "AMZN",
   "name": "Amazon",
   "type": "company",
-  "total": 3,
+  "total": 4,
   "articles": [
+    {
+      "id": "0df36b67952367e47a2bd2ce7d899403",
+      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "description": "Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg",
+      "source": {
+        "id": "cointelegraph",
+        "name": "Cointelegraph",
+        "website": "https://cointelegraph.com",
+        "icon": "https://logo.clearbit.com/cointelegraph.com"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "amzn",
+          "symbol": "AMZN",
+          "name": "Amazon",
+          "type": "company",
+          "path": "tickers/amzn.json",
+          "icon": "https://logo.clearbit.com/amazon.com"
+        },
+        {
+          "id": "gemini",
+          "symbol": "GEMINI",
+          "name": "Gemini",
+          "type": "company",
+          "path": "tickers/gemini.json",
+          "icon": ""
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-04T12:38:40.000Z",
+      "related": [
+        {
+          "id": "78f7a83e386d3f9bd80908be49f28870",
+          "title": "Here’s what happened in crypto today",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T06:00:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
+        },
+        {
+          "id": "42a6d2435111f0101800f3bbec1bbb93",
+          "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T10:54:21.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/42a6d2435111f0101800f3bbec1bbb93.json"
+        },
+        {
+          "id": "49b43bbf5212d2fbb922fc02b6ff7420",
+          "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T07:52:32.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/49b43bbf5212d2fbb922fc02b6ff7420.json"
+        },
+        {
+          "id": "22fffcc069715d052f62d7c86a313e88",
+          "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T04:52:59.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/22fffcc069715d052f62d7c86a313e88.json"
+        },
+        {
+          "id": "29681d54cc0feb64a344ec19d0ed266d",
+          "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T22:27:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 75,
+          "path": "articles/29681d54cc0feb64a344ec19d0ed266d.json"
+        }
+      ],
+      "path": "articles/0df36b67952367e47a2bd2ce7d899403.json"
+    },
     {
       "id": "d1bbfed56feb7bf1f3b0be70265d7a98",
       "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
@@ -33,6 +165,22 @@
       ],
       "published_at": "2026-12-03T20:55:47.000Z",
       "related": [
+        {
+          "id": "0df36b67952367e47a2bd2ce7d899403",
+          "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T12:38:40.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0df36b67952367e47a2bd2ce7d899403.json"
+        },
         {
           "id": "eea79013ad229b46efb05d5ee4266205",
           "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
@@ -66,6 +214,22 @@
           "path": "articles/98ee27af789c8f86ca06a24330d0b954.json"
         },
         {
+          "id": "8645c1e05ba330613a1826573e888a30",
+          "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+          "image": "https://image.cnbcfm.com/api/v1/image/108564430-1796382128853-gettyimages-2307294376-AFP_D99V2BW.jpeg?v=1796382174&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-04T12:50:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8645c1e05ba330613a1826573e888a30.json"
+        },
+        {
           "id": "a9fb882a543fce7da19d1ce0dc1f957c",
           "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
           "image": "https://image.cnbcfm.com/api/v1/image/108564013-1796329859278-gettyimages-2308110806-kbd17903_lsdz8eqd.jpeg?v=1796329887&w=1920&h=1080",
@@ -80,38 +244,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/a9fb882a543fce7da19d1ce0dc1f957c.json"
-        },
-        {
-          "id": "8fb83b51f39df04b059da648a311142d",
-          "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-          "image": "https://image.cnbcfm.com/api/v1/image/108358939-1788527113172-gettyimages-2292810070-AFP_C7B322U.jpeg?v=1788527139&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-04T12:21:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/8fb83b51f39df04b059da648a311142d.json"
-        },
-        {
-          "id": "da2ec99aa567a43db1dcd49e818b3e1c",
-          "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-          "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-04T12:04:29.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/da2ec99aa567a43db1dcd49e818b3e1c.json"
         }
       ],
       "path": "articles/d1bbfed56feb7bf1f3b0be70265d7a98.json"
@@ -174,6 +306,22 @@
           "path": "articles/98ee27af789c8f86ca06a24330d0b954.json"
         },
         {
+          "id": "0df36b67952367e47a2bd2ce7d899403",
+          "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T12:38:40.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0df36b67952367e47a2bd2ce7d899403.json"
+        },
+        {
           "id": "e10c21db846df3307b8be3803aaca255",
           "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg",
@@ -220,22 +368,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/5280e1f5ccede951b77fdc0a3f97d3b2.json"
-        },
-        {
-          "id": "c16afa09e30c4c29bdf9fd30cb0b908e",
-          "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/nvidia-logo-decrypt-style-01-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-01T18:06:51.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/c16afa09e30c4c29bdf9fd30cb0b908e.json"
         }
       ],
       "path": "articles/eea79013ad229b46efb05d5ee4266205.json"
@@ -290,6 +422,22 @@
           "path": "articles/eea79013ad229b46efb05d5ee4266205.json"
         },
         {
+          "id": "0df36b67952367e47a2bd2ce7d899403",
+          "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T12:38:40.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0df36b67952367e47a2bd2ce7d899403.json"
+        },
+        {
           "id": "d1bbfed56feb7bf1f3b0be70265d7a98",
           "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
           "image": "https://image.cnbcfm.com/api/v1/image/108293845-1776683259489-gettyimages-2271539084-AA_19042026_2746088.jpeg?v=1796330595&w=1920&h=1080",
@@ -336,22 +484,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/824b392ec166c26b122cb50f3e974efb.json"
-        },
-        {
-          "id": "03c2daa83f415f496f582af3804b4761",
-          "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T10:36:15.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/03c2daa83f415f496f582af3804b4761.json"
         }
       ],
       "path": "articles/98ee27af789c8f86ca06a24330d0b954.json"

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:01:33.383Z",
+  "updated_at": "2026-12-04T13:01:38.690Z",
   "id": "gemini",
   "symbol": "GEMINI",
   "name": "Gemini",
@@ -7,21 +7,37 @@
   "total": 1,
   "articles": [
     {
-      "id": "bf6250873079b7ee7bdb7adfcd6b1ffd",
-      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-      "description": "There are now over 70 companies on the registry, including Robinhood, Revolut, Coinbase, Gemini and traditional financial giants like BlackRock and Fidelity.",
+      "id": "0df36b67952367e47a2bd2ce7d899403",
+      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "description": "Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
-      "image": "",
+      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg",
       "source": {
-        "id": "coindesk",
-        "name": "CoinDesk",
-        "website": "https://www.coindesk.com",
-        "icon": "https://logo.clearbit.com/coindesk.com"
+        "id": "cointelegraph",
+        "name": "Cointelegraph",
+        "website": "https://cointelegraph.com",
+        "icon": "https://logo.clearbit.com/cointelegraph.com"
       },
       "category": "crypto",
       "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "amzn",
+          "symbol": "AMZN",
+          "name": "Amazon",
+          "type": "company",
+          "path": "tickers/amzn.json",
+          "icon": "https://logo.clearbit.com/amazon.com"
+        },
         {
           "id": "gemini",
           "symbol": "GEMINI",
@@ -31,80 +47,18 @@
           "icon": ""
         },
         {
-          "id": "blk",
-          "symbol": "BLK",
-          "name": "BlackRock",
-          "type": "company",
-          "path": "tickers/blk.json",
-          "icon": "https://logo.clearbit.com/blackrock.com"
-        },
-        {
           "id": "crypto",
           "name": "Crypto",
           "type": "topic",
           "icon": ""
-        },
-        {
-          "id": "regulation",
-          "name": "Regulation",
-          "type": "topic",
-          "icon": ""
         }
       ],
-      "published_at": "2026-12-01T09:56:03.000Z",
+      "published_at": "2026-12-04T12:38:40.000Z",
       "related": [
         {
-          "id": "d3e660078780e108d4612fc08a74e14f",
-          "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-02T12:09:21.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/d3e660078780e108d4612fc08a74e14f.json"
-        },
-        {
-          "id": "f4aa40055bf9f6eaee4881311a65a633",
-          "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-01T14:05:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/f4aa40055bf9f6eaee4881311a65a633.json"
-        },
-        {
-          "id": "e3ca20449d02e48e21c5599f420bc7b6",
-          "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-01T10:46:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/e3ca20449d02e48e21c5599f420bc7b6.json"
-        },
-        {
-          "id": "9ef2ba36c75b9b53cfd9241849cf8042",
-          "title": "At least a fifth of French adults have dabbled in crypto, AMF finds",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V8QN9SVF1QSHF66E6KZ014/france-crypto-blockchain.jpg",
+          "id": "78f7a83e386d3f9bd80908be49f28870",
+          "title": "Here’s what happened in crypto today",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
           "source": {
             "id": "cointelegraph",
             "name": "Cointelegraph",
@@ -112,29 +66,77 @@
             "icon": "https://logo.clearbit.com/cointelegraph.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-02T12:38:26.000Z",
+          "published_at": "2026-12-04T06:00:00.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/9ef2ba36c75b9b53cfd9241849cf8042.json"
+          "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
         },
         {
-          "id": "c9342c3abcafa9956fe7b4cfa67357c9",
-          "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-          "image": "",
+          "id": "42a6d2435111f0101800f3bbec1bbb93",
+          "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-02T12:33:53.000Z",
+          "published_at": "2026-12-04T10:54:21.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/c9342c3abcafa9956fe7b4cfa67357c9.json"
+          "path": "articles/42a6d2435111f0101800f3bbec1bbb93.json"
+        },
+        {
+          "id": "49b43bbf5212d2fbb922fc02b6ff7420",
+          "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T07:52:32.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/49b43bbf5212d2fbb922fc02b6ff7420.json"
+        },
+        {
+          "id": "22fffcc069715d052f62d7c86a313e88",
+          "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T04:52:59.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/22fffcc069715d052f62d7c86a313e88.json"
+        },
+        {
+          "id": "29681d54cc0feb64a344ec19d0ed266d",
+          "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T22:27:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 75,
+          "path": "articles/29681d54cc0feb64a344ec19d0ed266d.json"
         }
       ],
-      "path": "articles/bf6250873079b7ee7bdb7adfcd6b1ffd.json"
+      "path": "articles/0df36b67952367e47a2bd2ce7d899403.json"
     }
   ]
 }

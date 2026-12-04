@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04T18:01:28.611Z",
+  "updated_at": "2026-12-04T18:15:58.479Z",
   "id": "btc",
   "symbol": "BTC",
   "name": "Bitcoin",
   "type": "crypto",
-  "total": 41,
+  "total": 42,
   "articles": [
     {
       "id": "da2ec99aa567a43db1dcd49e818b3e1c",
@@ -66,6 +66,22 @@
           "path": "articles/317c8463addaf97811f2b6f960c32a46.json"
         },
         {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
           "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
           "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
           "image": "",
@@ -96,22 +112,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/424d34ed68f4be9ebfb98635178fe7f7.json"
-        },
-        {
-          "id": "126b17c1dcbd3e43ec8122ab033c2eb1",
-          "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T16:57:10.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
         }
       ],
       "path": "articles/da2ec99aa567a43db1dcd49e818b3e1c.json"
@@ -481,6 +481,116 @@
         }
       ],
       "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
+    },
+    {
+      "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "description": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
+      "reading_time_minutes": 1,
+      "breaking_score": 25,
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "image": "",
+      "source": {
+        "id": "coindesk",
+        "name": "CoinDesk",
+        "website": "https://www.coindesk.com",
+        "icon": "https://logo.clearbit.com/coindesk.com"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        }
+      ],
+      "published_at": "2026-12-04T16:40:07.000Z",
+      "related": [
+        {
+          "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
+          "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T11:55:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/5b9d1104f3c1618d82e8d71c6f60a5c6.json"
+        },
+        {
+          "id": "323c3eabb7c97aef681af3cf06232d33",
+          "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T06:48:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/323c3eabb7c97aef681af3cf06232d33.json"
+        },
+        {
+          "id": "4b8f0015a4339af4c4cd4f8db63f500a",
+          "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T06:05:43.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
+        },
+        {
+          "id": "2df93a973dd82fe01bd3d91f26833745",
+          "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T11:20:46.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2df93a973dd82fe01bd3d91f26833745.json"
+        },
+        {
+          "id": "15aa8c8bafd0afa2e8b81495d18c4924",
+          "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T11:00:12.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/15aa8c8bafd0afa2e8b81495d18c4924.json"
+        }
+      ],
+      "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
     },
     {
       "id": "08d35820fc6b51534ea3d67ee50928d9",
@@ -1344,6 +1454,22 @@
       "published_at": "2026-12-04T11:55:07.000Z",
       "related": [
         {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
           "id": "08d35820fc6b51534ea3d67ee50928d9",
           "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg",
@@ -1406,22 +1532,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 20,
           "path": "articles/323c3eabb7c97aef681af3cf06232d33.json"
-        },
-        {
-          "id": "4b8f0015a4339af4c4cd4f8db63f500a",
-          "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T06:05:43.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
         }
       ],
       "path": "articles/5b9d1104f3c1618d82e8d71c6f60a5c6.json"
@@ -1486,6 +1596,22 @@
           "path": "articles/ce7af8cdf95c148abe23c87987288a33.json"
         },
         {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
           "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
           "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
           "image": "",
@@ -1516,22 +1642,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/15aa8c8bafd0afa2e8b81495d18c4924.json"
-        },
-        {
-          "id": "323c3eabb7c97aef681af3cf06232d33",
-          "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T06:48:07.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 20,
-          "path": "articles/323c3eabb7c97aef681af3cf06232d33.json"
         }
       ],
       "path": "articles/2df93a973dd82fe01bd3d91f26833745.json"
@@ -1569,6 +1679,22 @@
       ],
       "published_at": "2026-12-04T11:01:10.000Z",
       "related": [
+        {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
         {
           "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
           "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
@@ -1632,22 +1758,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 20,
           "path": "articles/323c3eabb7c97aef681af3cf06232d33.json"
-        },
-        {
-          "id": "4b8f0015a4339af4c4cd4f8db63f500a",
-          "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T06:05:43.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
         }
       ],
       "path": "articles/65131ab01a9dfe54d0c798a811f495b8.json"
@@ -1744,20 +1854,20 @@
           "path": "articles/317c8463addaf97811f2b6f960c32a46.json"
         },
         {
-          "id": "35006c215beb4850c4bc4887e5e0e3f7",
-          "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
           "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-04T15:45:42.000Z",
+          "published_at": "2026-12-04T16:40:07.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
         }
       ],
       "path": "articles/15aa8c8bafd0afa2e8b81495d18c4924.json"
@@ -2040,6 +2150,22 @@
           "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
         },
         {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
           "id": "15aa8c8bafd0afa2e8b81495d18c4924",
           "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
           "image": "",
@@ -2086,22 +2212,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
-        },
-        {
-          "id": "921c8f5639503284b7bbe73d02565077",
-          "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-bitcoin-winter-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T13:17:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/921c8f5639503284b7bbe73d02565077.json"
         }
       ],
       "path": "articles/323c3eabb7c97aef681af3cf06232d33.json"
@@ -2182,6 +2292,22 @@
           "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
         },
         {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
           "id": "2df93a973dd82fe01bd3d91f26833745",
           "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
           "image": "",
@@ -2196,22 +2322,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/2df93a973dd82fe01bd3d91f26833745.json"
-        },
-        {
-          "id": "ce7af8cdf95c148abe23c87987288a33",
-          "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T04:16:22.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/ce7af8cdf95c148abe23c87987288a33.json"
         }
       ],
       "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
@@ -2418,8 +2528,8 @@
           "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
         },
         {
-          "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
-          "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -2428,10 +2538,10 @@
             "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-04T11:55:07.000Z",
+          "published_at": "2026-12-04T16:40:07.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 20,
-          "path": "articles/5b9d1104f3c1618d82e8d71c6f60a5c6.json"
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
         }
       ],
       "path": "articles/ce7af8cdf95c148abe23c87987288a33.json"
@@ -3196,6 +3306,22 @@
           "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
         },
         {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
           "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
           "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
           "image": "",
@@ -3226,22 +3352,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/2df93a973dd82fe01bd3d91f26833745.json"
-        },
-        {
-          "id": "15aa8c8bafd0afa2e8b81495d18c4924",
-          "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T11:00:12.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/15aa8c8bafd0afa2e8b81495d18c4924.json"
         }
       ],
       "path": "articles/c4176d998dc1d1321f8a03dc3af9bc90.json"
@@ -3624,6 +3734,22 @@
       "published_at": "2026-12-03T14:32:11.000Z",
       "related": [
         {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
           "id": "dfce140bbe7b7281a7d244f79338e6c4",
           "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
           "image": "",
@@ -3686,22 +3812,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 20,
           "path": "articles/5b9d1104f3c1618d82e8d71c6f60a5c6.json"
-        },
-        {
-          "id": "2df93a973dd82fe01bd3d91f26833745",
-          "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T11:20:46.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/2df93a973dd82fe01bd3d91f26833745.json"
         }
       ],
       "path": "articles/432945b46eae5b8255a51dae905e70cf.json"
@@ -3862,6 +3972,22 @@
       "published_at": "2026-12-03T12:38:49.000Z",
       "related": [
         {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
           "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
           "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
           "image": "",
@@ -3924,22 +4050,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 20,
           "path": "articles/323c3eabb7c97aef681af3cf06232d33.json"
-        },
-        {
-          "id": "4b8f0015a4339af4c4cd4f8db63f500a",
-          "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T06:05:43.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
         }
       ],
       "path": "articles/3d3e9d37b57e7fccdbcb0df592860f23.json"
@@ -4104,6 +4214,22 @@
           "path": "articles/4edd9c09f9d8e1c6bfb8d54135e63b10.json"
         },
         {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
           "id": "42a6d2435111f0101800f3bbec1bbb93",
           "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
@@ -4150,22 +4276,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
-        },
-        {
-          "id": "99acfa98f45c7b21221dbf157058d4f6",
-          "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T16:58:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 95,
-          "path": "articles/99acfa98f45c7b21221dbf157058d4f6.json"
         }
       ],
       "path": "articles/65172baca1b622a96451ad7693af21eb.json"

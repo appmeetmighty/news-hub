@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-04T18:15:58.479Z",
+  "updated_at": "2026-12-04T18:31:12.615Z",
   "id": "btc",
   "symbol": "BTC",
   "name": "Bitcoin",
   "type": "crypto",
-  "total": 42,
+  "total": 43,
   "articles": [
     {
       "id": "da2ec99aa567a43db1dcd49e818b3e1c",
-      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
       "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
       "reading_time_minutes": 1,
-      "breaking_score": 0,
+      "breaking_score": 25,
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
       "source": {
@@ -29,10 +29,32 @@
           "type": "crypto",
           "path": "tickers/btc.json",
           "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
         }
       ],
-      "published_at": "2026-12-04T17:53:58.000Z",
+      "published_at": "2026-12-04T18:17:29.000Z",
       "related": [
+        {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
         {
           "id": "4f0fa021c65d2844c1863c7835486c33",
           "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
@@ -50,9 +72,9 @@
           "path": "articles/4f0fa021c65d2844c1863c7835486c33.json"
         },
         {
-          "id": "317c8463addaf97811f2b6f960c32a46",
-          "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
           "source": {
             "id": "decrypt",
             "name": "Decrypt",
@@ -60,26 +82,10 @@
             "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-04T17:36:03.000Z",
+          "published_at": "2026-12-04T18:15:47.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/317c8463addaf97811f2b6f960c32a46.json"
-        },
-        {
-          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
-          "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T16:40:07.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
         },
         {
           "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
@@ -98,9 +104,9 @@
           "path": "articles/5b9d1104f3c1618d82e8d71c6f60a5c6.json"
         },
         {
-          "id": "424d34ed68f4be9ebfb98635178fe7f7",
-          "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp",
+          "id": "49b43bbf5212d2fbb922fc02b6ff7420",
+          "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg",
           "source": {
             "id": "cointelegraph",
             "name": "Cointelegraph",
@@ -108,13 +114,143 @@
             "icon": "https://logo.clearbit.com/cointelegraph.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-04T17:02:57.000Z",
+          "published_at": "2026-12-04T07:52:32.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/424d34ed68f4be9ebfb98635178fe7f7.json"
+          "path": "articles/49b43bbf5212d2fbb922fc02b6ff7420.json"
         }
       ],
       "path": "articles/da2ec99aa567a43db1dcd49e818b3e1c.json"
+    },
+    {
+      "id": "8c1ffd283d9f368e26a6fd0249603f69",
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "description": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "tsla",
+          "symbol": "TSLA",
+          "name": "Tesla",
+          "type": "company",
+          "path": "tickers/tsla.json",
+          "icon": "https://logo.clearbit.com/tesla.com"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-04T18:15:47.000Z",
+      "related": [
+        {
+          "id": "2b3351c3b7c2c5d6c83999cab4f73fa6",
+          "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T19:38:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2b3351c3b7c2c5d6c83999cab4f73fa6.json"
+        },
+        {
+          "id": "99acfa98f45c7b21221dbf157058d4f6",
+          "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T16:58:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 95,
+          "path": "articles/99acfa98f45c7b21221dbf157058d4f6.json"
+        },
+        {
+          "id": "5280e1f5ccede951b77fdc0a3f97d3b2",
+          "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T13:19:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5280e1f5ccede951b77fdc0a3f97d3b2.json"
+        },
+        {
+          "id": "4edd9c09f9d8e1c6bfb8d54135e63b10",
+          "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XSTBK0P99WN4FCZVGDY08E/article-covers-237133-is-bitcoin-mining-still-profitable-btc-miners-winter-and-the-ai-lifeline-960x640.webp",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T12:02:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4edd9c09f9d8e1c6bfb8d54135e63b10.json"
+        },
+        {
+          "id": "317c8463addaf97811f2b6f960c32a46",
+          "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T17:36:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/317c8463addaf97811f2b6f960c32a46.json"
+        }
+      ],
+      "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
     },
     {
       "id": "317c8463addaf97811f2b6f960c32a46",
@@ -166,6 +302,22 @@
           "path": "articles/99acfa98f45c7b21221dbf157058d4f6.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "126b17c1dcbd3e43ec8122ab033c2eb1",
           "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png@png",
@@ -212,22 +364,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/921c8f5639503284b7bbe73d02565077.json"
-        },
-        {
-          "id": "824b392ec166c26b122cb50f3e974efb",
-          "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-yen-decrypt-style-new-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T12:27:35.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/824b392ec166c26b122cb50f3e974efb.json"
         }
       ],
       "path": "articles/317c8463addaf97811f2b6f960c32a46.json"
@@ -464,9 +600,9 @@
           "path": "articles/79294a80aea2281eb42f7f5ee2d26c61.json"
         },
         {
-          "id": "317c8463addaf97811f2b6f960c32a46",
-          "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
           "source": {
             "id": "decrypt",
             "name": "Decrypt",
@@ -474,10 +610,10 @@
             "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-04T17:36:03.000Z",
+          "published_at": "2026-12-04T18:15:47.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/317c8463addaf97811f2b6f960c32a46.json"
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
         }
       ],
       "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
@@ -509,6 +645,22 @@
       ],
       "published_at": "2026-12-04T16:40:07.000Z",
       "related": [
+        {
+          "id": "da2ec99aa567a43db1dcd49e818b3e1c",
+          "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+          "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-04T18:17:29.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/da2ec99aa567a43db1dcd49e818b3e1c.json"
+        },
         {
           "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
           "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
@@ -572,22 +724,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/2df93a973dd82fe01bd3d91f26833745.json"
-        },
-        {
-          "id": "15aa8c8bafd0afa2e8b81495d18c4924",
-          "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T11:00:12.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/15aa8c8bafd0afa2e8b81495d18c4924.json"
         }
       ],
       "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
@@ -768,6 +904,22 @@
           "path": "articles/99acfa98f45c7b21221dbf157058d4f6.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "317c8463addaf97811f2b6f960c32a46",
           "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
@@ -798,22 +950,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
-        },
-        {
-          "id": "824b392ec166c26b122cb50f3e974efb",
-          "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-yen-decrypt-style-new-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T12:27:35.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/824b392ec166c26b122cb50f3e974efb.json"
         }
       ],
       "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
@@ -863,7 +999,7 @@
         },
         {
           "id": "da2ec99aa567a43db1dcd49e818b3e1c",
-          "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+          "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
           "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
           "source": {
             "id": "cnbc",
@@ -872,9 +1008,9 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-04T17:53:58.000Z",
+          "published_at": "2026-12-04T18:17:29.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
+          "breaking_score": 25,
           "path": "articles/da2ec99aa567a43db1dcd49e818b3e1c.json"
         },
         {
@@ -1018,6 +1154,22 @@
           "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "424d34ed68f4be9ebfb98635178fe7f7",
           "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp",
@@ -1048,22 +1200,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
-        },
-        {
-          "id": "08d35820fc6b51534ea3d67ee50928d9",
-          "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T16:00:00.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/08d35820fc6b51534ea3d67ee50928d9.json"
         }
       ],
       "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
@@ -1244,6 +1380,22 @@
           "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "424d34ed68f4be9ebfb98635178fe7f7",
           "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp",
@@ -1290,22 +1442,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/42a6d2435111f0101800f3bbec1bbb93.json"
-        },
-        {
-          "id": "49b43bbf5212d2fbb922fc02b6ff7420",
-          "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T07:52:32.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/49b43bbf5212d2fbb922fc02b6ff7420.json"
         }
       ],
       "path": "articles/0df36b67952367e47a2bd2ce7d899403.json"
@@ -1370,6 +1506,22 @@
           "path": "articles/49b43bbf5212d2fbb922fc02b6ff7420.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "317c8463addaf97811f2b6f960c32a46",
           "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
@@ -1400,22 +1552,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
-        },
-        {
-          "id": "35006c215beb4850c4bc4887e5e0e3f7",
-          "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T15:45:42.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
         }
       ],
       "path": "articles/824b392ec166c26b122cb50f3e974efb.json"
@@ -2818,6 +2954,22 @@
           "path": "articles/99acfa98f45c7b21221dbf157058d4f6.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "317c8463addaf97811f2b6f960c32a46",
           "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
@@ -2864,22 +3016,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
-        },
-        {
-          "id": "921c8f5639503284b7bbe73d02565077",
-          "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-bitcoin-winter-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T13:17:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/921c8f5639503284b7bbe73d02565077.json"
         }
       ],
       "path": "articles/167dfb1ceaac5d3613a66ab8ca5e347e.json"
@@ -2919,6 +3055,22 @@
       ],
       "published_at": "2026-12-03T19:38:02.000Z",
       "related": [
+        {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
         {
           "id": "126b17c1dcbd3e43ec8122ab033c2eb1",
           "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
@@ -2982,22 +3134,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/317c8463addaf97811f2b6f960c32a46.json"
-        },
-        {
-          "id": "35006c215beb4850c4bc4887e5e0e3f7",
-          "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T15:45:42.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
         }
       ],
       "path": "articles/2b3351c3b7c2c5d6c83999cab4f73fa6.json"
@@ -3158,6 +3294,22 @@
       "published_at": "2026-12-03T18:04:54.000Z",
       "related": [
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "317c8463addaf97811f2b6f960c32a46",
           "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
@@ -3220,22 +3372,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/921c8f5639503284b7bbe73d02565077.json"
-        },
-        {
-          "id": "824b392ec166c26b122cb50f3e974efb",
-          "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-yen-decrypt-style-new-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T12:27:35.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/824b392ec166c26b122cb50f3e974efb.json"
         }
       ],
       "path": "articles/933013e1b87c0921fac3d7379ff69c63.json"
@@ -3290,6 +3426,22 @@
           "path": "articles/4b8f0015a4339af4c4cd4f8db63f500a.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "126b17c1dcbd3e43ec8122ab033c2eb1",
           "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png@png",
@@ -3336,22 +3488,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 20,
           "path": "articles/5b9d1104f3c1618d82e8d71c6f60a5c6.json"
-        },
-        {
-          "id": "2df93a973dd82fe01bd3d91f26833745",
-          "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T11:20:46.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/2df93a973dd82fe01bd3d91f26833745.json"
         }
       ],
       "path": "articles/c4176d998dc1d1321f8a03dc3af9bc90.json"
@@ -3389,6 +3525,22 @@
       ],
       "published_at": "2026-12-03T16:58:47.000Z",
       "related": [
+        {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
         {
           "id": "317c8463addaf97811f2b6f960c32a46",
           "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
@@ -3452,22 +3604,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 55,
           "path": "articles/167dfb1ceaac5d3613a66ab8ca5e347e.json"
-        },
-        {
-          "id": "4edd9c09f9d8e1c6bfb8d54135e63b10",
-          "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XSTBK0P99WN4FCZVGDY08E/article-covers-237133-is-bitcoin-mining-still-profitable-btc-miners-winter-and-the-ai-lifeline-960x640.webp",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-03T12:02:13.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/4edd9c09f9d8e1c6bfb8d54135e63b10.json"
         }
       ],
       "path": "articles/99acfa98f45c7b21221dbf157058d4f6.json"
@@ -3872,6 +4008,22 @@
           "path": "articles/921c8f5639503284b7bbe73d02565077.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "3802e96480df625f601b353fe63e2d7a",
           "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-down-decrypt-style-gID_7.png@png",
@@ -3918,22 +4070,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
-        },
-        {
-          "id": "35006c215beb4850c4bc4887e5e0e3f7",
-          "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T15:45:42.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
         }
       ],
       "path": "articles/5280e1f5ccede951b77fdc0a3f97d3b2.json"
@@ -4104,6 +4240,22 @@
           "path": "articles/2dfc5a44c0402ea7842778bb03e27311.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "42a6d2435111f0101800f3bbec1bbb93",
           "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
@@ -4150,22 +4302,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/65172baca1b622a96451ad7693af21eb.json"
-        },
-        {
-          "id": "424d34ed68f4be9ebfb98635178fe7f7",
-          "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T17:02:57.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/424d34ed68f4be9ebfb98635178fe7f7.json"
         }
       ],
       "path": "articles/4edd9c09f9d8e1c6bfb8d54135e63b10.json"
@@ -4340,6 +4476,22 @@
           "path": "articles/5280e1f5ccede951b77fdc0a3f97d3b2.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "317c8463addaf97811f2b6f960c32a46",
           "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
@@ -4370,22 +4522,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
-        },
-        {
-          "id": "921c8f5639503284b7bbe73d02565077",
-          "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-bitcoin-winter-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T13:17:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/921c8f5639503284b7bbe73d02565077.json"
         }
       ],
       "path": "articles/3802e96480df625f601b353fe63e2d7a.json"
@@ -4456,6 +4592,22 @@
           "path": "articles/42a6d2435111f0101800f3bbec1bbb93.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "424d34ed68f4be9ebfb98635178fe7f7",
           "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp",
@@ -4486,22 +4638,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/08d35820fc6b51534ea3d67ee50928d9.json"
-        },
-        {
-          "id": "35006c215beb4850c4bc4887e5e0e3f7",
-          "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T15:45:42.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
         }
       ],
       "path": "articles/2dfc5a44c0402ea7842778bb03e27311.json"
@@ -4572,6 +4708,22 @@
           "path": "articles/2b3351c3b7c2c5d6c83999cab4f73fa6.json"
         },
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "317c8463addaf97811f2b6f960c32a46",
           "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
@@ -4602,22 +4754,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/35006c215beb4850c4bc4887e5e0e3f7.json"
-        },
-        {
-          "id": "921c8f5639503284b7bbe73d02565077",
-          "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-bitcoin-winter-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T13:17:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/921c8f5639503284b7bbe73d02565077.json"
         }
       ],
       "path": "articles/79294a80aea2281eb42f7f5ee2d26c61.json"
@@ -4656,6 +4792,22 @@
       "published_at": "2026-12-02T17:36:03.000Z",
       "related": [
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "317c8463addaf97811f2b6f960c32a46",
           "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
@@ -4718,22 +4870,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/921c8f5639503284b7bbe73d02565077.json"
-        },
-        {
-          "id": "824b392ec166c26b122cb50f3e974efb",
-          "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-yen-decrypt-style-new-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T12:27:35.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/824b392ec166c26b122cb50f3e974efb.json"
         }
       ],
       "path": "articles/8b733b2cacac00d14d90f521c37093d7.json"
@@ -4772,6 +4908,22 @@
       "published_at": "2026-12-02T17:06:03.000Z",
       "related": [
         {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
           "id": "317c8463addaf97811f2b6f960c32a46",
           "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg@png",
@@ -4834,22 +4986,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/921c8f5639503284b7bbe73d02565077.json"
-        },
-        {
-          "id": "824b392ec166c26b122cb50f3e974efb",
-          "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-yen-decrypt-style-new-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T12:27:35.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/824b392ec166c26b122cb50f3e974efb.json"
         }
       ],
       "path": "articles/e867c03ebad6f624997028fe3a885c8b.json"

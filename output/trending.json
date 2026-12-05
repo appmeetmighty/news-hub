@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T08:15:55.419Z",
+  "updated_at": "2026-12-05T08:31:14.772Z",
   "articles": {
-    "generated_at": "2026-12-05T08:15:55.419Z",
+    "generated_at": "2026-12-05T08:31:14.772Z",
     "topics": [
       {
         "id": "btc",
@@ -306,7 +306,7 @@
         "name": "AI",
         "type": "topic",
         "icon": "",
-        "count": 24,
+        "count": 23,
         "articles": [
           {
             "id": "7fb593798b9a4dcddd96293ca0394452",
@@ -421,20 +421,6 @@
             "path": "articles/b530e61390b7f8d80ba0b605427cd1dd.json"
           },
           {
-            "id": "9d58f31e665f9b48f5863a291968e7ac",
-            "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-            "image": "https://image.cnbcfm.com/api/v1/image/107422893-1717184417711-gettyimages-1437761046-dsc04600.jpeg?v=1772567367&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-04T13:58:13.000Z",
-            "path": "articles/9d58f31e665f9b48f5863a291968e7ac.json"
-          },
-          {
             "id": "2a3356b0250e9a056cebae636aef86dc",
             "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
             "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg",
@@ -447,6 +433,20 @@
             "category": "crypto",
             "published_at": "2026-12-04T13:49:00.000Z",
             "path": "articles/2a3356b0250e9a056cebae636aef86dc.json"
+          },
+          {
+            "id": "5b9d1104f3c1618d82e8d71c6f60a5c6",
+            "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+            "image": "",
+            "source": {
+              "id": "coindesk",
+              "name": "CoinDesk",
+              "website": "https://www.coindesk.com",
+              "icon": "https://logo.clearbit.com/coindesk.com"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-04T11:55:07.000Z",
+            "path": "articles/5b9d1104f3c1618d82e8d71c6f60a5c6.json"
           }
         ]
       },
@@ -1037,57 +1037,6 @@
         ]
       },
       {
-        "id": "anthropic",
-        "name": "Anthropic",
-        "type": "company",
-        "icon": "",
-        "count": 3,
-        "articles": [
-          {
-            "id": "9d58f31e665f9b48f5863a291968e7ac",
-            "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-            "image": "https://image.cnbcfm.com/api/v1/image/107422893-1717184417711-gettyimages-1437761046-dsc04600.jpeg?v=1772567367&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-04T13:58:13.000Z",
-            "path": "articles/9d58f31e665f9b48f5863a291968e7ac.json"
-          },
-          {
-            "id": "c4c010fb58b3992c1688d689dafb0906",
-            "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-03T22:06:03.000Z",
-            "path": "articles/c4c010fb58b3992c1688d689dafb0906.json"
-          },
-          {
-            "id": "6c344de5acc6a6c8a7a43af0857733ab",
-            "title": "This Week, Crypto Remembered What Its Name Means",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/eli-ben-sasson-starkware-decrypt-style-gID_7.jpg@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-03T16:31:02.000Z",
-            "path": "articles/6c344de5acc6a6c8a7a43af0857733ab.json"
-          }
-        ]
-      },
-      {
         "id": "etf",
         "name": "ETF",
         "type": "topic",
@@ -1232,6 +1181,43 @@
             "category": "crypto",
             "published_at": "2026-12-03T18:04:54.000Z",
             "path": "articles/933013e1b87c0921fac3d7379ff69c63.json"
+          }
+        ]
+      },
+      {
+        "id": "anthropic",
+        "name": "Anthropic",
+        "type": "company",
+        "icon": "",
+        "count": 2,
+        "articles": [
+          {
+            "id": "c4c010fb58b3992c1688d689dafb0906",
+            "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+            "source": {
+              "id": "decrypt",
+              "name": "Decrypt",
+              "website": "https://decrypt.co",
+              "icon": "https://logo.clearbit.com/decrypt.co"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-03T22:06:03.000Z",
+            "path": "articles/c4c010fb58b3992c1688d689dafb0906.json"
+          },
+          {
+            "id": "6c344de5acc6a6c8a7a43af0857733ab",
+            "title": "This Week, Crypto Remembered What Its Name Means",
+            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/eli-ben-sasson-starkware-decrypt-style-gID_7.jpg@png",
+            "source": {
+              "id": "decrypt",
+              "name": "Decrypt",
+              "website": "https://decrypt.co",
+              "icon": "https://logo.clearbit.com/decrypt.co"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-03T16:31:02.000Z",
+            "path": "articles/6c344de5acc6a6c8a7a43af0857733ab.json"
           }
         ]
       },

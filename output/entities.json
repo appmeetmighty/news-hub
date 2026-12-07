@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T10:01:27.953Z",
-  "total": 23,
+  "updated_at": "2026-12-07T10:15:54.638Z",
+  "total": 24,
   "entities": [
     {
       "id": "btc",
@@ -9,7 +9,7 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 41
+      "count": 40
     },
     {
       "id": "crypto",
@@ -42,6 +42,13 @@
       "count": 9
     },
     {
+      "id": "blockchain",
+      "name": "Blockchain",
+      "type": "topic",
+      "icon": "",
+      "count": 8
+    },
+    {
       "id": "anthropic",
       "symbol": "ANTHROPIC",
       "name": "Anthropic",
@@ -57,14 +64,7 @@
       "type": "crypto",
       "path": "tickers/eth.json",
       "icon": "https://assets.coincap.io/assets/icons/eth@2x.png",
-      "count": 7
-    },
-    {
-      "id": "blockchain",
-      "name": "Blockchain",
-      "type": "topic",
-      "icon": "",
-      "count": 7
+      "count": 6
     },
     {
       "id": "nvda",
@@ -138,6 +138,15 @@
       "type": "topic",
       "icon": "",
       "count": 2
+    },
+    {
+      "id": "gold",
+      "symbol": "GOLD",
+      "name": "Gold",
+      "type": "commodity",
+      "path": "tickers/gold.json",
+      "icon": "",
+      "count": 1
     },
     {
       "id": "spacex",

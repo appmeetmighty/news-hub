@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T04:16:04.941Z",
+  "updated_at": "2026-12-07T04:23:59.702Z",
   "id": "stablecoin",
   "name": "Stablecoin",
   "type": "topic",
-  "total": 1,
+  "total": 2,
   "articles": [
     {
       "id": "c4541701d8d2a3120efe7694d27b41b7",
@@ -30,6 +30,22 @@
       ],
       "published_at": "2026-12-05T13:00:00.000Z",
       "related": [
+        {
+          "id": "027ec87ba6cdb3a9a5bf1d78ed266643",
+          "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/base-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T14:01:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/027ec87ba6cdb3a9a5bf1d78ed266643.json"
+        },
         {
           "id": "2498589cfaf4e3fd462f4ffc68b8c0d5",
           "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
@@ -93,10 +109,38 @@
           "reading_time_minutes": 1,
           "breaking_score": 100,
           "path": "articles/fd8d99601e22881206ecdf5460b2b140.json"
-        },
+        }
+      ],
+      "path": "articles/c4541701d8d2a3120efe7694d27b41b7.json"
+    },
+    {
+      "id": "027ec87ba6cdb3a9a5bf1d78ed266643",
+      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+      "description": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/base-decrypt-style-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
         {
-          "id": "f9dc75bfe90e39941229e40848afc14f",
-          "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+          "id": "stablecoin",
+          "name": "Stablecoin",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-03T14:01:03.000Z",
+      "related": [
+        {
+          "id": "c4541701d8d2a3120efe7694d27b41b7",
+          "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -105,13 +149,77 @@
             "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-05T17:56:00.000Z",
+          "published_at": "2026-12-05T13:00:00.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/f9dc75bfe90e39941229e40848afc14f.json"
+          "path": "articles/c4541701d8d2a3120efe7694d27b41b7.json"
+        },
+        {
+          "id": "deae20c9dc7d691d61822c1590e70a60",
+          "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-B1-decrypt-style-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T16:01:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/deae20c9dc7d691d61822c1590e70a60.json"
+        },
+        {
+          "id": "892f20d938909df93952ce82c7efc0ec",
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T15:18:20.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/892f20d938909df93952ce82c7efc0ec.json"
+        },
+        {
+          "id": "f6910adf95a2920d0b7a0e848997450f",
+          "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/amazon-ergo-decrypt-palette-gID_4-pID_6.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T14:01:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f6910adf95a2920d0b7a0e848997450f.json"
+        },
+        {
+          "id": "6070336a9b4a940acd912a48edc59f96",
+          "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/AI-decrypt-style-03-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T11:37:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/6070336a9b4a940acd912a48edc59f96.json"
         }
       ],
-      "path": "articles/c4541701d8d2a3120efe7694d27b41b7.json"
+      "path": "articles/027ec87ba6cdb3a9a5bf1d78ed266643.json"
     }
   ]
 }

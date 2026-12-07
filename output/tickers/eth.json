@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07T04:16:04.938Z",
+  "updated_at": "2026-12-07T04:23:59.698Z",
   "id": "eth",
   "symbol": "ETH",
   "name": "Ethereum",
   "type": "crypto",
-  "total": 4,
+  "total": 6,
   "articles": [
     {
       "id": "df89eded4c00c0cfcfd9040584ae53c1",
@@ -33,6 +33,22 @@
       ],
       "published_at": "2026-12-06T23:49:31.000Z",
       "related": [
+        {
+          "id": "892f20d938909df93952ce82c7efc0ec",
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T15:18:20.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/892f20d938909df93952ce82c7efc0ec.json"
+        },
         {
           "id": "eb76b172180dc8bd31507da1f0879bbe",
           "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
@@ -66,6 +82,84 @@
           "path": "articles/4f2a43b1704717f5c625025e050ad740.json"
         },
         {
+          "id": "1fd3425105c4bb664e83fdaad06ef83b",
+          "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T11:28:20.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/1fd3425105c4bb664e83fdaad06ef83b.json"
+        },
+        {
+          "id": "b530e61390b7f8d80ba0b605427cd1dd",
+          "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T15:10:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b530e61390b7f8d80ba0b605427cd1dd.json"
+        }
+      ],
+      "path": "articles/df89eded4c00c0cfcfd9040584ae53c1.json"
+    },
+    {
+      "id": "892f20d938909df93952ce82c7efc0ec",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "description": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "eth",
+          "symbol": "ETH",
+          "name": "Ethereum",
+          "type": "crypto",
+          "path": "tickers/eth.json",
+          "icon": "https://assets.coincap.io/assets/icons/eth@2x.png"
+        }
+      ],
+      "published_at": "2026-12-06T15:18:20.000Z",
+      "related": [
+        {
+          "id": "df89eded4c00c0cfcfd9040584ae53c1",
+          "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T23:49:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/df89eded4c00c0cfcfd9040584ae53c1.json"
+        },
+        {
           "id": "b530e61390b7f8d80ba0b605427cd1dd",
           "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
           "image": "",
@@ -82,25 +176,25 @@
           "path": "articles/b530e61390b7f8d80ba0b605427cd1dd.json"
         },
         {
-          "id": "c63a021f8587ad88c51766b6304d26b7",
-          "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg",
+          "id": "1fd3425105c4bb664e83fdaad06ef83b",
+          "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
           "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-07T00:57:00.000Z",
+          "published_at": "2026-12-03T11:28:20.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/c63a021f8587ad88c51766b6304d26b7.json"
+          "path": "articles/1fd3425105c4bb664e83fdaad06ef83b.json"
         },
         {
-          "id": "1349e2ec5f5cf5838a332a8fb71c3360",
-          "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg",
+          "id": "eb76b172180dc8bd31507da1f0879bbe",
+          "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg",
           "source": {
             "id": "cointelegraph",
             "name": "Cointelegraph",
@@ -108,13 +202,29 @@
             "icon": "https://logo.clearbit.com/cointelegraph.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-06T07:40:00.000Z",
+          "published_at": "2026-12-04T13:01:00.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/1349e2ec5f5cf5838a332a8fb71c3360.json"
+          "path": "articles/eb76b172180dc8bd31507da1f0879bbe.json"
+        },
+        {
+          "id": "4f2a43b1704717f5c625025e050ad740",
+          "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T07:17:55.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4f2a43b1704717f5c625025e050ad740.json"
         }
       ],
-      "path": "articles/df89eded4c00c0cfcfd9040584ae53c1.json"
+      "path": "articles/892f20d938909df93952ce82c7efc0ec.json"
     },
     {
       "id": "b530e61390b7f8d80ba0b605427cd1dd",
@@ -149,6 +259,22 @@
       ],
       "published_at": "2026-12-04T15:10:31.000Z",
       "related": [
+        {
+          "id": "892f20d938909df93952ce82c7efc0ec",
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T15:18:20.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/892f20d938909df93952ce82c7efc0ec.json"
+        },
         {
           "id": "4f2a43b1704717f5c625025e050ad740",
           "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
@@ -198,36 +324,20 @@
           "path": "articles/eb76b172180dc8bd31507da1f0879bbe.json"
         },
         {
-          "id": "135364504b96b3d8e20f92300c991bd4",
-          "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-          "image": "",
+          "id": "1fd3425105c4bb664e83fdaad06ef83b",
+          "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-04T12:17:26.000Z",
+          "published_at": "2026-12-03T11:28:20.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/135364504b96b3d8e20f92300c991bd4.json"
-        },
-        {
-          "id": "88008b5d9efebdeb902a33052fa144d0",
-          "title": "Binance announces post-quantum upgrade for blockchain security",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-05T14:23:00.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/88008b5d9efebdeb902a33052fa144d0.json"
+          "path": "articles/1fd3425105c4bb664e83fdaad06ef83b.json"
         }
       ],
       "path": "articles/b530e61390b7f8d80ba0b605427cd1dd.json"
@@ -300,6 +410,22 @@
           "path": "articles/4f2a43b1704717f5c625025e050ad740.json"
         },
         {
+          "id": "892f20d938909df93952ce82c7efc0ec",
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T15:18:20.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/892f20d938909df93952ce82c7efc0ec.json"
+        },
+        {
           "id": "b530e61390b7f8d80ba0b605427cd1dd",
           "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
           "image": "",
@@ -316,36 +442,20 @@
           "path": "articles/b530e61390b7f8d80ba0b605427cd1dd.json"
         },
         {
-          "id": "c63a021f8587ad88c51766b6304d26b7",
-          "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg",
+          "id": "1fd3425105c4bb664e83fdaad06ef83b",
+          "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
           "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-07T00:57:00.000Z",
+          "published_at": "2026-12-03T11:28:20.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/c63a021f8587ad88c51766b6304d26b7.json"
-        },
-        {
-          "id": "98b5f6632f8096dddf0d4a25586fd93e",
-          "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-06T23:18:18.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/98b5f6632f8096dddf0d4a25586fd93e.json"
+          "path": "articles/1fd3425105c4bb664e83fdaad06ef83b.json"
         }
       ],
       "path": "articles/eb76b172180dc8bd31507da1f0879bbe.json"
@@ -426,39 +536,155 @@
           "path": "articles/eb76b172180dc8bd31507da1f0879bbe.json"
         },
         {
-          "id": "88008b5d9efebdeb902a33052fa144d0",
-          "title": "Binance announces post-quantum upgrade for blockchain security",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg",
+          "id": "1fd3425105c4bb664e83fdaad06ef83b",
+          "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
           "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-05T14:23:00.000Z",
+          "published_at": "2026-12-03T11:28:20.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/88008b5d9efebdeb902a33052fa144d0.json"
+          "path": "articles/1fd3425105c4bb664e83fdaad06ef83b.json"
         },
         {
-          "id": "581f285b8308c812b5cc6b96d40815ab",
-          "title": "CFTC sets out public-interest test for prediction markets",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png",
+          "id": "892f20d938909df93952ce82c7efc0ec",
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg@png",
           "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-04T17:48:49.000Z",
+          "published_at": "2026-12-06T15:18:20.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/581f285b8308c812b5cc6b96d40815ab.json"
+          "path": "articles/892f20d938909df93952ce82c7efc0ec.json"
         }
       ],
       "path": "articles/4f2a43b1704717f5c625025e050ad740.json"
+    },
+    {
+      "id": "1fd3425105c4bb664e83fdaad06ef83b",
+      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+      "description": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "eth",
+          "symbol": "ETH",
+          "name": "Ethereum",
+          "type": "crypto",
+          "path": "tickers/eth.json",
+          "icon": "https://assets.coincap.io/assets/icons/eth@2x.png"
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-03T11:28:20.000Z",
+      "related": [
+        {
+          "id": "df89eded4c00c0cfcfd9040584ae53c1",
+          "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T23:49:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/df89eded4c00c0cfcfd9040584ae53c1.json"
+        },
+        {
+          "id": "892f20d938909df93952ce82c7efc0ec",
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T15:18:20.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/892f20d938909df93952ce82c7efc0ec.json"
+        },
+        {
+          "id": "4f2a43b1704717f5c625025e050ad740",
+          "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T07:17:55.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4f2a43b1704717f5c625025e050ad740.json"
+        },
+        {
+          "id": "b530e61390b7f8d80ba0b605427cd1dd",
+          "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T15:10:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b530e61390b7f8d80ba0b605427cd1dd.json"
+        },
+        {
+          "id": "eb76b172180dc8bd31507da1f0879bbe",
+          "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T13:01:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/eb76b172180dc8bd31507da1f0879bbe.json"
+        }
+      ],
+      "path": "articles/1fd3425105c4bb664e83fdaad06ef83b.json"
     }
   ]
 }

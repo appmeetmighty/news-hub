@@ -1,10 +1,132 @@
 {
-  "updated_at": "2026-12-07T02:31:14.238Z",
+  "updated_at": "2026-12-07T02:45:52.167Z",
   "id": "crypto",
   "name": "Crypto",
   "type": "topic",
-  "total": 30,
+  "total": 31,
   "articles": [
+    {
+      "id": "107cd62552772fbf05518722bbc3775d",
+      "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "description": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556431-1795182074431-gettyimages-2224450056-HONG_KONG_CRYPTO.jpeg?v=1795182089&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-07T02:30:31.000Z",
+      "related": [
+        {
+          "id": "f9dc75bfe90e39941229e40848afc14f",
+          "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-05T17:56:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f9dc75bfe90e39941229e40848afc14f.json"
+        },
+        {
+          "id": "fd8d99601e22881206ecdf5460b2b140",
+          "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse ",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T16:31:23.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 100,
+          "path": "articles/fd8d99601e22881206ecdf5460b2b140.json"
+        },
+        {
+          "id": "8ffa7e4db47d6f9d8b14fcc02f5a0a41",
+          "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:40:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/8ffa7e4db47d6f9d8b14fcc02f5a0a41.json"
+        },
+        {
+          "id": "deae20c9dc7d691d61822c1590e70a60",
+          "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-B1-decrypt-style-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T16:01:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/deae20c9dc7d691d61822c1590e70a60.json"
+        },
+        {
+          "id": "6084b4dfc76e5017e0c112e5aea48105",
+          "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-05T14:01:04.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/6084b4dfc76e5017e0c112e5aea48105.json"
+        }
+      ],
+      "path": "articles/107cd62552772fbf05518722bbc3775d.json"
+    },
     {
       "id": "98b5f6632f8096dddf0d4a25586fd93e",
       "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
@@ -3459,6 +3581,22 @@
           "path": "articles/4e6485ad2b900aa768f2f7af4a2706d2.json"
         },
         {
+          "id": "107cd62552772fbf05518722bbc3775d",
+          "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+          "image": "https://image.cnbcfm.com/api/v1/image/108556431-1795182074431-gettyimages-2224450056-HONG_KONG_CRYPTO.jpeg?v=1795182089&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-07T02:30:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/107cd62552772fbf05518722bbc3775d.json"
+        },
+        {
           "id": "137cac6104418bcc3c386cf3e4c54c60",
           "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
           "image": "https://image.cnbcfm.com/api/v1/image/107352730-1703868801733-gettyimages-1892494355-lastday145845_j5gyl9sr.jpeg?v=1730998929&w=1920&h=1080",
@@ -3489,22 +3627,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/a1633668bc14ecbef43d256d0d4e701d.json"
-        },
-        {
-          "id": "f22c7032e9b8620e1b26bd18388de38e",
-          "title": "    SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications\n",
-          "image": "",
-          "source": {
-            "id": "sec-press-releases",
-            "name": "SEC Press Releases",
-            "website": "",
-            "icon": ""
-          },
-          "category": "stocks",
-          "published_at": "2026-12-04T13:55:00.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/f22c7032e9b8620e1b26bd18388de38e.json"
         }
       ],
       "path": "articles/8cf338e180e9a377d0446dc6f71807c6.json"

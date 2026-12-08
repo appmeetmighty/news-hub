@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T13:31:10.155Z",
+  "updated_at": "2026-12-08T18:01:44.288Z",
   "id": "silver",
   "symbol": "SILVER",
   "name": "Silver",
@@ -7,18 +7,18 @@
   "total": 1,
   "articles": [
     {
-      "id": "4ff7dcb7c3fdf642755aa59976c053c3",
-      "title": "Live news: Bitcoin rebounds above $61,000 as AI stocks lead premarket gains",
-      "description": "Nasdaq 100 futures rose 3% ahead of Friday’s shortened U.S. trading session, with AI cloud stocks up 8% and silver jumping 7%.",
+      "id": "e35bc93ee672ed42d76b83a963f2a55b",
+      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+      "description": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-      "image": "",
+      "url": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/image-21-gID_7.png@png",
       "source": {
-        "id": "coindesk",
-        "name": "CoinDesk",
-        "website": "https://www.coindesk.com",
-        "icon": "https://logo.clearbit.com/coindesk.com"
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
       },
       "category": "crypto",
       "entities": [
@@ -31,104 +31,114 @@
           "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
         },
         {
+          "id": "eth",
+          "symbol": "ETH",
+          "name": "Ethereum",
+          "type": "crypto",
+          "path": "tickers/eth.json",
+          "icon": "https://assets.coincap.io/assets/icons/eth@2x.png"
+        },
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        },
+        {
           "id": "silver",
           "symbol": "SILVER",
           "name": "Silver",
           "type": "commodity",
           "path": "tickers/silver.json",
           "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
         }
       ],
-      "published_at": "2026-11-27T11:34:37.000Z",
+      "published_at": "2026-12-08T17:54:43.000Z",
       "related": [
         {
-          "id": "1a7178e9799e819d855ccff432d190de",
-          "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-          "image": "",
+          "id": "5f6d9da74149cfddacbf9878b9aa2058",
+          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+          "image": "https://image.cnbcfm.com/api/v1/image/108565663-1796657536076-108565663-1796657363310-gettyimages-2308164835-AFP_D9QY3XM.jpg?v=1796657557&w=1920&h=1080",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
           },
-          "category": "crypto",
-          "published_at": "2026-11-27T09:49:55.000Z",
+          "category": "stocks",
+          "published_at": "2026-12-08T13:35:52.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/1a7178e9799e819d855ccff432d190de.json"
+          "path": "articles/5f6d9da74149cfddacbf9878b9aa2058.json"
         },
         {
-          "id": "f4441725d6dfa21b2d0c8dde8c5eafdb",
-          "title": "Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving",
-          "image": "",
+          "id": "3b758ece8d98ba0b3bc756fe0ea0c536",
+          "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/bitcoin-dollar-decrypt-style-gID_7.jpg@png",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-11-26T11:17:22.000Z",
+          "published_at": "2026-12-08T16:17:19.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/f4441725d6dfa21b2d0c8dde8c5eafdb.json"
+          "path": "articles/3b758ece8d98ba0b3bc756fe0ea0c536.json"
         },
         {
-          "id": "c71715e4ff5e7b8ab6e91bf1f1003358",
-          "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-          "image": "",
+          "id": "617cc6002916e4a701380e7b84c19c3d",
+          "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/BlackRock-Larry-Fink-decrypt-style-03-gID_7.png@png",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-11-27T12:16:07.000Z",
+          "published_at": "2026-12-08T13:18:00.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/c71715e4ff5e7b8ab6e91bf1f1003358.json"
+          "path": "articles/617cc6002916e4a701380e7b84c19c3d.json"
         },
         {
-          "id": "e679ae62fd45671900417c6590326bc1",
-          "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound ",
-          "image": "",
+          "id": "d59b778833c57ab7bb8d68e4830f2fbf",
+          "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/bitkey-bitcoin-wallet-jack-dorsey-block-decrypt-style-gID_7.jpg@png",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-11-27T11:45:47.000Z",
+          "published_at": "2026-12-08T10:52:16.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/e679ae62fd45671900417c6590326bc1.json"
+          "path": "articles/d59b778833c57ab7bb8d68e4830f2fbf.json"
         },
         {
-          "id": "76b5d598096e62cac741aef5ad4baed8",
-          "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-          "image": "",
+          "id": "786501e731fe5a66a70157c72bb5ee96",
+          "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-11-27T11:22:42.000Z",
+          "published_at": "2026-12-07T22:31:03.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/76b5d598096e62cac741aef5ad4baed8.json"
+          "path": "articles/786501e731fe5a66a70157c72bb5ee96.json"
         }
       ],
-      "path": "articles/4ff7dcb7c3fdf642755aa59976c053c3.json"
+      "path": "articles/e35bc93ee672ed42d76b83a963f2a55b.json"
     }
   ]
 }

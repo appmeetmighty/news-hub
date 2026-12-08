@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T13:31:17.407Z",
+  "updated_at": "2026-12-08T13:45:54.576Z",
   "id": "nvda",
   "symbol": "NVDA",
   "name": "NVIDIA",
   "type": "company",
-  "total": 5,
+  "total": 6,
   "articles": [
     {
       "id": "7cc25ebc69570682ea1fea551331078e",
@@ -37,7 +37,7 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-12-08T11:53:36.000Z",
+      "published_at": "2026-12-08T13:37:21.000Z",
       "related": [
         {
           "id": "2d25048f7cc8c8bddff1641570835cae",
@@ -54,6 +54,22 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/2d25048f7cc8c8bddff1641570835cae.json"
+        },
+        {
+          "id": "5f6d9da74149cfddacbf9878b9aa2058",
+          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+          "image": "https://image.cnbcfm.com/api/v1/image/108565663-1796657536076-108565663-1796657363310-gettyimages-2308164835-AFP_D9QY3XM.jpg?v=1796657557&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T13:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5f6d9da74149cfddacbf9878b9aa2058.json"
         },
         {
           "id": "0c79a0dc2a3de1ecfa0272884ed050ea",
@@ -102,11 +118,105 @@
           "reading_time_minutes": 1,
           "breaking_score": 50,
           "path": "articles/5ed9c91f9ebe45e64ebe96bb515deee5.json"
+        }
+      ],
+      "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
+    },
+    {
+      "id": "5f6d9da74149cfddacbf9878b9aa2058",
+      "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+      "description": "The S&P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565663-1796657536076-108565663-1796657363310-gettyimages-2308164835-AFP_D9QY3XM.jpg?v=1796657557&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
         },
         {
-          "id": "feb341fe3e77d8a49b4f4bc4390b0097",
-          "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-          "image": "https://image.cnbcfm.com/api/v1/image/108566148-1796717024483-gettyimages-2307616792-AFP_D9JG4PW.jpeg?v=1796720291&w=1920&h=1080",
+          "id": "tsla",
+          "symbol": "TSLA",
+          "name": "Tesla",
+          "type": "company",
+          "path": "tickers/tsla.json",
+          "icon": "https://logo.clearbit.com/tesla.com"
+        },
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        }
+      ],
+      "published_at": "2026-12-08T13:35:52.000Z",
+      "related": [
+        {
+          "id": "6d7e587195d288eec3bea9cb4302fa5a",
+          "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/elon-musk-decrypt-style-03-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-07T18:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 50,
+          "path": "articles/6d7e587195d288eec3bea9cb4302fa5a.json"
+        },
+        {
+          "id": "353cdf41a7a27ba54e049854e9ea4969",
+          "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98NWD44PFFMBTSD7W9P0MH1/article-covers-159187-bitcoin-fomc-reaction-btc-price-new-76-5-k-record-1280x853.webp",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-07T17:17:35.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/353cdf41a7a27ba54e049854e9ea4969.json"
+        },
+        {
+          "id": "8c1ffd283d9f368e26a6fd0249603f69",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T18:15:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+        },
+        {
+          "id": "194113d9f87fbcc8b568fa0fdc33c798",
+          "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+          "image": "https://image.cnbcfm.com/api/v1/image/108565508-1796646130228-gettyimages-2307677997-Bitcoin.jpeg?v=1796646190&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -114,13 +224,29 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T13:12:17.000Z",
+          "published_at": "2026-12-07T19:53:26.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/194113d9f87fbcc8b568fa0fdc33c798.json"
+        },
+        {
+          "id": "b6efc0d52e51d3dc81abd2fd18fc311e",
+          "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+          "image": "https://image.cnbcfm.com/api/v1/image/108564775-1796404692384-gettyimages-2307590031-cfoto-bitcoin261204_npTn3.jpeg?v=1796404732&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T02:14:58.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/feb341fe3e77d8a49b4f4bc4390b0097.json"
+          "path": "articles/b6efc0d52e51d3dc81abd2fd18fc311e.json"
         }
       ],
-      "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
+      "path": "articles/5f6d9da74149cfddacbf9878b9aa2058.json"
     },
     {
       "id": "2d25048f7cc8c8bddff1641570835cae",
@@ -160,10 +286,26 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T11:53:36.000Z",
+          "published_at": "2026-12-08T13:37:21.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
+        },
+        {
+          "id": "5f6d9da74149cfddacbf9878b9aa2058",
+          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+          "image": "https://image.cnbcfm.com/api/v1/image/108565663-1796657536076-108565663-1796657363310-gettyimages-2308164835-AFP_D9QY3XM.jpg?v=1796657557&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T13:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5f6d9da74149cfddacbf9878b9aa2058.json"
         },
         {
           "id": "0c79a0dc2a3de1ecfa0272884ed050ea",
@@ -212,22 +354,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/03c2daa83f415f496f582af3804b4761.json"
-        },
-        {
-          "id": "d353ed39870938625b3f85fbb0aa1ebf",
-          "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
-          "image": "https://image.cnbcfm.com/api/v1/image/107169697-1671643222404-gettyimages-1322560903-grose48407.jpeg?v=1759498233&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-08T13:13:00.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/d353ed39870938625b3f85fbb0aa1ebf.json"
         }
       ],
       "path": "articles/2d25048f7cc8c8bddff1641570835cae.json"
@@ -268,6 +394,22 @@
       "published_at": "2026-12-07T19:34:51.000Z",
       "related": [
         {
+          "id": "5f6d9da74149cfddacbf9878b9aa2058",
+          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+          "image": "https://image.cnbcfm.com/api/v1/image/108565663-1796657536076-108565663-1796657363310-gettyimages-2308164835-AFP_D9QY3XM.jpg?v=1796657557&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T13:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5f6d9da74149cfddacbf9878b9aa2058.json"
+        },
+        {
           "id": "2d25048f7cc8c8bddff1641570835cae",
           "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
           "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&w=1920&h=1080",
@@ -294,7 +436,7 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T11:53:36.000Z",
+          "published_at": "2026-12-08T13:37:21.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
@@ -330,22 +472,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/03c2daa83f415f496f582af3804b4761.json"
-        },
-        {
-          "id": "612de5104f07408e37c95560142a6aec",
-          "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-          "image": "https://image.cnbcfm.com/api/v1/image/108239055-1786622268565-108239055-1765291336487-gettyimages-2250242669-ah807476.jpg?v=1786622289&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-08T12:35:41.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/612de5104f07408e37c95560142a6aec.json"
         }
       ],
       "path": "articles/0c79a0dc2a3de1ecfa0272884ed050ea.json"
@@ -394,6 +520,22 @@
           "path": "articles/03c2daa83f415f496f582af3804b4761.json"
         },
         {
+          "id": "5f6d9da74149cfddacbf9878b9aa2058",
+          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+          "image": "https://image.cnbcfm.com/api/v1/image/108565663-1796657536076-108565663-1796657363310-gettyimages-2308164835-AFP_D9QY3XM.jpg?v=1796657557&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T13:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5f6d9da74149cfddacbf9878b9aa2058.json"
+        },
+        {
           "id": "2d25048f7cc8c8bddff1641570835cae",
           "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
           "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&w=1920&h=1080",
@@ -436,26 +578,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T11:53:36.000Z",
+          "published_at": "2026-12-08T13:37:21.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
-        },
-        {
-          "id": "617cc6002916e4a701380e7b84c19c3d",
-          "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/BlackRock-Larry-Fink-decrypt-style-03-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-08T13:18:00.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/617cc6002916e4a701380e7b84c19c3d.json"
         }
       ],
       "path": "articles/5ed9c91f9ebe45e64ebe96bb515deee5.json"
@@ -514,7 +640,7 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T11:53:36.000Z",
+          "published_at": "2026-12-08T13:37:21.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
@@ -552,20 +678,20 @@
           "path": "articles/0c79a0dc2a3de1ecfa0272884ed050ea.json"
         },
         {
-          "id": "354624fde4dae4633c8db51005ef2a8b",
-          "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/Cozy-Living-Room-TV-Interface-gID_7.png@png",
+          "id": "5f6d9da74149cfddacbf9878b9aa2058",
+          "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+          "image": "https://image.cnbcfm.com/api/v1/image/108565663-1796657536076-108565663-1796657363310-gettyimages-2308164835-AFP_D9QY3XM.jpg?v=1796657557&w=1920&h=1080",
           "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
           },
-          "category": "crypto",
-          "published_at": "2026-12-07T21:36:04.000Z",
+          "category": "stocks",
+          "published_at": "2026-12-08T13:35:52.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/354624fde4dae4633c8db51005ef2a8b.json"
+          "path": "articles/5f6d9da74149cfddacbf9878b9aa2058.json"
         }
       ],
       "path": "articles/03c2daa83f415f496f582af3804b4761.json"

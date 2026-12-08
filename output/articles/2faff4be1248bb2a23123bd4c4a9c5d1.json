@@ -1,9 +1,9 @@
 {
   "id": "2faff4be1248bb2a23123bd4c4a9c5d1",
-  "title": "Live updates: Bitcoin trades near $47,000 as quantum upgrade debated, markets brace for Fed rate hike",
+  "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
   "description": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike.",
   "reading_time_minutes": 1,
-  "breaking_score": 55,
+  "breaking_score": 100,
   "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
   "image": "",
   "source": {
@@ -21,6 +21,14 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+    },
+    {
+      "id": "anthropic",
+      "symbol": "ANTHROPIC",
+      "name": "Anthropic",
+      "type": "company",
+      "path": "tickers/anthropic.json",
+      "icon": ""
     }
   ],
   "published_at": "2026-12-08T12:44:07.000Z",
@@ -42,8 +50,24 @@
       "path": "articles/f65b694b26267718b56b5d381cef0936.json"
     },
     {
-      "id": "e5b4762ea8184aeab6367be6d3469ca2",
-      "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
+      "id": "126f0e756a157df03d79e936774929f2",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1795129353&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "published_at": "2026-12-08T18:45:35.000Z",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "path": "articles/126f0e756a157df03d79e936774929f2.json"
+    },
+    {
+      "id": "db30f800c4922ae075344960f06b46da",
+      "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
       "image": "",
       "source": {
         "id": "coindesk",
@@ -52,58 +76,42 @@
         "icon": "https://logo.clearbit.com/coindesk.com"
       },
       "category": "crypto",
-      "published_at": "2026-12-08T11:15:07.000Z",
+      "published_at": "2026-12-08T15:30:25.000Z",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "path": "articles/e5b4762ea8184aeab6367be6d3469ca2.json"
+      "path": "articles/db30f800c4922ae075344960f06b46da.json"
     },
     {
-      "id": "3f418437589163f9016ba9bb662fc3bf",
-      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg",
+      "id": "0ca6ee2905c949684c8c9a4d4f691ba7",
+      "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
+      "image": "",
       "source": {
-        "id": "cointelegraph",
-        "name": "Cointelegraph",
-        "website": "https://cointelegraph.com",
-        "icon": "https://logo.clearbit.com/cointelegraph.com"
+        "id": "coindesk",
+        "name": "CoinDesk",
+        "website": "https://www.coindesk.com",
+        "icon": "https://logo.clearbit.com/coindesk.com"
       },
       "category": "crypto",
-      "published_at": "2026-12-08T05:57:10.000Z",
+      "published_at": "2026-12-08T12:49:16.000Z",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "path": "articles/3f418437589163f9016ba9bb662fc3bf.json"
+      "path": "articles/0ca6ee2905c949684c8c9a4d4f691ba7.json"
     },
     {
-      "id": "f2c527468b79fdf6c61d883408d23e44",
-      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp",
+      "id": "750e1dad23fb196299b5e98a933f0318",
+      "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
+      "image": "",
       "source": {
-        "id": "cointelegraph",
-        "name": "Cointelegraph",
-        "website": "https://cointelegraph.com",
-        "icon": "https://logo.clearbit.com/cointelegraph.com"
+        "id": "coindesk",
+        "name": "CoinDesk",
+        "website": "https://www.coindesk.com",
+        "icon": "https://logo.clearbit.com/coindesk.com"
       },
       "category": "crypto",
-      "published_at": "2026-12-08T17:01:59.000Z",
+      "published_at": "2026-12-08T12:15:00.000Z",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "path": "articles/f2c527468b79fdf6c61d883408d23e44.json"
-    },
-    {
-      "id": "df2ab25126b81a49f6721c3524f45619",
-      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B0WJVKJ4TVGKKRKMW3A7VZ/magazineq-day-bitcoin-faces-6-massive-problems-upgrading-to-post-quantum.jpg",
-      "source": {
-        "id": "cointelegraph",
-        "name": "Cointelegraph",
-        "website": "https://cointelegraph.com",
-        "icon": "https://logo.clearbit.com/cointelegraph.com"
-      },
-      "category": "crypto",
-      "published_at": "2026-12-08T15:43:28.000Z",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "path": "articles/df2ab25126b81a49f6721c3524f45619.json"
+      "path": "articles/750e1dad23fb196299b5e98a933f0318.json"
     }
   ]
 }

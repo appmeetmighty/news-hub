@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-08T18:31:13.236Z",
+  "updated_at": "2026-12-08T18:46:09.909Z",
   "id": "anthropic",
   "symbol": "ANTHROPIC",
   "name": "Anthropic",
   "type": "company",
-  "total": 5,
+  "total": 2,
   "articles": [
     {
       "id": "126f0e756a157df03d79e936774929f2",
       "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "description": "",
+      "description": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
       "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
@@ -23,6 +23,14 @@
       "category": "stocks",
       "entities": [
         {
+          "id": "openai",
+          "symbol": "OPENAI",
+          "name": "OpenAI",
+          "type": "company",
+          "path": "tickers/openai.json",
+          "icon": ""
+        },
+        {
           "id": "anthropic",
           "symbol": "ANTHROPIC",
           "name": "Anthropic",
@@ -37,71 +45,39 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-12-08T18:27:22.000Z",
+      "published_at": "2026-12-08T18:45:35.000Z",
       "related": [
         {
-          "id": "195c0880b30c0dafb9ff57c69bb12b51",
-          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg@png",
+          "id": "2faff4be1248bb2a23123bd4c4a9c5d1",
+          "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
+          "image": "",
           "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-08T10:12:57.000Z",
+          "published_at": "2026-12-08T12:44:07.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 15,
-          "path": "articles/195c0880b30c0dafb9ff57c69bb12b51.json"
+          "breaking_score": 100,
+          "path": "articles/2faff4be1248bb2a23123bd4c4a9c5d1.json"
         },
         {
-          "id": "6070336a9b4a940acd912a48edc59f96",
-          "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/AI-decrypt-style-03-gID_7.png@png",
+          "id": "6fca089380286df8162eec90a611abaf",
+          "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg",
           "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-06T11:37:58.000Z",
+          "published_at": "2026-12-08T11:00:47.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6070336a9b4a940acd912a48edc59f96.json"
-        },
-        {
-          "id": "6bee45e4fb12a5826cfa4d7417cf5bde",
-          "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/NSA-decrypt-style-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T10:40:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6bee45e4fb12a5826cfa4d7417cf5bde.json"
-        },
-        {
-          "id": "e52ba204ca1925c38dc9502f3cee698c",
-          "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T16:25:06.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/e52ba204ca1925c38dc9502f3cee698c.json"
+          "breaking_score": 60,
+          "path": "articles/6fca089380286df8162eec90a611abaf.json"
         },
         {
           "id": "b84a1dd690088859fedcfddab9d59d27",
@@ -114,123 +90,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T18:25:40.000Z",
+          "published_at": "2026-12-08T18:44:42.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 45,
           "path": "articles/b84a1dd690088859fedcfddab9d59d27.json"
-        }
-      ],
-      "path": "articles/126f0e756a157df03d79e936774929f2.json"
-    },
-    {
-      "id": "195c0880b30c0dafb9ff57c69bb12b51",
-      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-      "description": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
-      "reading_time_minutes": 1,
-      "breaking_score": 15,
-      "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg@png",
-      "source": {
-        "id": "decrypt",
-        "name": "Decrypt",
-        "website": "https://decrypt.co",
-        "icon": "https://logo.clearbit.com/decrypt.co"
-      },
-      "category": "crypto",
-      "entities": [
-        {
-          "id": "openai",
-          "symbol": "OPENAI",
-          "name": "OpenAI",
-          "type": "company",
-          "path": "tickers/openai.json",
-          "icon": ""
         },
         {
-          "id": "anthropic",
-          "symbol": "ANTHROPIC",
-          "name": "Anthropic",
-          "type": "company",
-          "path": "tickers/anthropic.json",
-          "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
-        }
-      ],
-      "published_at": "2026-12-08T10:12:57.000Z",
-      "related": [
-        {
-          "id": "6070336a9b4a940acd912a48edc59f96",
-          "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/AI-decrypt-style-03-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-06T11:37:58.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6070336a9b4a940acd912a48edc59f96.json"
-        },
-        {
-          "id": "6bee45e4fb12a5826cfa4d7417cf5bde",
-          "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/NSA-decrypt-style-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T10:40:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6bee45e4fb12a5826cfa4d7417cf5bde.json"
-        },
-        {
-          "id": "e52ba204ca1925c38dc9502f3cee698c",
-          "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T16:25:06.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/e52ba204ca1925c38dc9502f3cee698c.json"
-        },
-        {
-          "id": "6fca089380286df8162eec90a611abaf",
-          "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-08T11:00:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 60,
-          "path": "articles/6fca089380286df8162eec90a611abaf.json"
-        },
-        {
-          "id": "126f0e756a157df03d79e936774929f2",
-          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-          "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1795129353&w=1920&h=1080",
+          "id": "022b1c507dd4b55808c2b086016efc82",
+          "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
+          "image": "https://image.cnbcfm.com/api/v1/image/108312660-1779901825216-gettyimages-1087690344-220_CENTRAL_PARK_SOUTH.jpeg?v=1779907100&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -238,291 +106,43 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T18:27:22.000Z",
+          "published_at": "2026-12-08T18:33:07.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/126f0e756a157df03d79e936774929f2.json"
+          "path": "articles/022b1c507dd4b55808c2b086016efc82.json"
+        },
+        {
+          "id": "3c6cebe8dd02b003f4a9d2820b4e25d3",
+          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+          "image": "https://image.cnbcfm.com/api/v1/image/108566379-1796738524716-gettyimages-2308306938-AFP_D9UV939.jpeg?v=1796738546&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T17:13:26.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/3c6cebe8dd02b003f4a9d2820b4e25d3.json"
         }
       ],
-      "path": "articles/195c0880b30c0dafb9ff57c69bb12b51.json"
+      "path": "articles/126f0e756a157df03d79e936774929f2.json"
     },
     {
-      "id": "e52ba204ca1925c38dc9502f3cee698c",
-      "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-      "description": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that their findings don't affect post-quantum standards.",
+      "id": "2faff4be1248bb2a23123bd4c4a9c5d1",
+      "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
+      "description": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike.",
       "reading_time_minutes": 1,
-      "breaking_score": 25,
-      "url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg@png",
+      "breaking_score": 100,
+      "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+      "image": "",
       "source": {
-        "id": "decrypt",
-        "name": "Decrypt",
-        "website": "https://decrypt.co",
-        "icon": "https://logo.clearbit.com/decrypt.co"
-      },
-      "category": "crypto",
-      "entities": [
-        {
-          "id": "eth",
-          "symbol": "ETH",
-          "name": "Ethereum",
-          "type": "crypto",
-          "path": "tickers/eth.json",
-          "icon": "https://assets.coincap.io/assets/icons/eth@2x.png"
-        },
-        {
-          "id": "openai",
-          "symbol": "OPENAI",
-          "name": "OpenAI",
-          "type": "company",
-          "path": "tickers/openai.json",
-          "icon": ""
-        },
-        {
-          "id": "anthropic",
-          "symbol": "ANTHROPIC",
-          "name": "Anthropic",
-          "type": "company",
-          "path": "tickers/anthropic.json",
-          "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
-        }
-      ],
-      "published_at": "2026-12-07T16:25:06.000Z",
-      "related": [
-        {
-          "id": "195c0880b30c0dafb9ff57c69bb12b51",
-          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-08T10:12:57.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 15,
-          "path": "articles/195c0880b30c0dafb9ff57c69bb12b51.json"
-        },
-        {
-          "id": "6bee45e4fb12a5826cfa4d7417cf5bde",
-          "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/NSA-decrypt-style-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T10:40:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6bee45e4fb12a5826cfa4d7417cf5bde.json"
-        },
-        {
-          "id": "6070336a9b4a940acd912a48edc59f96",
-          "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/AI-decrypt-style-03-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-06T11:37:58.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6070336a9b4a940acd912a48edc59f96.json"
-        },
-        {
-          "id": "892f20d938909df93952ce82c7efc0ec",
-          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-06T15:18:20.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/892f20d938909df93952ce82c7efc0ec.json"
-        },
-        {
-          "id": "e35bc93ee672ed42d76b83a963f2a55b",
-          "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/image-21-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-08T17:54:43.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/e35bc93ee672ed42d76b83a963f2a55b.json"
-        }
-      ],
-      "path": "articles/e52ba204ca1925c38dc9502f3cee698c.json"
-    },
-    {
-      "id": "6bee45e4fb12a5826cfa4d7417cf5bde",
-      "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-      "description": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/NSA-decrypt-style-gID_7.jpg@png",
-      "source": {
-        "id": "decrypt",
-        "name": "Decrypt",
-        "website": "https://decrypt.co",
-        "icon": "https://logo.clearbit.com/decrypt.co"
-      },
-      "category": "crypto",
-      "entities": [
-        {
-          "id": "googl",
-          "symbol": "GOOGL",
-          "name": "Google",
-          "type": "company",
-          "path": "tickers/googl.json",
-          "icon": "https://logo.clearbit.com/google.com"
-        },
-        {
-          "id": "openai",
-          "symbol": "OPENAI",
-          "name": "OpenAI",
-          "type": "company",
-          "path": "tickers/openai.json",
-          "icon": ""
-        },
-        {
-          "id": "anthropic",
-          "symbol": "ANTHROPIC",
-          "name": "Anthropic",
-          "type": "company",
-          "path": "tickers/anthropic.json",
-          "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
-        }
-      ],
-      "published_at": "2026-12-07T10:40:03.000Z",
-      "related": [
-        {
-          "id": "195c0880b30c0dafb9ff57c69bb12b51",
-          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-08T10:12:57.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 15,
-          "path": "articles/195c0880b30c0dafb9ff57c69bb12b51.json"
-        },
-        {
-          "id": "6070336a9b4a940acd912a48edc59f96",
-          "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/AI-decrypt-style-03-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-06T11:37:58.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6070336a9b4a940acd912a48edc59f96.json"
-        },
-        {
-          "id": "e52ba204ca1925c38dc9502f3cee698c",
-          "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T16:25:06.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/e52ba204ca1925c38dc9502f3cee698c.json"
-        },
-        {
-          "id": "126b17c1dcbd3e43ec8122ab033c2eb1",
-          "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-04T16:57:10.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
-        },
-        {
-          "id": "6fca089380286df8162eec90a611abaf",
-          "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-08T11:00:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 60,
-          "path": "articles/6fca089380286df8162eec90a611abaf.json"
-        }
-      ],
-      "path": "articles/6bee45e4fb12a5826cfa4d7417cf5bde.json"
-    },
-    {
-      "id": "6070336a9b4a940acd912a48edc59f96",
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "description": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/AI-decrypt-style-03-gID_7.png@png",
-      "source": {
-        "id": "decrypt",
-        "name": "Decrypt",
-        "website": "https://decrypt.co",
-        "icon": "https://logo.clearbit.com/decrypt.co"
+        "id": "coindesk",
+        "name": "CoinDesk",
+        "website": "https://www.coindesk.com",
+        "icon": "https://logo.clearbit.com/coindesk.com"
       },
       "category": "crypto",
       "entities": [
@@ -535,112 +155,98 @@
           "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
         },
         {
-          "id": "openai",
-          "symbol": "OPENAI",
-          "name": "OpenAI",
-          "type": "company",
-          "path": "tickers/openai.json",
-          "icon": ""
-        },
-        {
           "id": "anthropic",
           "symbol": "ANTHROPIC",
           "name": "Anthropic",
           "type": "company",
           "path": "tickers/anthropic.json",
           "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
         }
       ],
-      "published_at": "2026-12-06T11:37:58.000Z",
+      "published_at": "2026-12-08T12:44:07.000Z",
       "related": [
         {
-          "id": "195c0880b30c0dafb9ff57c69bb12b51",
-          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg@png",
+          "id": "f65b694b26267718b56b5d381cef0936",
+          "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+          "image": "",
           "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-08T10:12:57.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 15,
-          "path": "articles/195c0880b30c0dafb9ff57c69bb12b51.json"
-        },
-        {
-          "id": "6bee45e4fb12a5826cfa4d7417cf5bde",
-          "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/NSA-decrypt-style-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T10:40:03.000Z",
+          "published_at": "2026-12-08T01:27:08.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/6bee45e4fb12a5826cfa4d7417cf5bde.json"
+          "path": "articles/f65b694b26267718b56b5d381cef0936.json"
         },
         {
-          "id": "e52ba204ca1925c38dc9502f3cee698c",
-          "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg@png",
+          "id": "126f0e756a157df03d79e936774929f2",
+          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+          "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1795129353&w=1920&h=1080",
           "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
           },
-          "category": "crypto",
-          "published_at": "2026-12-07T16:25:06.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/e52ba204ca1925c38dc9502f3cee698c.json"
-        },
-        {
-          "id": "b07a8bd2e1b81757dc5a8ab47e8ada00",
-          "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/michael-saylor-bitcoin-lightning-x-twitter-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T13:51:41.000Z",
+          "category": "stocks",
+          "published_at": "2026-12-08T18:45:35.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/b07a8bd2e1b81757dc5a8ab47e8ada00.json"
+          "path": "articles/126f0e756a157df03d79e936774929f2.json"
         },
         {
-          "id": "8c1ffd283d9f368e26a6fd0249603f69",
-          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png@png",
+          "id": "db30f800c4922ae075344960f06b46da",
+          "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
+          "image": "",
           "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-04T18:15:47.000Z",
+          "published_at": "2026-12-08T15:30:25.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/8c1ffd283d9f368e26a6fd0249603f69.json"
+          "path": "articles/db30f800c4922ae075344960f06b46da.json"
+        },
+        {
+          "id": "0ca6ee2905c949684c8c9a4d4f691ba7",
+          "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-08T12:49:16.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0ca6ee2905c949684c8c9a4d4f691ba7.json"
+        },
+        {
+          "id": "750e1dad23fb196299b5e98a933f0318",
+          "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-08T12:15:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/750e1dad23fb196299b5e98a933f0318.json"
         }
       ],
-      "path": "articles/6070336a9b4a940acd912a48edc59f96.json"
+      "path": "articles/2faff4be1248bb2a23123bd4c4a9c5d1.json"
     }
   ]
 }

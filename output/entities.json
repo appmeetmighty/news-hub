@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:31:11.657Z",
+  "updated_at": "2026-12-08T15:45:56.620Z",
   "total": 24,
   "entities": [
     {
@@ -16,7 +16,7 @@
       "name": "Crypto",
       "type": "topic",
       "icon": "",
-      "count": 25
+      "count": 26
     },
     {
       "id": "regulation",
@@ -33,6 +33,15 @@
       "count": 18
     },
     {
+      "id": "blk",
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "type": "company",
+      "path": "tickers/blk.json",
+      "icon": "https://logo.clearbit.com/blackrock.com",
+      "count": 6
+    },
+    {
       "id": "stablecoin",
       "name": "Stablecoin",
       "type": "topic",
@@ -40,19 +49,10 @@
       "count": 6
     },
     {
-      "id": "etf",
-      "name": "ETF",
+      "id": "blockchain",
+      "name": "Blockchain",
       "type": "topic",
       "icon": "",
-      "count": 6
-    },
-    {
-      "id": "blk",
-      "symbol": "BLK",
-      "name": "BlackRock",
-      "type": "company",
-      "path": "tickers/blk.json",
-      "icon": "https://logo.clearbit.com/blackrock.com",
       "count": 5
     },
     {
@@ -62,6 +62,13 @@
       "type": "company",
       "path": "tickers/tsla.json",
       "icon": "https://logo.clearbit.com/tesla.com",
+      "count": 5
+    },
+    {
+      "id": "etf",
+      "name": "ETF",
+      "type": "topic",
+      "icon": "",
       "count": 5
     },
     {
@@ -92,9 +99,11 @@
       "count": 4
     },
     {
-      "id": "blockchain",
-      "name": "Blockchain",
-      "type": "topic",
+      "id": "anthropic",
+      "symbol": "ANTHROPIC",
+      "name": "Anthropic",
+      "type": "company",
+      "path": "tickers/anthropic.json",
       "icon": "",
       "count": 4
     },
@@ -105,16 +114,7 @@
       "type": "commodity",
       "path": "tickers/gold.json",
       "icon": "",
-      "count": 4
-    },
-    {
-      "id": "anthropic",
-      "symbol": "ANTHROPIC",
-      "name": "Anthropic",
-      "type": "company",
-      "path": "tickers/anthropic.json",
-      "icon": "",
-      "count": 4
+      "count": 3
     },
     {
       "id": "mining",

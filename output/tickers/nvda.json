@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T11:45:54.547Z",
+  "updated_at": "2026-12-08T12:01:29.534Z",
   "id": "nvda",
   "symbol": "NVDA",
   "name": "NVIDIA",
   "type": "company",
-  "total": 4,
+  "total": 5,
   "articles": [
     {
       "id": "7cc25ebc69570682ea1fea551331078e",
@@ -37,8 +37,24 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-12-08T11:00:01.000Z",
+      "published_at": "2026-12-08T11:53:36.000Z",
       "related": [
+        {
+          "id": "2d25048f7cc8c8bddff1641570835cae",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T00:00:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2d25048f7cc8c8bddff1641570835cae.json"
+        },
         {
           "id": "0c79a0dc2a3de1ecfa0272884ed050ea",
           "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
@@ -102,11 +118,41 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/feb341fe3e77d8a49b4f4bc4390b0097.json"
-        },
+        }
+      ],
+      "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
+    },
+    {
+      "id": "2d25048f7cc8c8bddff1641570835cae",
+      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+      "description": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
         {
-          "id": "b6efc0d52e51d3dc81abd2fd18fc311e",
-          "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-          "image": "https://image.cnbcfm.com/api/v1/image/108564775-1796404692384-gettyimages-2307590031-cfoto-bitcoin261204_npTn3.jpeg?v=1796404732&w=1920&h=1080",
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        }
+      ],
+      "published_at": "2026-12-08T00:00:31.000Z",
+      "related": [
+        {
+          "id": "7cc25ebc69570682ea1fea551331078e",
+          "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+          "image": "https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1796408799&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -114,13 +160,77 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T02:14:58.000Z",
+          "published_at": "2026-12-08T11:53:36.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/b6efc0d52e51d3dc81abd2fd18fc311e.json"
+          "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
+        },
+        {
+          "id": "0c79a0dc2a3de1ecfa0272884ed050ea",
+          "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+          "image": "https://image.cnbcfm.com/api/v1/image/108564849-1796409237254-Trump-26338667195013-AP.jpg?v=1796409293&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-07T19:34:51.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0c79a0dc2a3de1ecfa0272884ed050ea.json"
+        },
+        {
+          "id": "5ed9c91f9ebe45e64ebe96bb515deee5",
+          "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-07T19:02:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 50,
+          "path": "articles/5ed9c91f9ebe45e64ebe96bb515deee5.json"
+        },
+        {
+          "id": "03c2daa83f415f496f582af3804b4761",
+          "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T10:36:15.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/03c2daa83f415f496f582af3804b4761.json"
+        },
+        {
+          "id": "d353ed39870938625b3f85fbb0aa1ebf",
+          "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
+          "image": "https://image.cnbcfm.com/api/v1/image/108215460-1761152282491-gettyimages-2160026066-tdp-l-branding_028.jpeg?v=1761152410&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T11:30:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d353ed39870938625b3f85fbb0aa1ebf.json"
         }
       ],
-      "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
+      "path": "articles/2d25048f7cc8c8bddff1641570835cae.json"
     },
     {
       "id": "0c79a0dc2a3de1ecfa0272884ed050ea",
@@ -158,6 +268,22 @@
       "published_at": "2026-12-07T19:34:51.000Z",
       "related": [
         {
+          "id": "2d25048f7cc8c8bddff1641570835cae",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T00:00:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2d25048f7cc8c8bddff1641570835cae.json"
+        },
+        {
           "id": "7cc25ebc69570682ea1fea551331078e",
           "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
           "image": "https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1796408799&w=1920&h=1080",
@@ -168,7 +294,7 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T11:00:01.000Z",
+          "published_at": "2026-12-08T11:53:36.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
@@ -220,22 +346,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/30753f615ad33fb3f3b5c4e4322633fc.json"
-        },
-        {
-          "id": "05a810ffba61988a8581926e3c209916",
-          "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
-          "image": "https://image.cnbcfm.com/api/v1/image/108562161-1796184224418-gettyimages-2306748017-vcg111684803549.jpeg?v=1796184249&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-08T00:55:47.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/05a810ffba61988a8581926e3c209916.json"
         }
       ],
       "path": "articles/0c79a0dc2a3de1ecfa0272884ed050ea.json"
@@ -284,6 +394,22 @@
           "path": "articles/03c2daa83f415f496f582af3804b4761.json"
         },
         {
+          "id": "2d25048f7cc8c8bddff1641570835cae",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T00:00:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2d25048f7cc8c8bddff1641570835cae.json"
+        },
+        {
           "id": "0c79a0dc2a3de1ecfa0272884ed050ea",
           "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
           "image": "https://image.cnbcfm.com/api/v1/image/108564849-1796409237254-Trump-26338667195013-AP.jpg?v=1796409293&w=1920&h=1080",
@@ -310,31 +436,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T11:00:01.000Z",
+          "published_at": "2026-12-08T11:53:36.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
         },
         {
-          "id": "48c062c21243982db607608b978625d4",
-          "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-08T11:37:00.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 55,
-          "path": "articles/48c062c21243982db607608b978625d4.json"
-        },
-        {
-          "id": "d59b778833c57ab7bb8d68e4830f2fbf",
-          "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/bitkey-bitcoin-wallet-jack-dorsey-block-decrypt-style-gID_7.jpg@png",
+          "id": "041a6faf76f27c592a4a3c60ad1926e1",
+          "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/eu-flag-gID_7.jpg@png",
           "source": {
             "id": "decrypt",
             "name": "Decrypt",
@@ -342,10 +452,10 @@
             "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-08T10:52:16.000Z",
+          "published_at": "2026-12-08T11:59:29.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/d59b778833c57ab7bb8d68e4830f2fbf.json"
+          "path": "articles/041a6faf76f27c592a4a3c60ad1926e1.json"
         }
       ],
       "path": "articles/5ed9c91f9ebe45e64ebe96bb515deee5.json"
@@ -404,10 +514,26 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T11:00:01.000Z",
+          "published_at": "2026-12-08T11:53:36.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/7cc25ebc69570682ea1fea551331078e.json"
+        },
+        {
+          "id": "2d25048f7cc8c8bddff1641570835cae",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-08T00:00:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2d25048f7cc8c8bddff1641570835cae.json"
         },
         {
           "id": "0c79a0dc2a3de1ecfa0272884ed050ea",
@@ -440,22 +566,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/354624fde4dae4633c8db51005ef2a8b.json"
-        },
-        {
-          "id": "f6910adf95a2920d0b7a0e848997450f",
-          "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/amazon-ergo-decrypt-palette-gID_4-pID_6.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-06T14:01:02.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/f6910adf95a2920d0b7a0e848997450f.json"
         }
       ],
       "path": "articles/03c2daa83f415f496f582af3804b4761.json"

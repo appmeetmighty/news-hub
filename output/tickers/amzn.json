@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T01:16:06.520Z",
+  "updated_at": "2026-12-08T01:31:09.634Z",
   "id": "amzn",
   "symbol": "AMZN",
   "name": "Amazon",
   "type": "company",
-  "total": 1,
+  "total": 2,
   "articles": [
     {
       "id": "b0ac3560788c76b53e861ed33cb57756",
@@ -33,6 +33,22 @@
       ],
       "published_at": "2026-12-07T17:25:28.000Z",
       "related": [
+        {
+          "id": "f6910adf95a2920d0b7a0e848997450f",
+          "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/amazon-ergo-decrypt-palette-gID_4-pID_6.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-06T14:01:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f6910adf95a2920d0b7a0e848997450f.json"
+        },
         {
           "id": "d151b19a49f9048135530bd8b749bd37",
           "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
@@ -96,11 +112,47 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f5cf37ee9e203bc2c5ddca5e92b4bbed.json"
+        }
+      ],
+      "path": "articles/b0ac3560788c76b53e861ed33cb57756.json"
+    },
+    {
+      "id": "f6910adf95a2920d0b7a0e848997450f",
+      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+      "description": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/amazon-ergo-decrypt-palette-gID_4-pID_6.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "amzn",
+          "symbol": "AMZN",
+          "name": "Amazon",
+          "type": "company",
+          "path": "tickers/amzn.json",
+          "icon": "https://logo.clearbit.com/amazon.com"
         },
         {
-          "id": "2d25048f7cc8c8bddff1641570835cae",
-          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-          "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796242088&w=1920&h=1080",
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-06T14:01:02.000Z",
+      "related": [
+        {
+          "id": "b0ac3560788c76b53e861ed33cb57756",
+          "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+          "image": "https://image.cnbcfm.com/api/v1/image/108320216-1781185086510-gettyimages-2259073045-AFP_94VL2P9.jpeg?v=1796648051&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -108,13 +160,77 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-08T00:00:31.000Z",
+          "published_at": "2026-12-07T17:25:28.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/2d25048f7cc8c8bddff1641570835cae.json"
+          "path": "articles/b0ac3560788c76b53e861ed33cb57756.json"
+        },
+        {
+          "id": "354624fde4dae4633c8db51005ef2a8b",
+          "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/Cozy-Living-Room-TV-Interface-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-07T21:36:04.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/354624fde4dae4633c8db51005ef2a8b.json"
+        },
+        {
+          "id": "126b17c1dcbd3e43ec8122ab033c2eb1",
+          "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T16:57:10.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/126b17c1dcbd3e43ec8122ab033c2eb1.json"
+        },
+        {
+          "id": "03c2daa83f415f496f582af3804b4761",
+          "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-04T10:36:15.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/03c2daa83f415f496f582af3804b4761.json"
+        },
+        {
+          "id": "2b3351c3b7c2c5d6c83999cab4f73fa6",
+          "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-03T19:38:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2b3351c3b7c2c5d6c83999cab4f73fa6.json"
         }
       ],
-      "path": "articles/b0ac3560788c76b53e861ed33cb57756.json"
+      "path": "articles/f6910adf95a2920d0b7a0e848997450f.json"
     }
   ]
 }

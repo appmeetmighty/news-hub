@@ -1,9 +1,9 @@
 {
   "id": "6b9ce51fdd681578b7bfdecc89131caf",
-  "title": "Fed raises benchmark interest rates by 25 basis points, as expected",
-  "description": "It's the second rate hike of this monetary tightening cycle, with the central bank forecasting additional increases in 2027.",
+  "title": "Fed raises benchmark interest rates by 25 basis points, expects at least two more hikes next year",
+  "description": "Bitcoin slipped back below $50,000 and U.S. stocks declined in the minutes following the decision.",
   "reading_time_minutes": 1,
-  "breaking_score": 35,
+  "breaking_score": 0,
   "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
   "image": "",
   "source": {
@@ -13,9 +13,50 @@
     "icon": "https://logo.clearbit.com/coindesk.com"
   },
   "category": "crypto",
-  "entities": [],
+  "entities": [
+    {
+      "id": "btc",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "type": "crypto",
+      "path": "tickers/btc.json",
+      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+    }
+  ],
   "published_at": "2026-12-09T18:59:39.000Z",
   "related": [
+    {
+      "id": "66c45efe9473ad4bdcfeab605c23f10a",
+      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/Federal-Reserve-Bank-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "published_at": "2026-12-09T19:10:07.000Z",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "path": "articles/66c45efe9473ad4bdcfeab605c23f10a.json"
+    },
+    {
+      "id": "e998f8a90ee88c44e2b02d8a966556d6",
+      "title": "Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rate increases",
+      "image": "",
+      "source": {
+        "id": "coindesk",
+        "name": "CoinDesk",
+        "website": "https://www.coindesk.com",
+        "icon": "https://logo.clearbit.com/coindesk.com"
+      },
+      "category": "crypto",
+      "published_at": "2026-12-09T13:02:02.000Z",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "path": "articles/e998f8a90ee88c44e2b02d8a966556d6.json"
+    },
     {
       "id": "e86cfed01a864b834d6814ef71fd45f2",
       "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
@@ -63,38 +104,6 @@
       "reading_time_minutes": 1,
       "breaking_score": 0,
       "path": "articles/684c360e16a22d225dd6f8b09123559c.json"
-    },
-    {
-      "id": "df3f383a5299c0c33584dd6341b47a55",
-      "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
-      "image": "",
-      "source": {
-        "id": "coindesk",
-        "name": "CoinDesk",
-        "website": "https://www.coindesk.com",
-        "icon": "https://logo.clearbit.com/coindesk.com"
-      },
-      "category": "crypto",
-      "published_at": "2026-12-09T17:23:14.000Z",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "path": "articles/df3f383a5299c0c33584dd6341b47a55.json"
-    },
-    {
-      "id": "63bb4093d6a108a2c3827e8c9756e69b",
-      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
-      "image": "",
-      "source": {
-        "id": "coindesk",
-        "name": "CoinDesk",
-        "website": "https://www.coindesk.com",
-        "icon": "https://logo.clearbit.com/coindesk.com"
-      },
-      "category": "crypto",
-      "published_at": "2026-12-09T17:14:15.000Z",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "path": "articles/63bb4093d6a108a2c3827e8c9756e69b.json"
     }
   ]
 }

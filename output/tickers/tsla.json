@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:15:56.960Z",
+  "updated_at": "2026-12-09T19:31:15.655Z",
   "id": "tsla",
   "symbol": "TSLA",
   "name": "Tesla",
@@ -8,7 +8,7 @@
   "articles": [
     {
       "id": "52936c3e0220e31df17a2da4497ad774",
-      "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
       "description": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
       "reading_time_minutes": 1,
       "breaking_score": 0,
@@ -31,6 +31,14 @@
           "icon": "https://logo.clearbit.com/tesla.com"
         },
         {
+          "id": "anthropic",
+          "symbol": "ANTHROPIC",
+          "name": "Anthropic",
+          "type": "company",
+          "path": "tickers/anthropic.json",
+          "icon": ""
+        },
+        {
           "id": "rivn",
           "symbol": "RIVN",
           "name": "Rivian",
@@ -45,8 +53,56 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-12-09T18:31:49.000Z",
+      "published_at": "2026-12-09T19:30:39.000Z",
       "related": [
+        {
+          "id": "787c0c0f09cd1e536aeb21e5d6a01737",
+          "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-09T04:25:33.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/787c0c0f09cd1e536aeb21e5d6a01737.json"
+        },
+        {
+          "id": "64b2099009ada5421013427b6acd15fe",
+          "title": "Anthropic restricts frontier AI models from code-breaking research",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9C6HHYE90V166EYK9P56FD0/hi-how-to-use-ai-to-research.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-09T01:27:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/64b2099009ada5421013427b6acd15fe.json"
+        },
+        {
+          "id": "195c0880b30c0dafb9ff57c69bb12b51",
+          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-08T10:12:57.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 15,
+          "path": "articles/195c0880b30c0dafb9ff57c69bb12b51.json"
+        },
         {
           "id": "6d7e587195d288eec3bea9cb4302fa5a",
           "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
@@ -64,68 +120,20 @@
           "path": "articles/6d7e587195d288eec3bea9cb4302fa5a.json"
         },
         {
-          "id": "e126268bee43d5513f1c96cd8585f3be",
-          "title": "Costco has it mojo back. These two metrics will be key to the stock's next move",
-          "image": "https://image.cnbcfm.com/api/v1/image/107227687-1681906271317-gettyimages-1251979334-PWeaver-PaxtonTowneCtr-16.jpeg?v=1684766844&w=1920&h=1080",
+          "id": "e52ba204ca1925c38dc9502f3cee698c",
+          "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-09T19:06:18.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-07T16:25:06.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/e126268bee43d5513f1c96cd8585f3be.json"
-        },
-        {
-          "id": "54bd3364fb5e14c8d8b90b6b7a926807",
-          "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-          "image": "https://image.cnbcfm.com/api/v1/image/106868319-16184226782021-04-14t174723z_2070014298_rc2tvm9x67kp_rtrmadp_0_pepsico-results-preview.jpeg?v=1691075601&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T19:05:14.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/54bd3364fb5e14c8d8b90b6b7a926807.json"
-        },
-        {
-          "id": "3ca0838ce6e56f8ad899708636b86e7a",
-          "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-          "image": "https://image.cnbcfm.com/api/v1/image/108567466-1796839528702-108567466-1796839369895-gettyimages-1391280691-mk2_0562_d04184ce-94be-4e54-b5e1-9cadab2dd629.jpg?v=1796839539&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T19:04:42.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/3ca0838ce6e56f8ad899708636b86e7a.json"
-        },
-        {
-          "id": "3be06d7da3ce47616bae24ca538a93f8",
-          "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-          "image": "https://image.cnbcfm.com/api/v1/image/108475980-1793212256398-gettyimages-2301904925-WARSH_FOMC.jpeg?v=1793212278&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T19:01:25.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 55,
-          "path": "articles/3be06d7da3ce47616bae24ca538a93f8.json"
+          "breaking_score": 25,
+          "path": "articles/e52ba204ca1925c38dc9502f3cee698c.json"
         }
       ],
       "path": "articles/52936c3e0220e31df17a2da4497ad774.json"

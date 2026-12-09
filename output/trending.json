@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-09T10:45:57.385Z",
+  "updated_at": "2026-12-09T11:01:31.619Z",
   "articles": {
-    "generated_at": "2026-12-09T10:45:57.385Z",
+    "generated_at": "2026-12-09T11:01:31.619Z",
     "topics": [
       {
         "id": "btc",
         "name": "Bitcoin",
         "type": "crypto",
         "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-        "count": 43,
+        "count": 42,
         "articles": [
           {
             "id": "751424a495bc309a17bde521384b8f30",
-            "title": "Bitcoin 'implied volatility' retreats from a panic spike to 170%",
+            "title": "Bitcoin 'implied volatility' cools after a panic spike to 170%",
             "image": "",
             "source": {
               "id": "coindesk",
@@ -157,8 +157,22 @@
         "name": "Crypto",
         "type": "topic",
         "icon": "",
-        "count": 29,
+        "count": 30,
         "articles": [
+          {
+            "id": "2716c46d4dad6e03c9742220d01145a4",
+            "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+            "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg",
+            "source": {
+              "id": "cointelegraph",
+              "name": "Cointelegraph",
+              "website": "https://cointelegraph.com",
+              "icon": "https://logo.clearbit.com/cointelegraph.com"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-09T10:51:03.000Z",
+            "path": "articles/2716c46d4dad6e03c9742220d01145a4.json"
+          },
           {
             "id": "78f7a83e386d3f9bd80908be49f28870",
             "title": "Here’s what happened in crypto today",
@@ -284,20 +298,6 @@
             "category": "crypto",
             "published_at": "2026-12-08T17:07:13.000Z",
             "path": "articles/e797baa03a6bf832a91d733c74e4a63b.json"
-          },
-          {
-            "id": "f2c527468b79fdf6c61d883408d23e44",
-            "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-            "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp",
-            "source": {
-              "id": "cointelegraph",
-              "name": "Cointelegraph",
-              "website": "https://cointelegraph.com",
-              "icon": "https://logo.clearbit.com/cointelegraph.com"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-08T17:01:59.000Z",
-            "path": "articles/f2c527468b79fdf6c61d883408d23e44.json"
           }
         ]
       },
@@ -1608,43 +1608,6 @@
         ]
       },
       {
-        "id": "mstr",
-        "name": "Strategy",
-        "type": "company",
-        "icon": "https://logo.clearbit.com/strategy.com",
-        "count": 2,
-        "articles": [
-          {
-            "id": "491483f51f0a6fe94c0e4f980da007c1",
-            "title": "Bitcoin treasury firms split on strategy amid market downturn",
-            "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png",
-            "source": {
-              "id": "cointelegraph",
-              "name": "Cointelegraph",
-              "website": "https://cointelegraph.com",
-              "icon": "https://logo.clearbit.com/cointelegraph.com"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-07T22:18:21.000Z",
-            "path": "articles/491483f51f0a6fe94c0e4f980da007c1.json"
-          },
-          {
-            "id": "b07a8bd2e1b81757dc5a8ab47e8ada00",
-            "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/michael-saylor-bitcoin-lightning-x-twitter-gID_7.png@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-07T13:51:41.000Z",
-            "path": "articles/b07a8bd2e1b81757dc5a8ab47e8ada00.json"
-          }
-        ]
-      },
-      {
         "id": "gs",
         "name": "Goldman Sachs",
         "type": "company",
@@ -1825,6 +1788,29 @@
             "category": "crypto",
             "published_at": "2026-12-07T18:16:03.000Z",
             "path": "articles/6d7e587195d288eec3bea9cb4302fa5a.json"
+          }
+        ]
+      },
+      {
+        "id": "mstr",
+        "name": "Strategy",
+        "type": "company",
+        "icon": "https://logo.clearbit.com/strategy.com",
+        "count": 1,
+        "articles": [
+          {
+            "id": "b07a8bd2e1b81757dc5a8ab47e8ada00",
+            "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/michael-saylor-bitcoin-lightning-x-twitter-gID_7.png@png",
+            "source": {
+              "id": "decrypt",
+              "name": "Decrypt",
+              "website": "https://decrypt.co",
+              "icon": "https://logo.clearbit.com/decrypt.co"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-07T13:51:41.000Z",
+            "path": "articles/b07a8bd2e1b81757dc5a8ab47e8ada00.json"
           }
         ]
       },

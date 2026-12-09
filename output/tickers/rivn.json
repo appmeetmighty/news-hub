@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-16T16:01:22.615Z",
+  "updated_at": "2026-12-09T14:15:54.914Z",
   "id": "rivn",
   "symbol": "RIVN",
   "name": "Rivian",
@@ -7,13 +7,13 @@
   "total": 1,
   "articles": [
     {
-      "id": "2e4a7c72575eb47c19d8bf5e053b02ec",
-      "title": "Rivian, Lucid, Scout CEOs aren’t counting on Democrats to restore EV federal support after midterm wins",
-      "description": "EV makers have had to contend with flip-flopping regulatory support from Washington over the years.",
+      "id": "52936c3e0220e31df17a2da4497ad774",
+      "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "description": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/11/15/rivian-lucid-scout-arent-counting-on-dems-to-restore-ev-incentives.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108116571-1742136946876-gettyimages-1242853588-AFP_32HF6PF.jpeg?v=1742136964&w=1920&h=1080",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108318200-1780933801384-IMG_3873.jpeg?v=1780933999&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -23,6 +23,14 @@
       "category": "stocks",
       "entities": [
         {
+          "id": "tsla",
+          "symbol": "TSLA",
+          "name": "Tesla",
+          "type": "company",
+          "path": "tickers/tsla.json",
+          "icon": "https://logo.clearbit.com/tesla.com"
+        },
+        {
           "id": "rivn",
           "symbol": "RIVN",
           "name": "Rivian",
@@ -31,42 +39,34 @@
           "icon": ""
         },
         {
-          "id": "lcid",
-          "symbol": "LCID",
-          "name": "Lucid",
-          "type": "company",
-          "path": "tickers/lcid.json",
-          "icon": ""
-        },
-        {
-          "id": "regulation",
-          "name": "Regulation",
+          "id": "ai",
+          "name": "AI",
           "type": "topic",
           "icon": ""
         }
       ],
-      "published_at": "2026-11-15T13:00:02.000Z",
+      "published_at": "2026-12-09T14:14:55.000Z",
       "related": [
         {
-          "id": "63ca4a0b3e539375bbc7bd7ac352a170",
-          "title": "'We slept here': Flight delays linger as airlines recover from ground stop, but schedule improves Monday",
-          "image": "https://image.cnbcfm.com/api/v1/image/108551632-1794744176028-gettyimages-2304485779-ag_groundstop_02.jpeg?v=1794744200&w=1920&h=1080",
+          "id": "6d7e587195d288eec3bea9cb4302fa5a",
+          "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/elon-musk-decrypt-style-03-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-11-16T15:56:39.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-07T18:16:03.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/63ca4a0b3e539375bbc7bd7ac352a170.json"
+          "breaking_score": 50,
+          "path": "articles/6d7e587195d288eec3bea9cb4302fa5a.json"
         },
         {
-          "id": "5ec5aad3632c7304634b667cd1a5cc94",
-          "title": "Trump says Nvidia scandal did not put U.S. national security ‘at risk,’ defends Lutnick",
-          "image": "https://image.cnbcfm.com/api/v1/image/108551997-1794840508357-108551997-17948403262026-11-16t143816z_1382163352_rc22poarod6t_rtrmadp_0_usa-trump.jpg?v=1794840516&w=1920&h=1080",
+          "id": "d638f9f3e9cca02a26a10c87247b724b",
+          "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+          "image": "https://image.cnbcfm.com/api/v1/image/108567210-1796823252481-gettyimages-2308421664-AFP_D9XV38X.jpeg?v=1796823273&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -74,15 +74,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-11-16T15:40:28.000Z",
+          "published_at": "2026-12-09T14:06:17.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/5ec5aad3632c7304634b667cd1a5cc94.json"
+          "breaking_score": 70,
+          "path": "articles/d638f9f3e9cca02a26a10c87247b724b.json"
         },
         {
-          "id": "0ee240ce075e1b89dfd2e4230970dde6",
-          "title": "Nvidia fallout: Commerce targets loophole for China's data center use",
-          "image": "https://image.cnbcfm.com/api/v1/image/108551938-1794836875736-gettyimages-2304269457-nokings-sf1017.jpeg?v=1794836900&w=1920&h=1080",
+          "id": "345078c81669b7951cb24c9c7b60fbcf",
+          "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+          "image": "https://image.cnbcfm.com/api/v1/image/108555197-1795096110686-108555197-1795095994152-gettyimages-2297781341-kbd25159_zgysjdqr.jpg?v=1795096118&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -90,15 +90,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-11-16T15:34:48.000Z",
+          "published_at": "2026-12-09T13:53:08.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/0ee240ce075e1b89dfd2e4230970dde6.json"
+          "path": "articles/345078c81669b7951cb24c9c7b60fbcf.json"
         },
         {
-          "id": "cb1b20926adfe0b8c8660febb9637908",
-          "title": "International student enrollment drops sharply, putting more U.S. colleges in financial jeopardy",
-          "image": "https://image.cnbcfm.com/api/v1/image/108209449-1759940352353-gettyimages-2239418024-1525260-la-me-file-imagery-ucla-jey-08.jpeg?v=1794840174&w=1920&h=1080",
+          "id": "0b867be553326d23ea2b8d9f3a5722a0",
+          "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+          "image": "https://image.cnbcfm.com/api/v1/image/108476188-1793214249190-gettyimages-2302419807-aw1a9978_zgjvohui.jpeg?v=1793214295&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -106,15 +106,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-11-16T15:16:07.000Z",
+          "published_at": "2026-12-09T13:49:41.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/cb1b20926adfe0b8c8660febb9637908.json"
+          "path": "articles/0b867be553326d23ea2b8d9f3a5722a0.json"
         },
         {
-          "id": "073af27961170d6e969158b522aacd1d",
-          "title": "Novo says Wegovy injection lowers BMI and obesity rates in children in trial",
-          "image": "https://image.cnbcfm.com/api/v1/image/108226741-1763385742323-gettyimages-2212016189-NOVO_WEGOVY.jpeg?v=1763385821&w=1920&h=1080",
+          "id": "f42ef4c8c8c989a820b28972a3bfdab2",
+          "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+          "image": "https://image.cnbcfm.com/api/v1/image/108566615-1796756851711-IMG_2718.jpg?v=1796756861&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -122,13 +122,13 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-11-16T15:00:01.000Z",
+          "published_at": "2026-12-09T13:41:58.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/073af27961170d6e969158b522aacd1d.json"
+          "path": "articles/f42ef4c8c8c989a820b28972a3bfdab2.json"
         }
       ],
-      "path": "articles/2e4a7c72575eb47c19d8bf5e053b02ec.json"
+      "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
     }
   ]
 }

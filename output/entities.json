@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:31:19.759Z",
+  "updated_at": "2026-12-09T01:43:07.360Z",
   "total": 24,
   "entities": [
     {
@@ -9,7 +9,7 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 46
+      "count": 45
     },
     {
       "id": "crypto",
@@ -19,18 +19,18 @@
       "count": 30
     },
     {
-      "id": "regulation",
-      "name": "Regulation",
+      "id": "ai",
+      "name": "AI",
       "type": "topic",
       "icon": "",
       "count": 22
     },
     {
-      "id": "ai",
-      "name": "AI",
+      "id": "regulation",
+      "name": "Regulation",
       "type": "topic",
       "icon": "",
-      "count": 21
+      "count": 22
     },
     {
       "id": "openai",
@@ -39,16 +39,7 @@
       "type": "company",
       "path": "tickers/openai.json",
       "icon": "",
-      "count": 8
-    },
-    {
-      "id": "nvda",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "type": "company",
-      "path": "tickers/nvda.json",
-      "icon": "https://logo.clearbit.com/nvidia.com",
-      "count": 6
+      "count": 9
     },
     {
       "id": "anthropic",
@@ -57,6 +48,15 @@
       "type": "company",
       "path": "tickers/anthropic.json",
       "icon": "",
+      "count": 7
+    },
+    {
+      "id": "nvda",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "type": "company",
+      "path": "tickers/nvda.json",
+      "icon": "https://logo.clearbit.com/nvidia.com",
       "count": 6
     },
     {
@@ -133,21 +133,21 @@
       "count": 3
     },
     {
-      "id": "tsla",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "type": "company",
-      "path": "tickers/tsla.json",
-      "icon": "https://logo.clearbit.com/tesla.com",
-      "count": 3
-    },
-    {
       "id": "googl",
       "symbol": "GOOGL",
       "name": "Google",
       "type": "company",
       "path": "tickers/googl.json",
       "icon": "https://logo.clearbit.com/google.com",
+      "count": 2
+    },
+    {
+      "id": "tsla",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "type": "company",
+      "path": "tickers/tsla.json",
+      "icon": "https://logo.clearbit.com/tesla.com",
       "count": 2
     },
     {
@@ -166,15 +166,6 @@
       "type": "company",
       "path": "tickers/mstr.json",
       "icon": "https://logo.clearbit.com/strategy.com",
-      "count": 2
-    },
-    {
-      "id": "spacex",
-      "symbol": "SPACEX",
-      "name": "SpaceX",
-      "type": "company",
-      "path": "tickers/spacex.json",
-      "icon": "",
       "count": 2
     },
     {
@@ -197,6 +188,15 @@
       "id": "mining",
       "name": "Mining",
       "type": "topic",
+      "icon": "",
+      "count": 1
+    },
+    {
+      "id": "spacex",
+      "symbol": "SPACEX",
+      "name": "SpaceX",
+      "type": "company",
+      "path": "tickers/spacex.json",
       "icon": "",
       "count": 1
     }

@@ -1,10 +1,142 @@
 {
-  "updated_at": "2026-12-09T22:31:28.153Z",
+  "updated_at": "2026-12-09T22:45:51.514Z",
   "id": "ai",
   "name": "AI",
   "type": "topic",
   "total": 26,
   "articles": [
+    {
+      "id": "52936c3e0220e31df17a2da4497ad774",
+      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+      "description": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "tsla",
+          "symbol": "TSLA",
+          "name": "Tesla",
+          "type": "company",
+          "path": "tickers/tsla.json",
+          "icon": "https://logo.clearbit.com/tesla.com"
+        },
+        {
+          "id": "anthropic",
+          "symbol": "ANTHROPIC",
+          "name": "Anthropic",
+          "type": "company",
+          "path": "tickers/anthropic.json",
+          "icon": ""
+        },
+        {
+          "id": "rivn",
+          "symbol": "RIVN",
+          "name": "Rivian",
+          "type": "company",
+          "path": "tickers/rivn.json",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-09T22:35:23.000Z",
+      "related": [
+        {
+          "id": "787c0c0f09cd1e536aeb21e5d6a01737",
+          "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-09T04:25:33.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/787c0c0f09cd1e536aeb21e5d6a01737.json"
+        },
+        {
+          "id": "64b2099009ada5421013427b6acd15fe",
+          "title": "Anthropic restricts frontier AI models from code-breaking research",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9C6HHYE90V166EYK9P56FD0/hi-how-to-use-ai-to-research.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-09T01:27:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/64b2099009ada5421013427b6acd15fe.json"
+        },
+        {
+          "id": "195c0880b30c0dafb9ff57c69bb12b51",
+          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-08T10:12:57.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 15,
+          "path": "articles/195c0880b30c0dafb9ff57c69bb12b51.json"
+        },
+        {
+          "id": "6d7e587195d288eec3bea9cb4302fa5a",
+          "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/elon-musk-decrypt-style-03-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-07T18:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 50,
+          "path": "articles/6d7e587195d288eec3bea9cb4302fa5a.json"
+        },
+        {
+          "id": "e52ba204ca1925c38dc9502f3cee698c",
+          "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-07T16:25:06.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/e52ba204ca1925c38dc9502f3cee698c.json"
+        }
+      ],
+      "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
+    },
     {
       "id": "b8b7ccea438c10af65ec946931f90493",
       "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
@@ -79,22 +211,6 @@
           "path": "articles/02335f8f916be61defe148945e9a63bb.json"
         },
         {
-          "id": "06cf5030c3eca7c7a0758ba5eb3430a8",
-          "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-          "image": "https://image.cnbcfm.com/api/v1/image/108342041-1785356381074-gettyimages-2219071094-BLOOMBERG_CREDIT.jpeg?v=1796854942&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:31:06.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 55,
-          "path": "articles/06cf5030c3eca7c7a0758ba5eb3430a8.json"
-        },
-        {
           "id": "d00b9a43cb427d257b12d8594d09ce6b",
           "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
           "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
@@ -105,10 +221,26 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-09T22:30:24.000Z",
+          "published_at": "2026-12-09T22:39:36.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
+        },
+        {
+          "id": "52936c3e0220e31df17a2da4497ad774",
+          "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+          "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:35:23.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
         }
       ],
       "path": "articles/b8b7ccea438c10af65ec946931f90493.json"
@@ -373,7 +505,7 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-09T22:30:24.000Z",
+          "published_at": "2026-12-09T22:39:36.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
@@ -446,138 +578,6 @@
       "path": "articles/e0f881e167d06b83e7d6434a569a8018.json"
     },
     {
-      "id": "52936c3e0220e31df17a2da4497ad774",
-      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-      "description": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
-      "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
-      },
-      "category": "stocks",
-      "entities": [
-        {
-          "id": "tsla",
-          "symbol": "TSLA",
-          "name": "Tesla",
-          "type": "company",
-          "path": "tickers/tsla.json",
-          "icon": "https://logo.clearbit.com/tesla.com"
-        },
-        {
-          "id": "anthropic",
-          "symbol": "ANTHROPIC",
-          "name": "Anthropic",
-          "type": "company",
-          "path": "tickers/anthropic.json",
-          "icon": ""
-        },
-        {
-          "id": "rivn",
-          "symbol": "RIVN",
-          "name": "Rivian",
-          "type": "company",
-          "path": "tickers/rivn.json",
-          "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
-        }
-      ],
-      "published_at": "2026-12-09T19:38:02.000Z",
-      "related": [
-        {
-          "id": "787c0c0f09cd1e536aeb21e5d6a01737",
-          "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-09T04:25:33.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/787c0c0f09cd1e536aeb21e5d6a01737.json"
-        },
-        {
-          "id": "64b2099009ada5421013427b6acd15fe",
-          "title": "Anthropic restricts frontier AI models from code-breaking research",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9C6HHYE90V166EYK9P56FD0/hi-how-to-use-ai-to-research.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-09T01:27:31.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/64b2099009ada5421013427b6acd15fe.json"
-        },
-        {
-          "id": "195c0880b30c0dafb9ff57c69bb12b51",
-          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-08T10:12:57.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 15,
-          "path": "articles/195c0880b30c0dafb9ff57c69bb12b51.json"
-        },
-        {
-          "id": "6d7e587195d288eec3bea9cb4302fa5a",
-          "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/elon-musk-decrypt-style-03-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T18:16:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 50,
-          "path": "articles/6d7e587195d288eec3bea9cb4302fa5a.json"
-        },
-        {
-          "id": "e52ba204ca1925c38dc9502f3cee698c",
-          "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-07T16:25:06.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/e52ba204ca1925c38dc9502f3cee698c.json"
-        }
-      ],
-      "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
-    },
-    {
       "id": "eb26e4dbc35b4230099825ffe0376b3e",
       "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
       "description": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
@@ -619,6 +619,54 @@
           "path": "articles/439cca26284c5e92ef8304c37b7a022b.json"
         },
         {
+          "id": "d00b9a43cb427d257b12d8594d09ce6b",
+          "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+          "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:39:36.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
+        },
+        {
+          "id": "52936c3e0220e31df17a2da4497ad774",
+          "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+          "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:35:23.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
+        },
+        {
+          "id": "0ef61b8e434ed5d7b4594d6376996683",
+          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+          "image": "https://image.cnbcfm.com/api/v1/image/108373886-1791368699021-gettyimages-2244760464-CHINA_BYD.jpeg?v=1791369118&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:31:30.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 50,
+          "path": "articles/0ef61b8e434ed5d7b4594d6376996683.json"
+        },
+        {
           "id": "06cf5030c3eca7c7a0758ba5eb3430a8",
           "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
           "image": "https://image.cnbcfm.com/api/v1/image/108342041-1785356381074-gettyimages-2219071094-BLOOMBERG_CREDIT.jpeg?v=1796854942&w=1920&h=1080",
@@ -633,54 +681,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 55,
           "path": "articles/06cf5030c3eca7c7a0758ba5eb3430a8.json"
-        },
-        {
-          "id": "d00b9a43cb427d257b12d8594d09ce6b",
-          "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-          "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:30:24.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
-        },
-        {
-          "id": "b8b7ccea438c10af65ec946931f90493",
-          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-          "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:27:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 20,
-          "path": "articles/b8b7ccea438c10af65ec946931f90493.json"
-        },
-        {
-          "id": "f3890316aa04368e5574a507f6a27579",
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "image": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:10:57.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/f3890316aa04368e5574a507f6a27579.json"
         }
       ],
       "path": "articles/eb26e4dbc35b4230099825ffe0376b3e.json"
@@ -1037,7 +1037,7 @@
             "icon": "https://logo.clearbit.com/cointelegraph.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-09T13:24:23.000Z",
+          "published_at": "2026-12-09T22:26:52.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
@@ -1087,6 +1087,54 @@
       "published_at": "2026-12-09T14:31:10.000Z",
       "related": [
         {
+          "id": "d00b9a43cb427d257b12d8594d09ce6b",
+          "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+          "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:39:36.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
+        },
+        {
+          "id": "52936c3e0220e31df17a2da4497ad774",
+          "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+          "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:35:23.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
+        },
+        {
+          "id": "0ef61b8e434ed5d7b4594d6376996683",
+          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+          "image": "https://image.cnbcfm.com/api/v1/image/108373886-1791368699021-gettyimages-2244760464-CHINA_BYD.jpeg?v=1791369118&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:31:30.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 50,
+          "path": "articles/0ef61b8e434ed5d7b4594d6376996683.json"
+        },
+        {
           "id": "06cf5030c3eca7c7a0758ba5eb3430a8",
           "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
           "image": "https://image.cnbcfm.com/api/v1/image/108342041-1785356381074-gettyimages-2219071094-BLOOMBERG_CREDIT.jpeg?v=1796854942&w=1920&h=1080",
@@ -1103,22 +1151,6 @@
           "path": "articles/06cf5030c3eca7c7a0758ba5eb3430a8.json"
         },
         {
-          "id": "d00b9a43cb427d257b12d8594d09ce6b",
-          "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-          "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:30:24.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
-        },
-        {
           "id": "b8b7ccea438c10af65ec946931f90493",
           "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
           "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
@@ -1133,38 +1165,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 20,
           "path": "articles/b8b7ccea438c10af65ec946931f90493.json"
-        },
-        {
-          "id": "f3890316aa04368e5574a507f6a27579",
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "image": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:10:57.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/f3890316aa04368e5574a507f6a27579.json"
-        },
-        {
-          "id": "6eb70ca48f8d77a2756116a660e918a8",
-          "title": "Congressional stock trading bans with GOP support up for House votes ",
-          "image": "https://image.cnbcfm.com/api/v1/image/108566846-1796771955128-gettyimages-2292516158-US_CONGRESS.jpeg?v=1796853373&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:04:49.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/6eb70ca48f8d77a2756116a660e918a8.json"
         }
       ],
       "path": "articles/816b3a07956d28438e993799b6c6eb2e.json"
@@ -1195,6 +1195,54 @@
       "published_at": "2026-12-09T14:24:02.000Z",
       "related": [
         {
+          "id": "d00b9a43cb427d257b12d8594d09ce6b",
+          "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+          "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:39:36.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
+        },
+        {
+          "id": "52936c3e0220e31df17a2da4497ad774",
+          "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+          "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:35:23.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
+        },
+        {
+          "id": "0ef61b8e434ed5d7b4594d6376996683",
+          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+          "image": "https://image.cnbcfm.com/api/v1/image/108373886-1791368699021-gettyimages-2244760464-CHINA_BYD.jpeg?v=1791369118&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:31:30.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 50,
+          "path": "articles/0ef61b8e434ed5d7b4594d6376996683.json"
+        },
+        {
           "id": "06cf5030c3eca7c7a0758ba5eb3430a8",
           "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
           "image": "https://image.cnbcfm.com/api/v1/image/108342041-1785356381074-gettyimages-2219071094-BLOOMBERG_CREDIT.jpeg?v=1796854942&w=1920&h=1080",
@@ -1211,22 +1259,6 @@
           "path": "articles/06cf5030c3eca7c7a0758ba5eb3430a8.json"
         },
         {
-          "id": "d00b9a43cb427d257b12d8594d09ce6b",
-          "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-          "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:30:24.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
-        },
-        {
           "id": "b8b7ccea438c10af65ec946931f90493",
           "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
           "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
@@ -1241,38 +1273,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 20,
           "path": "articles/b8b7ccea438c10af65ec946931f90493.json"
-        },
-        {
-          "id": "f3890316aa04368e5574a507f6a27579",
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "image": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:10:57.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/f3890316aa04368e5574a507f6a27579.json"
-        },
-        {
-          "id": "6eb70ca48f8d77a2756116a660e918a8",
-          "title": "Congressional stock trading bans with GOP support up for House votes ",
-          "image": "https://image.cnbcfm.com/api/v1/image/108566846-1796771955128-gettyimages-2292516158-US_CONGRESS.jpeg?v=1796853373&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:04:49.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/6eb70ca48f8d77a2756116a660e918a8.json"
         }
       ],
       "path": "articles/f42ef4c8c8c989a820b28972a3bfdab2.json"
@@ -1309,6 +1309,54 @@
       "published_at": "2026-12-09T13:53:08.000Z",
       "related": [
         {
+          "id": "d00b9a43cb427d257b12d8594d09ce6b",
+          "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+          "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:39:36.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
+        },
+        {
+          "id": "52936c3e0220e31df17a2da4497ad774",
+          "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+          "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:35:23.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
+        },
+        {
+          "id": "0ef61b8e434ed5d7b4594d6376996683",
+          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+          "image": "https://image.cnbcfm.com/api/v1/image/108373886-1791368699021-gettyimages-2244760464-CHINA_BYD.jpeg?v=1791369118&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-09T22:31:30.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 50,
+          "path": "articles/0ef61b8e434ed5d7b4594d6376996683.json"
+        },
+        {
           "id": "06cf5030c3eca7c7a0758ba5eb3430a8",
           "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
           "image": "https://image.cnbcfm.com/api/v1/image/108342041-1785356381074-gettyimages-2219071094-BLOOMBERG_CREDIT.jpeg?v=1796854942&w=1920&h=1080",
@@ -1325,22 +1373,6 @@
           "path": "articles/06cf5030c3eca7c7a0758ba5eb3430a8.json"
         },
         {
-          "id": "d00b9a43cb427d257b12d8594d09ce6b",
-          "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-          "image": "https://image.cnbcfm.com/api/v1/image/108551696-1794795719884-gettyimages-2304259055-nokings-sf1017.jpeg?v=1796853177&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:30:24.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/d00b9a43cb427d257b12d8594d09ce6b.json"
-        },
-        {
           "id": "b8b7ccea438c10af65ec946931f90493",
           "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
           "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
@@ -1355,38 +1387,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 20,
           "path": "articles/b8b7ccea438c10af65ec946931f90493.json"
-        },
-        {
-          "id": "f3890316aa04368e5574a507f6a27579",
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "image": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:10:57.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/f3890316aa04368e5574a507f6a27579.json"
-        },
-        {
-          "id": "6eb70ca48f8d77a2756116a660e918a8",
-          "title": "Congressional stock trading bans with GOP support up for House votes ",
-          "image": "https://image.cnbcfm.com/api/v1/image/108566846-1796771955128-gettyimages-2292516158-US_CONGRESS.jpeg?v=1796853373&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-09T22:04:49.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/6eb70ca48f8d77a2756116a660e918a8.json"
         }
       ],
       "path": "articles/345078c81669b7951cb24c9c7b60fbcf.json"
@@ -1441,6 +1441,22 @@
           "path": "articles/a8f525516c1b213fc821608130f3e008.json"
         },
         {
+          "id": "78f7a83e386d3f9bd80908be49f28870",
+          "title": "Here’s what happened in crypto today",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-09T22:26:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
+        },
+        {
           "id": "dcea8825f8085c0119919a638debce3b",
           "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg",
@@ -1487,22 +1503,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f269dcddca4eb8d08b37012e1ca66d98.json"
-        },
-        {
-          "id": "05d1e1e68ff8f2ef7d519d169b5590ca",
-          "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-09T14:16:46.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/05d1e1e68ff8f2ef7d519d169b5590ca.json"
         }
       ],
       "path": "articles/9f1fe651183b8d9e24cf4e25bc50751c.json"
@@ -1532,6 +1532,22 @@
       ],
       "published_at": "2026-12-09T12:59:48.000Z",
       "related": [
+        {
+          "id": "78f7a83e386d3f9bd80908be49f28870",
+          "title": "Here’s what happened in crypto today",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-09T22:26:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
+        },
         {
           "id": "dcea8825f8085c0119919a638debce3b",
           "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
@@ -1595,22 +1611,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/e11fc506c16428ed2d1c3423ca3c7c42.json"
-        },
-        {
-          "id": "43fa1bb3f9c6dd946250e538fb22dab0",
-          "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-09T18:50:41.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/43fa1bb3f9c6dd946250e538fb22dab0.json"
         }
       ],
       "path": "articles/a2b8167864d6cb6cbb92a326ae3a51bd.json"
@@ -1963,7 +1963,7 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-09T19:38:02.000Z",
+          "published_at": "2026-12-09T22:35:23.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
@@ -2365,6 +2365,22 @@
       "published_at": "2026-12-08T15:29:27.000Z",
       "related": [
         {
+          "id": "78f7a83e386d3f9bd80908be49f28870",
+          "title": "Here’s what happened in crypto today",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-09T22:26:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
+        },
+        {
           "id": "9d6344c0bedabce54695ad1c52c2258e",
           "title": "Wall Street already has the customers crypto wants",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg",
@@ -2395,22 +2411,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/e724be526a00b30d6c5727c5c5f2190f.json"
-        },
-        {
-          "id": "78f7a83e386d3f9bd80908be49f28870",
-          "title": "Here’s what happened in crypto today",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-09T13:24:23.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
         },
         {
           "id": "85c26a7b8c3ad61c61e6d07e174bef6f",
@@ -2553,9 +2553,9 @@
           "path": "articles/787c0c0f09cd1e536aeb21e5d6a01737.json"
         },
         {
-          "id": "d73f831c3fdb7d66f3fb5ee09f02088e",
-          "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-          "image": "https://image.cnbcfm.com/api/v1/image/108554212-1795015099350-gettyimages-2305717997-6k4a2900_7io3qdr0.jpeg?v=1796851594&w=1920&h=1080",
+          "id": "52936c3e0220e31df17a2da4497ad774",
+          "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+          "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -2563,10 +2563,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-09T21:40:03.000Z",
+          "published_at": "2026-12-09T22:35:23.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/d73f831c3fdb7d66f3fb5ee09f02088e.json"
+          "path": "articles/52936c3e0220e31df17a2da4497ad774.json"
         }
       ],
       "path": "articles/195c0880b30c0dafb9ff57c69bb12b51.json"

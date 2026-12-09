@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T22:31:28.166Z",
+  "updated_at": "2026-12-09T22:45:51.521Z",
   "total": 29,
   "entities": [
     {
@@ -67,20 +67,20 @@
       "count": 6
     },
     {
-      "id": "openai",
-      "symbol": "OPENAI",
-      "name": "OpenAI",
-      "type": "company",
-      "path": "tickers/openai.json",
-      "icon": "",
-      "count": 5
-    },
-    {
       "id": "anthropic",
       "symbol": "ANTHROPIC",
       "name": "Anthropic",
       "type": "company",
       "path": "tickers/anthropic.json",
+      "icon": "",
+      "count": 5
+    },
+    {
+      "id": "openai",
+      "symbol": "OPENAI",
+      "name": "OpenAI",
+      "type": "company",
+      "path": "tickers/openai.json",
       "icon": "",
       "count": 5
     },
@@ -97,6 +97,13 @@
       "type": "topic",
       "icon": "",
       "count": 4
+    },
+    {
+      "id": "defi",
+      "name": "DeFi",
+      "type": "topic",
+      "icon": "",
+      "count": 3
     },
     {
       "id": "xrp",
@@ -133,11 +140,13 @@
       "count": 3
     },
     {
-      "id": "defi",
-      "name": "DeFi",
-      "type": "topic",
-      "icon": "",
-      "count": 3
+      "id": "tsla",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "type": "company",
+      "path": "tickers/tsla.json",
+      "icon": "https://logo.clearbit.com/tesla.com",
+      "count": 2
     },
     {
       "id": "ma",
@@ -149,13 +158,20 @@
       "count": 2
     },
     {
-      "id": "tsla",
-      "symbol": "TSLA",
-      "name": "Tesla",
+      "id": "rivn",
+      "symbol": "RIVN",
+      "name": "Rivian",
       "type": "company",
-      "path": "tickers/tsla.json",
-      "icon": "https://logo.clearbit.com/tesla.com",
-      "count": 2
+      "path": "tickers/rivn.json",
+      "icon": "",
+      "count": 1
+    },
+    {
+      "id": "web3",
+      "name": "Web3",
+      "type": "topic",
+      "icon": "",
+      "count": 1
     },
     {
       "id": "oil",
@@ -176,27 +192,11 @@
       "count": 1
     },
     {
-      "id": "rivn",
-      "symbol": "RIVN",
-      "name": "Rivian",
-      "type": "company",
-      "path": "tickers/rivn.json",
-      "icon": "",
-      "count": 1
-    },
-    {
       "id": "jpm",
       "symbol": "JPM",
       "name": "JPMorgan",
       "type": "company",
       "path": "tickers/jpm.json",
-      "icon": "",
-      "count": 1
-    },
-    {
-      "id": "web3",
-      "name": "Web3",
-      "type": "topic",
       "icon": "",
       "count": 1
     },

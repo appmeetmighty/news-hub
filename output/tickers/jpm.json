@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T10:31:24.791Z",
+  "updated_at": "2026-12-09T06:15:52.720Z",
   "id": "jpm",
   "symbol": "JPM",
   "name": "JPMorgan",
@@ -7,13 +7,13 @@
   "total": 1,
   "articles": [
     {
-      "id": "650dbe25578ba6d43d5b4acbe245e948",
-      "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
-      "description": "Sarah Kapnick, JPMorgan’s global head of Climate Advisory, joins the Property Play Podcast to discuss how extreme weather is reshaping property values.",
+      "id": "ff7163595388d2ca92ef077445a9a489",
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "description": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108562424-1796218700199-frame_1.png?v=1796218778&w=1920&h=1080",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108334926-1784066470289-Solomon_Dimon2.jpg?v=1784066486&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -23,20 +23,34 @@
       "category": "stocks",
       "entities": [
         {
+          "id": "gs",
+          "symbol": "GS",
+          "name": "Goldman Sachs",
+          "type": "company",
+          "path": "tickers/gs.json",
+          "icon": ""
+        },
+        {
           "id": "jpm",
           "symbol": "JPM",
           "name": "JPMorgan",
           "type": "company",
           "path": "tickers/jpm.json",
           "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
         }
       ],
-      "published_at": "2026-12-02T15:40:20.000Z",
+      "published_at": "2026-12-09T06:03:11.000Z",
       "related": [
         {
-          "id": "53255c05bd38a04112fff230cd149845",
-          "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
-          "image": "https://image.cnbcfm.com/api/v1/image/108561975-17961675652026-12-01t232319z_919321280_rc2bzoanll73_rtrmadp_0_people-warren-buffett.jpeg?v=1796254912&w=1920&h=1080",
+          "id": "23dfe4b00b649f561fe3bdaadb1521e3",
+          "title": "White House communications director Steven Cheung to step down",
+          "image": "https://image.cnbcfm.com/api/v1/image/108566658-1796758103106-gettyimages-2300368974-kbd10397_xo53xvtl.jpeg?v=1796758124&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -44,15 +58,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-03T00:13:48.000Z",
+          "published_at": "2026-12-08T19:52:18.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/53255c05bd38a04112fff230cd149845.json"
+          "path": "articles/23dfe4b00b649f561fe3bdaadb1521e3.json"
         },
         {
-          "id": "cfab6eb04b026bb592398ee2f7e0e69e",
-          "title": "Anthropic gives the encryption industry a scare. What investors need to know",
-          "image": "https://image.cnbcfm.com/api/v1/image/108556475-1795186492969-gettyimages-2305372283-AFP_D8394NG.jpeg?v=1795186549&w=1920&h=1080",
+          "id": "8eaef11142d3d3bcb5b0a8cc797d3ebf",
+          "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+          "image": "https://image.cnbcfm.com/api/v1/image/108565421-1796631890587-gettyimages-2304040820-eisenkot1011261_al__43.jpeg?v=1796631951&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -60,15 +74,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-02T22:36:39.000Z",
+          "published_at": "2026-12-09T06:00:01.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/cfab6eb04b026bb592398ee2f7e0e69e.json"
+          "path": "articles/8eaef11142d3d3bcb5b0a8cc797d3ebf.json"
         },
         {
-          "id": "79ad3b0076ef8afb3f885dc8ffed3f90",
-          "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
-          "image": "https://image.cnbcfm.com/api/v1/image/108047312-1728922143672-gettyimages-2150340598-cinquetti-dailylif231119_npzeI.jpeg?v=1750520300&w=1920&h=1080",
+          "id": "7aed6dc3f04f3dcbdc22c83afbc303c7",
+          "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+          "image": "https://image.cnbcfm.com/api/v1/image/108462472-1792990298190-gettyimages-2256488877-AFP_937K69G.jpeg?v=1792991381&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -76,15 +90,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-03T10:28:58.000Z",
+          "published_at": "2026-12-09T04:59:38.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/79ad3b0076ef8afb3f885dc8ffed3f90.json"
+          "path": "articles/7aed6dc3f04f3dcbdc22c83afbc303c7.json"
         },
         {
-          "id": "90601cca4a8a44b6cc6fe07f9baa7aa1",
-          "title": "Bitcoin plunges 10% as quantum security worries grow",
-          "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
+          "id": "79514acc81dc65c2a7241bc7f17c33c4",
+          "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+          "image": "https://image.cnbcfm.com/api/v1/image/108566651-1796757570537-gettyimages-2308118980-TSCHNEIDER_76366_Megaspeed_International_P9127350.jpeg?v=1796757591&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -92,15 +106,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-03T10:23:56.000Z",
+          "published_at": "2026-12-09T04:12:45.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 80,
-          "path": "articles/90601cca4a8a44b6cc6fe07f9baa7aa1.json"
+          "breaking_score": 0,
+          "path": "articles/79514acc81dc65c2a7241bc7f17c33c4.json"
         },
         {
-          "id": "d7a5e94a0773e895fb5614e3743a7fb4",
-          "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-          "image": "https://image.cnbcfm.com/api/v1/image/108556053-1795128045103-gettyimages-2305372223-AFP_D8394NH.jpeg?v=1795128098&w=1920&h=1080",
+          "id": "087fbc7d24a25bb9b0f2b968036aa2ed",
+          "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+          "image": "https://image.cnbcfm.com/api/v1/image/108470863-1793136143433-gettyimages-2205145612-cros-mobilewo250305_npOel.jpeg?v=1793136156&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -108,13 +122,13 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-03T10:00:54.000Z",
+          "published_at": "2026-12-09T03:58:35.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/d7a5e94a0773e895fb5614e3743a7fb4.json"
+          "breaking_score": 20,
+          "path": "articles/087fbc7d24a25bb9b0f2b968036aa2ed.json"
         }
       ],
-      "path": "articles/650dbe25578ba6d43d5b4acbe245e948.json"
+      "path": "articles/ff7163595388d2ca92ef077445a9a489.json"
     }
   ]
 }

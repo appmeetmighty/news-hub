@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T08:16:18.391Z",
+  "updated_at": "2026-12-11T08:31:19.170Z",
   "id": "stablecoin",
   "name": "Stablecoin",
   "type": "topic",
-  "total": 1,
+  "total": 2,
   "articles": [
     {
       "id": "08aa52973b53daaeeaadc1857139659b",
@@ -30,6 +30,22 @@
       ],
       "published_at": "2026-12-10T16:25:10.000Z",
       "related": [
+        {
+          "id": "99b24610b36ea41df7d93d9597826a08",
+          "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-metamask-fox-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-08T14:01:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/99b24610b36ea41df7d93d9597826a08.json"
+        },
         {
           "id": "e77f07b22df054599c5930369f44f2fa",
           "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
@@ -93,10 +109,38 @@
           "reading_time_minutes": 1,
           "breaking_score": 25,
           "path": "articles/1679beba0ab0a6cc8a01dc37d2ea966a.json"
-        },
+        }
+      ],
+      "path": "articles/08aa52973b53daaeeaadc1857139659b.json"
+    },
+    {
+      "id": "99b24610b36ea41df7d93d9597826a08",
+      "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+      "description": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-metamask-fox-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
         {
-          "id": "7bb540961a0f2ce6302a500ff10e11e2",
-          "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+          "id": "stablecoin",
+          "name": "Stablecoin",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-08T14:01:02.000Z",
+      "related": [
+        {
+          "id": "08aa52973b53daaeeaadc1857139659b",
+          "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -105,13 +149,77 @@
             "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-11T05:31:40.000Z",
+          "published_at": "2026-12-10T16:25:10.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/7bb540961a0f2ce6302a500ff10e11e2.json"
+          "path": "articles/08aa52973b53daaeeaadc1857139659b.json"
+        },
+        {
+          "id": "49b960ce402dd99897ddb102d5592f97",
+          "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/microsoft-decrypt-style-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-08T18:36:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/49b960ce402dd99897ddb102d5592f97.json"
+        },
+        {
+          "id": "7c2582d069f77d4ebaf48e1913ab2a99",
+          "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Hacker-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T22:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/7c2582d069f77d4ebaf48e1913ab2a99.json"
+        },
+        {
+          "id": "17da12f135c050318a9d93230064ef9f",
+          "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T21:07:22.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/17da12f135c050318a9d93230064ef9f.json"
+        },
+        {
+          "id": "a45893e5130d22f05cdcdec25ef3b510",
+          "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T19:46:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/a45893e5130d22f05cdcdec25ef3b510.json"
         }
       ],
-      "path": "articles/08aa52973b53daaeeaadc1857139659b.json"
+      "path": "articles/99b24610b36ea41df7d93d9597826a08.json"
     }
   ]
 }

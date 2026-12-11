@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:01:30.091Z",
+  "updated_at": "2026-12-11T17:15:57.335Z",
   "total": 23,
   "entities": [
     {
@@ -9,7 +9,7 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 36
+      "count": 37
     },
     {
       "id": "crypto",
@@ -49,13 +49,20 @@
       "count": 8
     },
     {
+      "id": "etf",
+      "name": "ETF",
+      "type": "topic",
+      "icon": "",
+      "count": 6
+    },
+    {
       "id": "anthropic",
       "symbol": "ANTHROPIC",
       "name": "Anthropic",
       "type": "company",
       "path": "tickers/anthropic.json",
       "icon": "",
-      "count": 6
+      "count": 5
     },
     {
       "id": "eth",
@@ -67,11 +74,13 @@
       "count": 5
     },
     {
-      "id": "etf",
-      "name": "ETF",
-      "type": "topic",
+      "id": "gs",
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "type": "company",
+      "path": "tickers/gs.json",
       "icon": "",
-      "count": 5
+      "count": 2
     },
     {
       "id": "oil",
@@ -118,15 +127,6 @@
       "id": "web3",
       "name": "Web3",
       "type": "topic",
-      "icon": "",
-      "count": 1
-    },
-    {
-      "id": "gs",
-      "symbol": "GS",
-      "name": "Goldman Sachs",
-      "type": "company",
-      "path": "tickers/gs.json",
       "icon": "",
       "count": 1
     },

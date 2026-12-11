@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T10:31:26.452Z",
+  "updated_at": "2026-12-11T10:45:56.177Z",
   "id": "nvda",
   "symbol": "NVDA",
   "name": "NVIDIA",
   "type": "company",
-  "total": 6,
+  "total": 9,
   "articles": [
     {
       "id": "b06202cd5c6c2db697dc11899669a297",
@@ -48,6 +48,22 @@
           "reading_time_minutes": 1,
           "breaking_score": 20,
           "path": "articles/0a2b4c08648ec5b9c768ad4c971417b5.json"
+        },
+        {
+          "id": "17da12f135c050318a9d93230064ef9f",
+          "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T21:07:22.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/17da12f135c050318a9d93230064ef9f.json"
         },
         {
           "id": "9b040320d0e2670674a15dbbc61d7ecd",
@@ -96,22 +112,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/b00d47d9df0a1d6e677a3b1cc8393fa8.json"
-        },
-        {
-          "id": "5b8904146a574e371b42ffca9db3438b",
-          "title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-10T11:17:50.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/5b8904146a574e371b42ffca9db3438b.json"
         }
       ],
       "path": "articles/b06202cd5c6c2db697dc11899669a297.json"
@@ -222,6 +222,74 @@
           "path": "articles/b00d47d9df0a1d6e677a3b1cc8393fa8.json"
         },
         {
+          "id": "17da12f135c050318a9d93230064ef9f",
+          "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T21:07:22.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/17da12f135c050318a9d93230064ef9f.json"
+        }
+      ],
+      "path": "articles/9b040320d0e2670674a15dbbc61d7ecd.json"
+    },
+    {
+      "id": "17da12f135c050318a9d93230064ef9f",
+      "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+      "description": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Taiwan.",
+      "reading_time_minutes": 1,
+      "breaking_score": 20,
+      "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-10T21:07:22.000Z",
+      "related": [
+        {
+          "id": "56087b1d8e8bbba98e5e35cb281bed74",
+          "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T10:39:26.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/56087b1d8e8bbba98e5e35cb281bed74.json"
+        },
+        {
           "id": "5b8904146a574e371b42ffca9db3438b",
           "title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines",
           "image": "",
@@ -236,9 +304,57 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/5b8904146a574e371b42ffca9db3438b.json"
+        },
+        {
+          "id": "b06202cd5c6c2db697dc11899669a297",
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "image": "https://image.cnbcfm.com/api/v1/image/108561448-1796132804915-gettyimages-2307680458-wm013623_hiiva4rk.jpeg?v=1796132829&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-10T22:53:34.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b06202cd5c6c2db697dc11899669a297.json"
+        },
+        {
+          "id": "e35bc93ee672ed42d76b83a963f2a55b",
+          "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/image-21-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-08T17:54:43.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/e35bc93ee672ed42d76b83a963f2a55b.json"
+        },
+        {
+          "id": "0a2b4c08648ec5b9c768ad4c971417b5",
+          "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+          "image": "https://image.cnbcfm.com/api/v1/image/108564934-1796413863574-gettyimages-2307475191-nvidia_banking_TW_081_120326.jpeg?v=1796413916&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-10T21:03:54.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/0a2b4c08648ec5b9c768ad4c971417b5.json"
         }
       ],
-      "path": "articles/9b040320d0e2670674a15dbbc61d7ecd.json"
+      "path": "articles/17da12f135c050318a9d93230064ef9f.json"
     },
     {
       "id": "0a2b4c08648ec5b9c768ad4c971417b5",
@@ -316,6 +432,22 @@
           "path": "articles/5b8904146a574e371b42ffca9db3438b.json"
         },
         {
+          "id": "56087b1d8e8bbba98e5e35cb281bed74",
+          "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T10:39:26.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/56087b1d8e8bbba98e5e35cb281bed74.json"
+        },
+        {
           "id": "9b040320d0e2670674a15dbbc61d7ecd",
           "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
           "image": "https://image.cnbcfm.com/api/v1/image/108526268-1793895098480-108526268-1793891849479-gettyimages-2303031390-AA_04112026_3025843.jpg?v=1793895108&w=1920&h=1080",
@@ -330,22 +462,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/9b040320d0e2670674a15dbbc61d7ecd.json"
-        },
-        {
-          "id": "b00d47d9df0a1d6e677a3b1cc8393fa8",
-          "title": "Nvidia’s China problem: A map through the indictments",
-          "image": "https://image.cnbcfm.com/api/v1/image/108568358-1796920378586-nvidia-orbit-thumb-16x9.png?v=1796920424&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-10T17:31:32.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/b00d47d9df0a1d6e677a3b1cc8393fa8.json"
         }
       ],
       "path": "articles/0a2b4c08648ec5b9c768ad4c971417b5.json"
@@ -558,20 +674,20 @@
           "path": "articles/0a2b4c08648ec5b9c768ad4c971417b5.json"
         },
         {
-          "id": "5b8904146a574e371b42ffca9db3438b",
-          "title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines",
-          "image": "",
+          "id": "17da12f135c050318a9d93230064ef9f",
+          "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-10T11:17:50.000Z",
+          "published_at": "2026-12-10T21:07:22.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/5b8904146a574e371b42ffca9db3438b.json"
+          "breaking_score": 20,
+          "path": "articles/17da12f135c050318a9d93230064ef9f.json"
         }
       ],
       "path": "articles/b00d47d9df0a1d6e677a3b1cc8393fa8.json"
@@ -603,6 +719,38 @@
       ],
       "published_at": "2026-12-10T11:17:50.000Z",
       "related": [
+        {
+          "id": "56087b1d8e8bbba98e5e35cb281bed74",
+          "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T10:39:26.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/56087b1d8e8bbba98e5e35cb281bed74.json"
+        },
+        {
+          "id": "17da12f135c050318a9d93230064ef9f",
+          "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T21:07:22.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/17da12f135c050318a9d93230064ef9f.json"
+        },
         {
           "id": "0a2b4c08648ec5b9c768ad4c971417b5",
           "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
@@ -636,55 +784,267 @@
           "path": "articles/b06202cd5c6c2db697dc11899669a297.json"
         },
         {
-          "id": "3c47bcc3032f09819df9f1a045ac7b22",
-          "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-          "image": "https://image.cnbcfm.com/api/v1/image/108565063-1796422733490-gettyimages-2307622710-nvidia_banking_TW_028_120326.jpeg?v=1796768857&w=1920&h=1080",
+          "id": "e35bc93ee672ed42d76b83a963f2a55b",
+          "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/image-21-gID_7.png@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-10T18:25:01.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-08T17:54:43.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/3c47bcc3032f09819df9f1a045ac7b22.json"
-        },
-        {
-          "id": "9b040320d0e2670674a15dbbc61d7ecd",
-          "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-          "image": "https://image.cnbcfm.com/api/v1/image/108526268-1793895098480-108526268-1793891849479-gettyimages-2303031390-AA_04112026_3025843.jpg?v=1793895108&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-10T21:36:33.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/9b040320d0e2670674a15dbbc61d7ecd.json"
-        },
-        {
-          "id": "b00d47d9df0a1d6e677a3b1cc8393fa8",
-          "title": "Nvidia’s China problem: A map through the indictments",
-          "image": "https://image.cnbcfm.com/api/v1/image/108568358-1796920378586-nvidia-orbit-thumb-16x9.png?v=1796920424&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-10T17:31:32.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/b00d47d9df0a1d6e677a3b1cc8393fa8.json"
+          "path": "articles/e35bc93ee672ed42d76b83a963f2a55b.json"
         }
       ],
       "path": "articles/5b8904146a574e371b42ffca9db3438b.json"
+    },
+    {
+      "id": "56087b1d8e8bbba98e5e35cb281bed74",
+      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+      "description": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        }
+      ],
+      "published_at": "2026-12-10T10:39:26.000Z",
+      "related": [
+        {
+          "id": "5b8904146a574e371b42ffca9db3438b",
+          "title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T11:17:50.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5b8904146a574e371b42ffca9db3438b.json"
+        },
+        {
+          "id": "17da12f135c050318a9d93230064ef9f",
+          "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T21:07:22.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/17da12f135c050318a9d93230064ef9f.json"
+        },
+        {
+          "id": "0a2b4c08648ec5b9c768ad4c971417b5",
+          "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+          "image": "https://image.cnbcfm.com/api/v1/image/108564934-1796413863574-gettyimages-2307475191-nvidia_banking_TW_081_120326.jpeg?v=1796413916&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-10T21:03:54.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/0a2b4c08648ec5b9c768ad4c971417b5.json"
+        },
+        {
+          "id": "e35bc93ee672ed42d76b83a963f2a55b",
+          "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/image-21-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-08T17:54:43.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/e35bc93ee672ed42d76b83a963f2a55b.json"
+        },
+        {
+          "id": "b06202cd5c6c2db697dc11899669a297",
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "image": "https://image.cnbcfm.com/api/v1/image/108561448-1796132804915-gettyimages-2307680458-wm013623_hiiva4rk.jpeg?v=1796132829&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-10T22:53:34.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b06202cd5c6c2db697dc11899669a297.json"
+        }
+      ],
+      "path": "articles/56087b1d8e8bbba98e5e35cb281bed74.json"
+    },
+    {
+      "id": "e35bc93ee672ed42d76b83a963f2a55b",
+      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+      "description": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/image-21-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "eth",
+          "symbol": "ETH",
+          "name": "Ethereum",
+          "type": "crypto",
+          "path": "tickers/eth.json",
+          "icon": "https://assets.coincap.io/assets/icons/eth@2x.png"
+        },
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        },
+        {
+          "id": "silver",
+          "symbol": "SILVER",
+          "name": "Silver",
+          "type": "commodity",
+          "path": "tickers/silver.json",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-08T17:54:43.000Z",
+      "related": [
+        {
+          "id": "66e3c1d089d9292a6f1fa282edd8f864",
+          "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/ledger-hardware-wallets-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-11T10:01:56.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/66e3c1d089d9292a6f1fa282edd8f864.json"
+        },
+        {
+          "id": "17da12f135c050318a9d93230064ef9f",
+          "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T21:07:22.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/17da12f135c050318a9d93230064ef9f.json"
+        },
+        {
+          "id": "a45893e5130d22f05cdcdec25ef3b510",
+          "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T19:46:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/a45893e5130d22f05cdcdec25ef3b510.json"
+        },
+        {
+          "id": "7af7793505ab6cdf06412ecc60332aa0",
+          "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/cynthia-lummis-decrypt-style-scaled-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T18:36:04.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7af7793505ab6cdf06412ecc60332aa0.json"
+        },
+        {
+          "id": "80ef2ce01133b2ded424f1cebdb41342",
+          "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/nyse-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T17:46:30.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/80ef2ce01133b2ded424f1cebdb41342.json"
+        }
+      ],
+      "path": "articles/e35bc93ee672ed42d76b83a963f2a55b.json"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:45:56.616Z",
+  "updated_at": "2026-12-11T18:15:58.631Z",
   "id": "nflx",
   "symbol": "NFLX",
   "name": "Netflix",
@@ -7,13 +7,13 @@
   "total": 1,
   "articles": [
     {
-      "id": "325a9e3df7fea77c2e00f9fffe3ea7c7",
-      "title": "Netflix taps seasoned WBD execs for new film label",
-      "description": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+      "id": "f5a0e435c05c7d6d8d70fb6c01939fe3",
+      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+      "description": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108210243-1760038450811-gettyimages-2239555767-BLOOMBERG_SCREENTIME.jpeg?v=1796071794&w=1920&h=1080",
+      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108341178-1785255008935-gettyimages-2286953242-2s2a7638_7liqjs1f.jpeg?v=1785255057&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -23,6 +23,14 @@
       "category": "stocks",
       "entities": [
         {
+          "id": "amzn",
+          "symbol": "AMZN",
+          "name": "Amazon",
+          "type": "company",
+          "path": "tickers/amzn.json",
+          "icon": "https://logo.clearbit.com/amazon.com"
+        },
+        {
           "id": "nflx",
           "symbol": "NFLX",
           "name": "Netflix",
@@ -31,12 +39,12 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-11-30T20:58:36.000Z",
+      "published_at": "2026-12-11T17:59:51.000Z",
       "related": [
         {
-          "id": "06c78a5c7bedcd0ad4e24f8319e8a60c",
-          "title": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert",
-          "image": "https://image.cnbcfm.com/api/v1/image/108561435-1796131759356-gettyimages-2307194999-AFP_D96Q923.jpeg?v=1796132864&w=1920&h=1080",
+          "id": "233ea6e8515a02226be6311cfd7a1c12",
+          "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+          "image": "https://image.cnbcfm.com/api/v1/image/108373002-1797010488732-108373002-1791257821355-gettyimages-2229465353-USAUS_President_Trump_And_Russian_President_Putin_Meet_On_War_In_Ukraine_At_US_Air_Base_In_Alaska.jpg?v=1797011618&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -44,15 +52,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T16:36:16.000Z",
+          "published_at": "2026-12-11T18:05:32.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/06c78a5c7bedcd0ad4e24f8319e8a60c.json"
+          "path": "articles/233ea6e8515a02226be6311cfd7a1c12.json"
         },
         {
-          "id": "a824b9ac8ea9afef769b871ae7e79237",
-          "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-          "image": "https://image.cnbcfm.com/api/v1/image/108561509-1796136456315-gettyimages-2307198839-AFP_D96X93F.jpeg?v=1796141201&w=1920&h=1080",
+          "id": "5b5a3e9471b8a8aafbf1a1037ddbaf81",
+          "title": "Congress gets closer to averting government shutdown after Senate vote",
+          "image": "https://image.cnbcfm.com/api/v1/image/108569455-1797011544517-gettyimages-2309374276-_s019409_yd1clf92.jpeg?v=1797011845&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -60,15 +68,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T16:36:08.000Z",
+          "published_at": "2026-12-11T17:57:33.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/a824b9ac8ea9afef769b871ae7e79237.json"
+          "path": "articles/5b5a3e9471b8a8aafbf1a1037ddbaf81.json"
         },
         {
-          "id": "79c4a8556f7bdaa4ed62c660d37b04d8",
-          "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
-          "image": "https://image.cnbcfm.com/api/v1/image/108561456-17961333492025-11-10t164254z_1318187582_rc2sthanuejq_rtrmadp_0_health-usa-hormone-replacement.jpeg?v=1796134729&w=1920&h=1080",
+          "id": "b5eaf39ee8407d99705e3dfc66deb2f8",
+          "title": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+          "image": "https://image.cnbcfm.com/api/v1/image/108560543-1796022840625-gettyimages-2301068668-cfoto-oilstora261022_npI2v.jpeg?v=1796024071&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -76,15 +84,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T16:30:18.000Z",
+          "published_at": "2026-12-11T17:51:51.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/79c4a8556f7bdaa4ed62c660d37b04d8.json"
+          "path": "articles/b5eaf39ee8407d99705e3dfc66deb2f8.json"
         },
         {
-          "id": "1f0cb66268d00f2e9a74d2a7d9245b78",
-          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-          "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1795801529&w=1920&h=1080",
+          "id": "454220f193fd13dc897c8824b0bd14e8",
+          "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
+          "image": "https://image.cnbcfm.com/api/v1/image/108255163-1769019826892-gettyimages-2257437997-kd1_1971_ongjlwqu.jpeg?v=1797010792&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -92,15 +100,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T16:04:12.000Z",
+          "published_at": "2026-12-11T17:46:22.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/1f0cb66268d00f2e9a74d2a7d9245b78.json"
+          "path": "articles/454220f193fd13dc897c8824b0bd14e8.json"
         },
         {
-          "id": "a6910389c9071f44d0600caf546cccb3",
-          "title": "Job openings rose in October to highest level in more than two years",
-          "image": "https://image.cnbcfm.com/api/v1/image/108300171-1777569700351-gettyimages-2273898394-jr_17633_euk4z7nd.jpeg?v=1777569740&w=1920&h=1080",
+          "id": "cccc25a4b48a675b8de3c4f73e9d8f64",
+          "title": "The CoreWeave panic is overdone. Here's why",
+          "image": "https://image.cnbcfm.com/api/v1/image/108548938-1794404691914-gettyimages-2304376410-vcg111680932156.jpeg?v=1794404705&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -108,13 +116,13 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-01T16:01:39.000Z",
+          "published_at": "2026-12-11T17:21:08.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/a6910389c9071f44d0600caf546cccb3.json"
+          "path": "articles/cccc25a4b48a675b8de3c4f73e9d8f64.json"
         }
       ],
-      "path": "articles/325a9e3df7fea77c2e00f9fffe3ea7c7.json"
+      "path": "articles/f5a0e435c05c7d6d8d70fb6c01939fe3.json"
     }
   ]
 }

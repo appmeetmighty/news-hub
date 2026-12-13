@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T06:31:11.388Z",
+  "updated_at": "2026-12-13T06:45:54.418Z",
   "articles": {
-    "generated_at": "2026-12-13T06:31:11.388Z",
+    "generated_at": "2026-12-13T06:45:54.418Z",
     "topics": [
       {
         "id": "btc",
@@ -306,7 +306,7 @@
         "name": "AI",
         "type": "topic",
         "icon": "",
-        "count": 28,
+        "count": 27,
         "articles": [
           {
             "id": "485d5c02c43c415a58501d9a0b608c7e",
@@ -407,20 +407,6 @@
             "path": "articles/e4c5634cc2df3e6c8b9d80fd0b2a2a53.json"
           },
           {
-            "id": "ee91de3bf8fb09b4320c7cea821df33e",
-            "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-            "image": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-11T19:52:02.000Z",
-            "path": "articles/ee91de3bf8fb09b4320c7cea821df33e.json"
-          },
-          {
             "id": "c38ecd1c9ed72fa2ca4c675f23726e5e",
             "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
             "image": "",
@@ -447,6 +433,20 @@
             "category": "crypto",
             "published_at": "2026-12-11T15:54:34.000Z",
             "path": "articles/ee1e1798f8c1fbef15d6a362ce3bd528.json"
+          },
+          {
+            "id": "7531dff6341a5f48e0b2af6b3a68ed05",
+            "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+            "image": "https://image.cnbcfm.com/api/v1/image/108569050-1796994168023-frame.jpg?v=1796994194&w=1920&h=1080",
+            "source": {
+              "id": "cnbc",
+              "name": "CNBC",
+              "website": "https://www.cnbc.com",
+              "icon": "https://logo.clearbit.com/cnbc.com"
+            },
+            "category": "stocks",
+            "published_at": "2026-12-11T15:29:07.000Z",
+            "path": "articles/7531dff6341a5f48e0b2af6b3a68ed05.json"
           }
         ]
       },
@@ -1120,43 +1120,6 @@
         ]
       },
       {
-        "id": "amzn",
-        "name": "Amazon",
-        "type": "company",
-        "icon": "https://logo.clearbit.com/amazon.com",
-        "count": 2,
-        "articles": [
-          {
-            "id": "9dc8a03fa0cce5f6f125a69451c9a69e",
-            "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-            "image": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-12T13:00:01.000Z",
-            "path": "articles/9dc8a03fa0cce5f6f125a69451c9a69e.json"
-          },
-          {
-            "id": "f5a0e435c05c7d6d8d70fb6c01939fe3",
-            "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-            "image": "https://image.cnbcfm.com/api/v1/image/108341178-1785255008935-gettyimages-2286953242-2s2a7638_7liqjs1f.jpeg?v=1785255057&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-11T23:39:15.000Z",
-            "path": "articles/f5a0e435c05c7d6d8d70fb6c01939fe3.json"
-          }
-        ]
-      },
-      {
         "id": "openai",
         "name": "OpenAI",
         "type": "company",
@@ -1328,6 +1291,29 @@
         ]
       },
       {
+        "id": "amzn",
+        "name": "Amazon",
+        "type": "company",
+        "icon": "https://logo.clearbit.com/amazon.com",
+        "count": 1,
+        "articles": [
+          {
+            "id": "9dc8a03fa0cce5f6f125a69451c9a69e",
+            "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+            "image": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1920&h=1080",
+            "source": {
+              "id": "cnbc",
+              "name": "CNBC",
+              "website": "https://www.cnbc.com",
+              "icon": "https://logo.clearbit.com/cnbc.com"
+            },
+            "category": "stocks",
+            "published_at": "2026-12-12T13:00:01.000Z",
+            "path": "articles/9dc8a03fa0cce5f6f125a69451c9a69e.json"
+          }
+        ]
+      },
+      {
         "id": "tsla",
         "name": "Tesla",
         "type": "company",
@@ -1347,29 +1333,6 @@
             "category": "stocks",
             "published_at": "2026-12-12T11:17:34.000Z",
             "path": "articles/355037c94c4a95c301d238797aa23478.json"
-          }
-        ]
-      },
-      {
-        "id": "nflx",
-        "name": "Netflix",
-        "type": "company",
-        "icon": "",
-        "count": 1,
-        "articles": [
-          {
-            "id": "f5a0e435c05c7d6d8d70fb6c01939fe3",
-            "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-            "image": "https://image.cnbcfm.com/api/v1/image/108341178-1785255008935-gettyimages-2286953242-2s2a7638_7liqjs1f.jpeg?v=1785255057&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-11T23:39:15.000Z",
-            "path": "articles/f5a0e435c05c7d6d8d70fb6c01939fe3.json"
           }
         ]
       },

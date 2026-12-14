@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-14T20:46:03.467Z",
+  "updated_at": "2026-12-14T21:01:31.939Z",
   "id": "googl",
   "symbol": "GOOGL",
   "name": "Google",
   "type": "company",
-  "total": 1,
+  "total": 2,
   "articles": [
     {
-      "id": "0ebc02f824fc8c5e2c56eb659b39f92e",
-      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "description": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+      "id": "0c09f507f309ce012ff77e64d44d756b",
+      "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+      "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108570300-1797268436944-gettyimages-2303773156-vcg111679697332.jpeg?v=1797268495&w=1920&h=1080",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -31,22 +31,30 @@
           "icon": "https://logo.clearbit.com/google.com"
         },
         {
-          "id": "gemini",
-          "symbol": "GEMINI",
-          "name": "Gemini",
-          "type": "company",
-          "path": "tickers/gemini.json",
-          "icon": ""
-        },
-        {
           "id": "ai",
           "name": "AI",
           "type": "topic",
           "icon": ""
         }
       ],
-      "published_at": "2026-12-14T19:41:38.000Z",
+      "published_at": "2026-12-14T20:12:53.000Z",
       "related": [
+        {
+          "id": "0ebc02f824fc8c5e2c56eb659b39f92e",
+          "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570300-1797268436944-gettyimages-2303773156-vcg111679697332.jpeg?v=1797268495&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-14T19:41:38.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0ebc02f824fc8c5e2c56eb659b39f92e.json"
+        },
         {
           "id": "8baac76a3d9944595cb5e64acd0859ee",
           "title": "Judge dismisses criminal leak case against James Comey",
@@ -58,7 +66,7 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-14T20:40:37.000Z",
+          "published_at": "2026-12-14T20:57:44.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/8baac76a3d9944595cb5e64acd0859ee.json"
@@ -110,11 +118,55 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f49562ce23ce53377217ea8b1e668aef.json"
+        }
+      ],
+      "path": "articles/0c09f507f309ce012ff77e64d44d756b.json"
+    },
+    {
+      "id": "0ebc02f824fc8c5e2c56eb659b39f92e",
+      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "description": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570300-1797268436944-gettyimages-2303773156-vcg111679697332.jpeg?v=1797268495&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "googl",
+          "symbol": "GOOGL",
+          "name": "Google",
+          "type": "company",
+          "path": "tickers/googl.json",
+          "icon": "https://logo.clearbit.com/google.com"
         },
         {
-          "id": "cffc94e0fcca757bc7b94c164e2eff35",
-          "title": "Apple delays AI listening features for Apple Watch to 'address feedback' ",
-          "image": "https://image.cnbcfm.com/api/v1/image/108360783-1788982536486-gettyimages-2293832143-train0827.jpeg?v=1788982572&w=1920&h=1080",
+          "id": "gemini",
+          "symbol": "GEMINI",
+          "name": "Gemini",
+          "type": "company",
+          "path": "tickers/gemini.json",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-14T19:41:38.000Z",
+      "related": [
+        {
+          "id": "0c09f507f309ce012ff77e64d44d756b",
+          "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -122,10 +174,74 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-14T19:46:06.000Z",
+          "published_at": "2026-12-14T20:12:53.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/cffc94e0fcca757bc7b94c164e2eff35.json"
+          "path": "articles/0c09f507f309ce012ff77e64d44d756b.json"
+        },
+        {
+          "id": "8baac76a3d9944595cb5e64acd0859ee",
+          "title": "Judge dismisses criminal leak case against James Comey",
+          "image": "https://image.cnbcfm.com/api/v1/image/108231156-17640110462025-11-24t174930z_656884731_rc243ia2k146_rtrmadp_0_usa-trump-comey.jpeg?v=1764011086&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-14T20:57:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8baac76a3d9944595cb5e64acd0859ee.json"
+        },
+        {
+          "id": "b2dd435e5a71f384a6142494b57b053b",
+          "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+          "image": "https://image.cnbcfm.com/api/v1/image/108569079-1796995675201-gettyimages-2271050562-IMF_WORLD_BANK.jpeg?v=1796995751&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-14T20:13:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b2dd435e5a71f384a6142494b57b053b.json"
+        },
+        {
+          "id": "b06b66489da6aa4ae9ef86df1b47ccfa",
+          "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+          "image": "https://image.cnbcfm.com/api/v1/image/108369620-1790703036232-gettyimages-2297209357-20090101260929-99-803103.jpeg?v=1792535657&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-14T20:12:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b06b66489da6aa4ae9ef86df1b47ccfa.json"
+        },
+        {
+          "id": "f49562ce23ce53377217ea8b1e668aef",
+          "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570414-1797277257718-gettyimages-2188713208-PSWAT_DSC02613.jpeg?v=1797277295&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-14T19:47:54.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f49562ce23ce53377217ea8b1e668aef.json"
         }
       ],
       "path": "articles/0ebc02f824fc8c5e2c56eb659b39f92e.json"

@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-15T14:01:06.951Z",
-  "total": 25,
+  "updated_at": "2026-12-15T14:15:51.468Z",
+  "total": 22,
   "entities": [
+    {
+      "id": "crypto",
+      "name": "Crypto",
+      "type": "topic",
+      "icon": "",
+      "count": 34
+    },
     {
       "id": "btc",
       "symbol": "BTC",
@@ -9,21 +16,14 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 35
-    },
-    {
-      "id": "crypto",
-      "name": "Crypto",
-      "type": "topic",
-      "icon": "",
-      "count": 33
+      "count": 34
     },
     {
       "id": "ai",
       "name": "AI",
       "type": "topic",
       "icon": "",
-      "count": 27
+      "count": 26
     },
     {
       "id": "regulation",
@@ -42,18 +42,18 @@
       "count": 9
     },
     {
-      "id": "blockchain",
-      "name": "Blockchain",
-      "type": "topic",
-      "icon": "",
-      "count": 6
-    },
-    {
       "id": "anthropic",
       "symbol": "ANTHROPIC",
       "name": "Anthropic",
       "type": "company",
       "path": "tickers/anthropic.json",
+      "icon": "",
+      "count": 6
+    },
+    {
+      "id": "blockchain",
+      "name": "Blockchain",
+      "type": "topic",
       "icon": "",
       "count": 6
     },
@@ -176,36 +176,11 @@
       "count": 1
     },
     {
-      "id": "googl",
-      "symbol": "GOOGL",
-      "name": "Google",
-      "type": "company",
-      "path": "tickers/googl.json",
-      "icon": "https://logo.clearbit.com/google.com",
-      "count": 1
-    },
-    {
-      "id": "gemini",
-      "symbol": "GEMINI",
-      "name": "Gemini",
-      "type": "company",
-      "path": "tickers/gemini.json",
-      "icon": "",
-      "count": 1
-    },
-    {
       "id": "spacex",
       "symbol": "SPACEX",
       "name": "SpaceX",
       "type": "company",
       "path": "tickers/spacex.json",
-      "icon": "",
-      "count": 1
-    },
-    {
-      "id": "mining",
-      "name": "Mining",
-      "type": "topic",
       "icon": "",
       "count": 1
     }

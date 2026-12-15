@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:16:05.033Z",
+  "updated_at": "2026-12-15T20:45:43.285Z",
   "id": "jpm",
   "symbol": "JPM",
   "name": "JPMorgan",
@@ -7,13 +7,13 @@
   "total": 1,
   "articles": [
     {
-      "id": "dc17cb55ad070a261f8c3ccce33f9fdd",
-      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-      "description": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+      "id": "7789504c5bf61718485522a97dee3a02",
+      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "description": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108569365-1797009408621-Charlie_Bouckaert_Headshot_Square.png?v=1797266414&w=1920&h=1080",
+      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108146289-1747336602924-gettyimages-1312540542-_dsc9048.jpeg?v=1759487794&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -23,26 +23,36 @@
       "category": "stocks",
       "entities": [
         {
+          "id": "aapl",
+          "symbol": "AAPL",
+          "name": "Apple",
+          "type": "company",
+          "path": "tickers/aapl.json",
+          "icon": "https://logo.clearbit.com/apple.com"
+        },
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        },
+        {
           "id": "jpm",
           "symbol": "JPM",
           "name": "JPMorgan",
           "type": "company",
           "path": "tickers/jpm.json",
           "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
         }
       ],
-      "published_at": "2026-12-14T14:35:08.000Z",
+      "published_at": "2026-12-15T20:25:57.000Z",
       "related": [
         {
-          "id": "fabeadd414125e3be887fd32997b171a",
-          "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-          "image": "https://image.cnbcfm.com/api/v1/image/108568470-17969278492026-12-10t183704z_745268645_rc265pasilor_rtrmadp_0_nvidia-ceo.jpeg?v=1796927875&w=1920&h=1080",
+          "id": "d37e081af06069a8cd043e6f6e92faa5",
+          "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+          "image": "https://image.cnbcfm.com/api/v1/image/108553426-1794946597994-gettyimages-2305585679-mms14960_jva25pzk.jpeg?v=1794946629&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -50,15 +60,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-15T05:37:05.000Z",
+          "published_at": "2026-12-15T20:10:10.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/fabeadd414125e3be887fd32997b171a.json"
+          "path": "articles/d37e081af06069a8cd043e6f6e92faa5.json"
         },
         {
-          "id": "fb9ff652180a92dff4ea82dcc66f2c18",
-          "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-          "image": "https://image.cnbcfm.com/api/v1/image/108570274-1797266228448-gettyimages-2309282679-AFP_E2GW4LD.jpeg?v=1797266282&w=1920&h=1080",
+          "id": "baf728782742aa36a55bdbc38859cb7d",
+          "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570654-1797299923584-Apple-Mac-mini-hero.png?v=1797300743&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -66,61 +76,61 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-15T05:34:32.000Z",
+          "published_at": "2026-12-15T19:27:27.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/fb9ff652180a92dff4ea82dcc66f2c18.json"
+          "path": "articles/baf728782742aa36a55bdbc38859cb7d.json"
         },
         {
-          "id": "6a902b4afb033d63372287bad2634180",
-          "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-          "image": "https://image.cnbcfm.com/api/v1/image/108570697-1797307460332-gettyimages-2309903284-090a0002_fip4ouhm.jpeg?v=1797307476&w=1920&h=1080",
+          "id": "9bf182f5b454a761c7dd0cf5a6e645f6",
+          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-15T05:03:54.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-15T20:26:28.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/6a902b4afb033d63372287bad2634180.json"
+          "path": "articles/9bf182f5b454a761c7dd0cf5a6e645f6.json"
         },
         {
-          "id": "db5c979214ce155cbe4a8253f7c2036d",
-          "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-          "image": "https://image.cnbcfm.com/api/v1/image/108569852-1797209903720-gettyimages-2296339884-TRUMP_XI.jpeg?v=1797210089&w=1920&h=1080",
+          "id": "5fa5b2dcf24c2dd4caf92aeb5c78fd49",
+          "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/most-traded-assets-on-decrypt-gID_7.png@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-15T04:43:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 20,
-          "path": "articles/db5c979214ce155cbe4a8253f7c2036d.json"
-        },
-        {
-          "id": "0d3cccc432dab2e83519239daf01bb61",
-          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-          "image": "https://image.cnbcfm.com/api/v1/image/108224218-17628747112019-05-30t045252z_1190246376_rc15eefff780_rtrmadp_0_usa-trade-china-rareearth.jpeg?v=1762874765&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-15T03:30:00.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-15T17:29:27.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/0d3cccc432dab2e83519239daf01bb61.json"
+          "path": "articles/5fa5b2dcf24c2dd4caf92aeb5c78fd49.json"
+        },
+        {
+          "id": "6e5221aef511a0be61629faf3bfdf5de",
+          "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T10:21:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/6e5221aef511a0be61629faf3bfdf5de.json"
         }
       ],
-      "path": "articles/dc17cb55ad070a261f8c3ccce33f9fdd.json"
+      "path": "articles/7789504c5bf61718485522a97dee3a02.json"
     }
   ]
 }

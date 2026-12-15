@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T10:15:48.036Z",
-  "total": 23,
+  "updated_at": "2026-12-15T10:30:57.599Z",
+  "total": 25,
   "entities": [
     {
       "id": "btc",
@@ -12,18 +12,18 @@
       "count": 35
     },
     {
-      "id": "crypto",
-      "name": "Crypto",
+      "id": "ai",
+      "name": "AI",
       "type": "topic",
       "icon": "",
       "count": 28
     },
     {
-      "id": "ai",
-      "name": "AI",
+      "id": "crypto",
+      "name": "Crypto",
       "type": "topic",
       "icon": "",
-      "count": 26
+      "count": 28
     },
     {
       "id": "regulation",
@@ -42,6 +42,15 @@
       "count": 10
     },
     {
+      "id": "nvda",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "type": "company",
+      "path": "tickers/nvda.json",
+      "icon": "https://logo.clearbit.com/nvidia.com",
+      "count": 7
+    },
+    {
       "id": "blockchain",
       "name": "Blockchain",
       "type": "topic",
@@ -54,15 +63,6 @@
       "type": "topic",
       "icon": "",
       "count": 6
-    },
-    {
-      "id": "nvda",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "type": "company",
-      "path": "tickers/nvda.json",
-      "icon": "https://logo.clearbit.com/nvidia.com",
-      "count": 5
     },
     {
       "id": "anthropic",
@@ -81,13 +81,6 @@
       "path": "tickers/msft.json",
       "icon": "https://logo.clearbit.com/microsoft.com",
       "count": 3
-    },
-    {
-      "id": "defi",
-      "name": "DeFi",
-      "type": "topic",
-      "icon": "",
-      "count": 2
     },
     {
       "id": "openai",
@@ -140,11 +133,36 @@
       "count": 2
     },
     {
+      "id": "amzn",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "type": "company",
+      "path": "tickers/amzn.json",
+      "icon": "https://logo.clearbit.com/amazon.com",
+      "count": 1
+    },
+    {
+      "id": "meta",
+      "symbol": "META",
+      "name": "Meta",
+      "type": "company",
+      "path": "tickers/meta.json",
+      "icon": "https://logo.clearbit.com/meta.com",
+      "count": 1
+    },
+    {
       "id": "oil",
       "symbol": "OIL",
       "name": "Oil",
       "type": "commodity",
       "path": "tickers/oil.json",
+      "icon": "",
+      "count": 1
+    },
+    {
+      "id": "defi",
+      "name": "DeFi",
+      "type": "topic",
       "icon": "",
       "count": 1
     },

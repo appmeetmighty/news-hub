@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:15:53.802Z",
+  "updated_at": "2026-12-15T10:30:57.590Z",
   "id": "amzn",
   "symbol": "AMZN",
   "name": "Amazon",
@@ -7,21 +7,29 @@
   "total": 1,
   "articles": [
     {
-      "id": "9dc8a03fa0cce5f6f125a69451c9a69e",
-      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-      "description": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "id": "6e5221aef511a0be61629faf3bfdf5de",
+      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+      "description": "Amazon and Meta secured longer payment terms as they develop alternatives to Nvidia’s chips and face pressure over rising AI spending.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1920&h=1080",
+      "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+      "image": "",
       "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
+        "id": "coindesk",
+        "name": "CoinDesk",
+        "website": "https://www.coindesk.com",
+        "icon": "https://logo.clearbit.com/coindesk.com"
       },
-      "category": "stocks",
+      "category": "crypto",
       "entities": [
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        },
         {
           "id": "amzn",
           "symbol": "AMZN",
@@ -29,46 +37,60 @@
           "type": "company",
           "path": "tickers/amzn.json",
           "icon": "https://logo.clearbit.com/amazon.com"
+        },
+        {
+          "id": "meta",
+          "symbol": "META",
+          "name": "Meta",
+          "type": "company",
+          "path": "tickers/meta.json",
+          "icon": "https://logo.clearbit.com/meta.com"
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
         }
       ],
-      "published_at": "2026-12-12T13:00:01.000Z",
+      "published_at": "2026-12-15T10:21:44.000Z",
       "related": [
         {
-          "id": "f85f3fa143114c9d12405756f8753500",
-          "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-          "image": "https://image.cnbcfm.com/api/v1/image/108569864-1797212673885-gettyimages-2246634448-AFP_84BF2T4.jpeg?v=1797212687&w=1920&h=1080",
+          "id": "17da12f135c050318a9d93230064ef9f",
+          "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-14T03:13:05.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-10T21:07:22.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/f85f3fa143114c9d12405756f8753500.json"
+          "breaking_score": 20,
+          "path": "articles/17da12f135c050318a9d93230064ef9f.json"
         },
         {
-          "id": "c0aa19e5fa8fa9c0460833f163db8fa6",
-          "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran  ",
-          "image": "https://image.cnbcfm.com/api/v1/image/108569854-1797210219577-gettyimages-2305542874-wh_briefing_250_112026.jpeg?v=1797210358&w=1920&h=1080",
+          "id": "56087b1d8e8bbba98e5e35cb281bed74",
+          "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-14T03:10:30.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-10T10:39:26.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/c0aa19e5fa8fa9c0460833f163db8fa6.json"
+          "path": "articles/56087b1d8e8bbba98e5e35cb281bed74.json"
         },
         {
-          "id": "be9afcc6d342a76332b2ac0ae945bb1b",
-          "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-          "image": "https://image.cnbcfm.com/api/v1/image/108567997-1796886442574-JPS03669.jpg?v=1796973056&w=1920&h=1080",
+          "id": "fabeadd414125e3be887fd32997b171a",
+          "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+          "image": "https://image.cnbcfm.com/api/v1/image/108563750-1796333848085-108563750-1796317024272-gettyimages-2307454543-NVIDIA_SENATE.jpeg?v=1796333878&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -76,31 +98,31 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-13T23:00:01.000Z",
+          "published_at": "2026-12-15T09:10:31.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/be9afcc6d342a76332b2ac0ae945bb1b.json"
+          "path": "articles/fabeadd414125e3be887fd32997b171a.json"
         },
         {
-          "id": "4a0a8c4ba94632b1303563102cce0990",
-          "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-          "image": "https://image.cnbcfm.com/api/v1/image/108568765-1796947074661-JPS03660.jpg?v=1796947739&w=1920&h=1080",
+          "id": "36bd2e0bd1c98380b68988a1a580635c",
+          "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-13T23:00:01.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-11T14:02:30.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/4a0a8c4ba94632b1303563102cce0990.json"
+          "path": "articles/36bd2e0bd1c98380b68988a1a580635c.json"
         },
         {
-          "id": "fa53ad035e2d34f555c96e0562906ce8",
-          "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-          "image": "https://image.cnbcfm.com/api/v1/image/108568527-1796931026973-Federal_Reserve_Board_Open_Meeting-2308599682-Getty.jpg?v=1796931107&w=1920&h=1080",
+          "id": "de7fb8c544a2790585661dd96ec7749d",
+          "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+          "image": "https://image.cnbcfm.com/api/v1/image/108258178-1769608364156-asml_high_na_still.jpg?v=1769608421&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -108,13 +130,13 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-13T22:47:31.000Z",
+          "published_at": "2026-12-14T14:32:45.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/fa53ad035e2d34f555c96e0562906ce8.json"
+          "path": "articles/de7fb8c544a2790585661dd96ec7749d.json"
         }
       ],
-      "path": "articles/9dc8a03fa0cce5f6f125a69451c9a69e.json"
+      "path": "articles/6e5221aef511a0be61629faf3bfdf5de.json"
     }
   ]
 }

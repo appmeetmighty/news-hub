@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T10:45:49.887Z",
-  "total": 24,
+  "updated_at": "2026-12-15T11:01:07.930Z",
+  "total": 25,
   "entities": [
     {
       "id": "btc",
@@ -117,11 +117,13 @@
       "count": 2
     },
     {
-      "id": "mining",
-      "name": "Mining",
-      "type": "topic",
+      "id": "gold",
+      "symbol": "GOLD",
+      "name": "Gold",
+      "type": "commodity",
+      "path": "tickers/gold.json",
       "icon": "",
-      "count": 2
+      "count": 1
     },
     {
       "id": "amzn",
@@ -198,6 +200,13 @@
       "type": "crypto",
       "path": "tickers/sol.json",
       "icon": "https://assets.coincap.io/assets/icons/sol@2x.png",
+      "count": 1
+    },
+    {
+      "id": "mining",
+      "name": "Mining",
+      "type": "topic",
+      "icon": "",
       "count": 1
     }
   ]

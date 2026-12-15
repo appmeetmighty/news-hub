@@ -1,11 +1,135 @@
 {
-  "updated_at": "2026-12-15T13:45:43.585Z",
+  "updated_at": "2026-12-15T14:01:06.941Z",
   "id": "openai",
   "symbol": "OPENAI",
   "name": "OpenAI",
   "type": "company",
-  "total": 2,
+  "total": 3,
   "articles": [
+    {
+      "id": "fb44724b7960b306d43b85a63492d7c4",
+      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "description": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "openai",
+          "symbol": "OPENAI",
+          "name": "OpenAI",
+          "type": "company",
+          "path": "tickers/openai.json",
+          "icon": ""
+        },
+        {
+          "id": "anthropic",
+          "symbol": "ANTHROPIC",
+          "name": "Anthropic",
+          "type": "company",
+          "path": "tickers/anthropic.json",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-15T13:30:01.000Z",
+      "related": [
+        {
+          "id": "af412500375fc6390b10b2cf6a9d6f6d",
+          "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+          "image": "https://image.cnbcfm.com/api/v1/image/108568310-1796917939025-US-POLITICS-CONGRESS-CYBER-DAVIES-2308584787-Getty.jpg?v=1796938039&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-15T11:00:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/af412500375fc6390b10b2cf6a9d6f6d.json"
+        },
+        {
+          "id": "b06b66489da6aa4ae9ef86df1b47ccfa",
+          "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+          "image": "https://image.cnbcfm.com/api/v1/image/108369620-1790703036232-gettyimages-2297209357-20090101260929-99-803103.jpeg?v=1792535657&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-14T20:12:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b06b66489da6aa4ae9ef86df1b47ccfa.json"
+        },
+        {
+          "id": "d5e3639508e8fae668b286f66bdd1f87",
+          "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-openai-logo-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-14T20:36:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d5e3639508e8fae668b286f66bdd1f87.json"
+        },
+        {
+          "id": "0a48d3aeb9279c52ff20172b87569588",
+          "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T19:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0a48d3aeb9279c52ff20172b87569588.json"
+        },
+        {
+          "id": "c6a5a514759b56a4232dd60621066cc2",
+          "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-10T17:06:15.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/c6a5a514759b56a4232dd60621066cc2.json"
+        }
+      ],
+      "path": "articles/fb44724b7960b306d43b85a63492d7c4.json"
+    },
     {
       "id": "d5e3639508e8fae668b286f66bdd1f87",
       "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
@@ -48,6 +172,22 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/b06b66489da6aa4ae9ef86df1b47ccfa.json"
+        },
+        {
+          "id": "fb44724b7960b306d43b85a63492d7c4",
+          "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-15T13:30:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/fb44724b7960b306d43b85a63492d7c4.json"
         },
         {
           "id": "4ba85a8cfd12146e27bfed0f3645dc6d",
@@ -96,22 +236,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/1bb11a2e3e3414742670f40865dcd773.json"
-        },
-        {
-          "id": "90e75472944a4936015dce295457c257",
-          "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-15T10:40:27.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/90e75472944a4936015dce295457c257.json"
         }
       ],
       "path": "articles/d5e3639508e8fae668b286f66bdd1f87.json"
@@ -150,6 +274,22 @@
       "published_at": "2026-12-14T20:12:47.000Z",
       "related": [
         {
+          "id": "fb44724b7960b306d43b85a63492d7c4",
+          "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-15T13:30:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/fb44724b7960b306d43b85a63492d7c4.json"
+        },
+        {
           "id": "d5e3639508e8fae668b286f66bdd1f87",
           "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-openai-logo-gID_7.png@png",
@@ -166,9 +306,9 @@
           "path": "articles/d5e3639508e8fae668b286f66bdd1f87.json"
         },
         {
-          "id": "f30c7cee3653da8b80e883ee410eec83",
-          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-          "image": "https://image.cnbcfm.com/api/v1/image/108548602-1794349955052-gettyimages-2304504649-anotherday36810154_ho00g5ne.jpeg?v=1794350087&w=1920&h=1080",
+          "id": "db9be6d26dc05f0dc5e05230c28ee2a2",
+          "title": "Principal says core systems restored after outage",
+          "image": "https://image.cnbcfm.com/api/v1/image/108569074-1797001823267-108569074-1796995548818-gettyimages-2191898588-PSWAT_DSC03819.jpg?v=1797001834&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -176,58 +316,42 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-15T13:44:09.000Z",
+          "published_at": "2026-12-15T13:59:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/db9be6d26dc05f0dc5e05230c28ee2a2.json"
+        },
+        {
+          "id": "681150982c592526bb0412004c79546c",
+          "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+          "image": "https://image.cnbcfm.com/api/v1/image/108325267-1782203056487-gettyimages-1689131337-20090101230925-99-327234.jpeg?v=1790265645&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-15T13:51:08.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/681150982c592526bb0412004c79546c.json"
+        },
+        {
+          "id": "f30c7cee3653da8b80e883ee410eec83",
+          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+          "image": "https://image.cnbcfm.com/api/v1/image/108548602-1797343018166-108548602-1794349955052-gettyimages-2304504649-anotherday36810154_ho00g5ne.jpg?v=1797343027&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-15T13:50:28.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f30c7cee3653da8b80e883ee410eec83.json"
-        },
-        {
-          "id": "baf728782742aa36a55bdbc38859cb7d",
-          "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-          "image": "https://image.cnbcfm.com/api/v1/image/108570654-1797299923584-Apple-Mac-mini-hero.png?v=1797300743&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-15T13:40:37.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/baf728782742aa36a55bdbc38859cb7d.json"
-        },
-        {
-          "id": "b3e1003c87636e2f43671f09db3613e1",
-          "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-          "image": "https://image.cnbcfm.com/api/v1/image/108231940-1764097268489-GMForward21.jpg?v=1797333035&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-15T13:30:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/b3e1003c87636e2f43671f09db3613e1.json"
-        },
-        {
-          "id": "14b84f81cfc544b1470b74b5346b5bd0",
-          "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-          "image": "https://image.cnbcfm.com/api/v1/image/108565965-1796682230820-gettyimages-2308224570-TESLA_SPACEX.jpeg?v=1796682289&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-15T13:20:29.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 20,
-          "path": "articles/14b84f81cfc544b1470b74b5346b5bd0.json"
         }
       ],
       "path": "articles/b06b66489da6aa4ae9ef86df1b47ccfa.json"

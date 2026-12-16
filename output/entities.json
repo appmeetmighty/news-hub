@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:01:02.997Z",
+  "updated_at": "2026-12-16T10:15:49.031Z",
   "total": 24,
   "entities": [
     {
@@ -10,6 +10,15 @@
       "count": 31
     },
     {
+      "id": "btc",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "type": "crypto",
+      "path": "tickers/btc.json",
+      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
+      "count": 30
+    },
+    {
       "id": "regulation",
       "name": "Regulation",
       "type": "topic",
@@ -17,20 +26,11 @@
       "count": 30
     },
     {
-      "id": "btc",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "type": "crypto",
-      "path": "tickers/btc.json",
-      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 29
-    },
-    {
       "id": "ai",
       "name": "AI",
       "type": "topic",
       "icon": "",
-      "count": 22
+      "count": 24
     },
     {
       "id": "eth",
@@ -42,6 +42,15 @@
       "count": 11
     },
     {
+      "id": "nvda",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "type": "company",
+      "path": "tickers/nvda.json",
+      "icon": "https://logo.clearbit.com/nvidia.com",
+      "count": 7
+    },
+    {
       "id": "stablecoin",
       "name": "Stablecoin",
       "type": "topic",
@@ -49,12 +58,12 @@
       "count": 7
     },
     {
-      "id": "nvda",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
+      "id": "mstr",
+      "symbol": "MSTR",
+      "name": "Strategy",
       "type": "company",
-      "path": "tickers/nvda.json",
-      "icon": "https://logo.clearbit.com/nvidia.com",
+      "path": "tickers/mstr.json",
+      "icon": "https://logo.clearbit.com/strategy.com",
       "count": 6
     },
     {
@@ -71,15 +80,6 @@
       "name": "Blockchain",
       "type": "topic",
       "icon": "",
-      "count": 5
-    },
-    {
-      "id": "mstr",
-      "symbol": "MSTR",
-      "name": "Strategy",
-      "type": "company",
-      "path": "tickers/mstr.json",
-      "icon": "https://logo.clearbit.com/strategy.com",
       "count": 5
     },
     {

@@ -1,22 +1,13 @@
 {
-  "updated_at": "2026-12-16T11:01:08.827Z",
-  "total": 23,
+  "updated_at": "2026-12-16T11:15:50.287Z",
+  "total": 24,
   "entities": [
     {
       "id": "crypto",
       "name": "Crypto",
       "type": "topic",
       "icon": "",
-      "count": 31
-    },
-    {
-      "id": "btc",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "type": "crypto",
-      "path": "tickers/btc.json",
-      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 30
+      "count": 32
     },
     {
       "id": "regulation",
@@ -26,11 +17,20 @@
       "count": 30
     },
     {
+      "id": "btc",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "type": "crypto",
+      "path": "tickers/btc.json",
+      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
+      "count": 29
+    },
+    {
       "id": "ai",
       "name": "AI",
       "type": "topic",
       "icon": "",
-      "count": 24
+      "count": 23
     },
     {
       "id": "eth",
@@ -42,19 +42,19 @@
       "count": 10
     },
     {
+      "id": "stablecoin",
+      "name": "Stablecoin",
+      "type": "topic",
+      "icon": "",
+      "count": 8
+    },
+    {
       "id": "nvda",
       "symbol": "NVDA",
       "name": "NVIDIA",
       "type": "company",
       "path": "tickers/nvda.json",
       "icon": "https://logo.clearbit.com/nvidia.com",
-      "count": 7
-    },
-    {
-      "id": "stablecoin",
-      "name": "Stablecoin",
-      "type": "topic",
-      "icon": "",
       "count": 7
     },
     {
@@ -67,15 +67,6 @@
       "count": 6
     },
     {
-      "id": "anthropic",
-      "symbol": "ANTHROPIC",
-      "name": "Anthropic",
-      "type": "company",
-      "path": "tickers/anthropic.json",
-      "icon": "",
-      "count": 5
-    },
-    {
       "id": "blockchain",
       "name": "Blockchain",
       "type": "topic",
@@ -86,6 +77,15 @@
       "id": "etf",
       "name": "ETF",
       "type": "topic",
+      "icon": "",
+      "count": 4
+    },
+    {
+      "id": "anthropic",
+      "symbol": "ANTHROPIC",
+      "name": "Anthropic",
+      "type": "company",
+      "path": "tickers/anthropic.json",
       "icon": "",
       "count": 4
     },
@@ -115,6 +115,15 @@
       "path": "tickers/gold.json",
       "icon": "",
       "count": 2
+    },
+    {
+      "id": "bac",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "type": "company",
+      "path": "tickers/bac.json",
+      "icon": "",
+      "count": 1
     },
     {
       "id": "defi",

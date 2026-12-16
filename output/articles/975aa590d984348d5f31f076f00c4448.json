@@ -1,9 +1,9 @@
 {
   "id": "975aa590d984348d5f31f076f00c4448",
-  "title": "Four state attorneys general sue leading AI companies over safety concerns",
+  "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
   "description": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
   "reading_time_minutes": 1,
-  "breaking_score": 0,
+  "breaking_score": 25,
   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
   "image": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
   "source": {
@@ -15,18 +15,52 @@
   "category": "stocks",
   "entities": [
     {
-      "id": "ai",
-      "name": "AI",
-      "type": "topic",
+      "id": "meta",
+      "symbol": "META",
+      "name": "Meta",
+      "type": "company",
+      "path": "tickers/meta.json",
+      "icon": "https://logo.clearbit.com/meta.com"
+    },
+    {
+      "id": "googl",
+      "symbol": "GOOGL",
+      "name": "Google",
+      "type": "company",
+      "path": "tickers/googl.json",
+      "icon": "https://logo.clearbit.com/google.com"
+    },
+    {
+      "id": "openai",
+      "symbol": "OPENAI",
+      "name": "OpenAI",
+      "type": "company",
+      "path": "tickers/openai.json",
+      "icon": ""
+    },
+    {
+      "id": "anthropic",
+      "symbol": "ANTHROPIC",
+      "name": "Anthropic",
+      "type": "company",
+      "path": "tickers/anthropic.json",
+      "icon": ""
+    },
+    {
+      "id": "spacex",
+      "symbol": "SPACEX",
+      "name": "SpaceX",
+      "type": "company",
+      "path": "tickers/spacex.json",
       "icon": ""
     }
   ],
-  "published_at": "2026-12-16T12:25:32.000Z",
+  "published_at": "2026-12-16T12:42:00.000Z",
   "related": [
     {
-      "id": "7d5d9c0ffd987ba7d10c257ff43a3d23",
-      "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain ",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571353-1797372335901-gettyimages-2292756878-pgaajc08302026076.jpeg?v=1797372460&w=1920&h=1080",
+      "id": "fb44724b7960b306d43b85a63492d7c4",
+      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -34,58 +68,10 @@
         "icon": "https://logo.clearbit.com/cnbc.com"
       },
       "category": "stocks",
-      "published_at": "2026-12-16T12:25:01.000Z",
+      "published_at": "2026-12-15T13:30:01.000Z",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "path": "articles/7d5d9c0ffd987ba7d10c257ff43a3d23.json"
-    },
-    {
-      "id": "554e71d4c80783ee3160c1a92fb09145",
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564005-1796329524505-gettyimages-2308121644-090a2947_mh5kozwl.jpeg?v=1796329571&w=1920&h=1080",
-      "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
-      },
-      "category": "stocks",
-      "published_at": "2026-12-16T12:09:42.000Z",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "path": "articles/554e71d4c80783ee3160c1a92fb09145.json"
-    },
-    {
-      "id": "cbb0327418aa2d8d49f41ad3dd01c092",
-      "title": "The mortgage market is 'frozen,' says MBA economist",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560267-1795803600750-gettyimages-2305797251-261121_tohomes_112.jpeg?v=1797376998&w=1920&h=1080",
-      "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
-      },
-      "category": "stocks",
-      "published_at": "2026-12-16T12:00:01.000Z",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "path": "articles/cbb0327418aa2d8d49f41ad3dd01c092.json"
-    },
-    {
-      "id": "9b3f983491c6cb18d741073e214ba657",
-      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558900-17955590832026-11-24t221912z_312780615_rc2juoasgt9y_rtrmadp_0_usa-thanksgiving-travel-chicago.jpeg?v=1797284771&w=1920&h=1080",
-      "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
-      },
-      "category": "stocks",
-      "published_at": "2026-12-16T12:00:01.000Z",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "path": "articles/9b3f983491c6cb18d741073e214ba657.json"
+      "path": "articles/fb44724b7960b306d43b85a63492d7c4.json"
     },
     {
       "id": "4be3306ac66c311e1238e6cf1ad2a70d",
@@ -102,6 +88,54 @@
       "reading_time_minutes": 1,
       "breaking_score": 0,
       "path": "articles/4be3306ac66c311e1238e6cf1ad2a70d.json"
+    },
+    {
+      "id": "162fe735e9390c8e709ad00e6b89f5b2",
+      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "published_at": "2026-12-15T19:16:03.000Z",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "path": "articles/162fe735e9390c8e709ad00e6b89f5b2.json"
+    },
+    {
+      "id": "d5e3639508e8fae668b286f66bdd1f87",
+      "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-openai-logo-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "published_at": "2026-12-14T20:36:02.000Z",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "path": "articles/d5e3639508e8fae668b286f66bdd1f87.json"
+    },
+    {
+      "id": "a145268f21b179e79d8ae3efb5580eaf",
+      "title": "Google Cloud shuts down blockchain node services amid institutional push",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg",
+      "source": {
+        "id": "cointelegraph",
+        "name": "Cointelegraph",
+        "website": "https://cointelegraph.com",
+        "icon": "https://logo.clearbit.com/cointelegraph.com"
+      },
+      "category": "crypto",
+      "published_at": "2026-12-15T17:38:26.000Z",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "path": "articles/a145268f21b179e79d8ae3efb5580eaf.json"
     }
   ]
 }

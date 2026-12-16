@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T13:01:09.359Z",
+  "updated_at": "2026-12-16T13:15:50.850Z",
   "id": "openai",
   "symbol": "OPENAI",
   "name": "OpenAI",
   "type": "company",
-  "total": 3,
+  "total": 2,
   "articles": [
     {
       "id": "975aa590d984348d5f31f076f00c4448",
@@ -65,22 +65,6 @@
       ],
       "published_at": "2026-12-16T12:48:14.000Z",
       "related": [
-        {
-          "id": "fb44724b7960b306d43b85a63492d7c4",
-          "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-          "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-15T13:30:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/fb44724b7960b306d43b85a63492d7c4.json"
-        },
         {
           "id": "4be3306ac66c311e1238e6cf1ad2a70d",
           "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
@@ -144,98 +128,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/a145268f21b179e79d8ae3efb5580eaf.json"
-        }
-      ],
-      "path": "articles/975aa590d984348d5f31f076f00c4448.json"
-    },
-    {
-      "id": "fb44724b7960b306d43b85a63492d7c4",
-      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-      "description": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
-      "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
-      },
-      "category": "stocks",
-      "entities": [
-        {
-          "id": "openai",
-          "symbol": "OPENAI",
-          "name": "OpenAI",
-          "type": "company",
-          "path": "tickers/openai.json",
-          "icon": ""
-        },
-        {
-          "id": "anthropic",
-          "symbol": "ANTHROPIC",
-          "name": "Anthropic",
-          "type": "company",
-          "path": "tickers/anthropic.json",
-          "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
-        }
-      ],
-      "published_at": "2026-12-15T13:30:01.000Z",
-      "related": [
-        {
-          "id": "975aa590d984348d5f31f076f00c4448",
-          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-          "image": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-16T12:48:14.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/975aa590d984348d5f31f076f00c4448.json"
-        },
-        {
-          "id": "162fe735e9390c8e709ad00e6b89f5b2",
-          "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-15T19:16:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/162fe735e9390c8e709ad00e6b89f5b2.json"
-        },
-        {
-          "id": "d5e3639508e8fae668b286f66bdd1f87",
-          "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-openai-logo-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-14T20:36:02.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/d5e3639508e8fae668b286f66bdd1f87.json"
         },
         {
           "id": "5fa5b2dcf24c2dd4caf92aeb5c78fd49",
@@ -252,25 +144,9 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/5fa5b2dcf24c2dd4caf92aeb5c78fd49.json"
-        },
-        {
-          "id": "5105c459279325f71cc2f322f9a3773d",
-          "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/collage-3840x2160-collage-maker-collagephotoapp.com_-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-14T19:09:41.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/5105c459279325f71cc2f322f9a3773d.json"
         }
       ],
-      "path": "articles/fb44724b7960b306d43b85a63492d7c4.json"
+      "path": "articles/975aa590d984348d5f31f076f00c4448.json"
     },
     {
       "id": "d5e3639508e8fae668b286f66bdd1f87",
@@ -316,20 +192,20 @@
           "path": "articles/975aa590d984348d5f31f076f00c4448.json"
         },
         {
-          "id": "fb44724b7960b306d43b85a63492d7c4",
-          "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-          "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
+          "id": "47f434fb7e5332f614c627c0ddf4b900",
+          "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-15T13:30:01.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-16T13:01:02.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/fb44724b7960b306d43b85a63492d7c4.json"
+          "breaking_score": 25,
+          "path": "articles/47f434fb7e5332f614c627c0ddf4b900.json"
         },
         {
           "id": "9057736247ace3ae5f6dfe3a5e81ac39",

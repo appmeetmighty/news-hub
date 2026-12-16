@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T12:01:13.652Z",
-  "total": 24,
+  "updated_at": "2026-12-16T12:15:43.150Z",
+  "total": 25,
   "entities": [
     {
       "id": "crypto",
@@ -10,6 +10,15 @@
       "count": 32
     },
     {
+      "id": "btc",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "type": "crypto",
+      "path": "tickers/btc.json",
+      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
+      "count": 30
+    },
+    {
       "id": "regulation",
       "name": "Regulation",
       "type": "topic",
@@ -17,20 +26,11 @@
       "count": 30
     },
     {
-      "id": "btc",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "type": "crypto",
-      "path": "tickers/btc.json",
-      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 29
-    },
-    {
       "id": "ai",
       "name": "AI",
       "type": "topic",
       "icon": "",
-      "count": 23
+      "count": 21
     },
     {
       "id": "eth",
@@ -39,7 +39,7 @@
       "type": "crypto",
       "path": "tickers/eth.json",
       "icon": "https://assets.coincap.io/assets/icons/eth@2x.png",
-      "count": 10
+      "count": 9
     },
     {
       "id": "stablecoin",
@@ -64,15 +64,6 @@
       "type": "company",
       "path": "tickers/mstr.json",
       "icon": "https://logo.clearbit.com/strategy.com",
-      "count": 6
-    },
-    {
-      "id": "anthropic",
-      "symbol": "ANTHROPIC",
-      "name": "Anthropic",
-      "type": "company",
-      "path": "tickers/anthropic.json",
-      "icon": "",
       "count": 5
     },
     {
@@ -90,13 +81,13 @@
       "count": 4
     },
     {
-      "id": "aapl",
-      "symbol": "AAPL",
-      "name": "Apple",
+      "id": "anthropic",
+      "symbol": "ANTHROPIC",
+      "name": "Anthropic",
       "type": "company",
-      "path": "tickers/aapl.json",
-      "icon": "https://logo.clearbit.com/apple.com",
-      "count": 2
+      "path": "tickers/anthropic.json",
+      "icon": "",
+      "count": 4
     },
     {
       "id": "openai",
@@ -115,6 +106,15 @@
       "path": "tickers/gold.json",
       "icon": "",
       "count": 2
+    },
+    {
+      "id": "spacex",
+      "symbol": "SPACEX",
+      "name": "SpaceX",
+      "type": "company",
+      "path": "tickers/spacex.json",
+      "icon": "",
+      "count": 1
     },
     {
       "id": "bac",
@@ -137,6 +137,15 @@
       "name": "Web3",
       "type": "topic",
       "icon": "",
+      "count": 1
+    },
+    {
+      "id": "aapl",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "type": "company",
+      "path": "tickers/aapl.json",
+      "icon": "https://logo.clearbit.com/apple.com",
       "count": 1
     },
     {

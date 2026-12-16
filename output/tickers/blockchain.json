@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T08:01:09.408Z",
+  "updated_at": "2026-12-16T08:15:55.921Z",
   "id": "blockchain",
   "name": "Blockchain",
   "type": "topic",
-  "total": 4,
+  "total": 5,
   "articles": [
     {
       "id": "78f7a83e386d3f9bd80908be49f28870",
@@ -199,6 +199,22 @@
           "path": "articles/f36b6ae9133fcaeb70928d3581084392.json"
         },
         {
+          "id": "881f8d2a7f3dd90346ad3a07c7761565",
+          "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T17:43:48.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/881f8d2a7f3dd90346ad3a07c7761565.json"
+        },
+        {
           "id": "413b793b63d2ad508448e6f2f0b02529",
           "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
           "image": "https://image.cnbcfm.com/api/v1/image/108571226-1797364648307-gettyimages-2268295195-mms14378_ytyramco.jpeg?v=1797364730&w=1920&h=1080",
@@ -245,11 +261,83 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/fdcc6d4bb2f8fc78f6eba31a568b93c3.json"
+        }
+      ],
+      "path": "articles/a0e67d081886bd7a1306517a52e9cc8d.json"
+    },
+    {
+      "id": "881f8d2a7f3dd90346ad3a07c7761565",
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "description": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+      "image": "",
+      "source": {
+        "id": "coindesk",
+        "name": "CoinDesk",
+        "website": "https://www.coindesk.com",
+        "icon": "https://logo.clearbit.com/coindesk.com"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "blockchain",
+          "name": "Blockchain",
+          "type": "topic",
+          "icon": ""
         },
         {
-          "id": "9bf182f5b454a761c7dd0cf5a6e645f6",
-          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+          "id": "etf",
+          "name": "ETF",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "regulation",
+          "name": "Regulation",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-15T17:43:48.000Z",
+      "related": [
+        {
+          "id": "f36b6ae9133fcaeb70928d3581084392",
+          "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XG0QYEBFZGMX2DMHA0TF9W/hi-why-weisdomtree-needs-a-stablecoin-1.png",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T21:47:40.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f36b6ae9133fcaeb70928d3581084392.json"
+        },
+        {
+          "id": "413b793b63d2ad508448e6f2f0b02529",
+          "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+          "image": "https://image.cnbcfm.com/api/v1/image/108571226-1797364648307-gettyimages-2268295195-mms14378_ytyramco.jpeg?v=1797364730&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-16T03:40:23.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/413b793b63d2ad508448e6f2f0b02529.json"
+        },
+        {
+          "id": "a0e67d081886bd7a1306517a52e9cc8d",
+          "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-03-gID_7.png@png",
           "source": {
             "id": "decrypt",
             "name": "Decrypt",
@@ -257,13 +345,45 @@
             "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-15T20:26:28.000Z",
+          "published_at": "2026-12-15T18:46:03.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/9bf182f5b454a761c7dd0cf5a6e645f6.json"
+          "path": "articles/a0e67d081886bd7a1306517a52e9cc8d.json"
+        },
+        {
+          "id": "8c02f77d2c23ffa810d3932e8754a498",
+          "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-14T14:00:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8c02f77d2c23ffa810d3932e8754a498.json"
+        },
+        {
+          "id": "788ed928bf1f9477a703c4c9c897668c",
+          "title": "The bond market is trying to tell us something. Risk assets may not like it",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-14T12:15:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/788ed928bf1f9477a703c4c9c897668c.json"
         }
       ],
-      "path": "articles/a0e67d081886bd7a1306517a52e9cc8d.json"
+      "path": "articles/881f8d2a7f3dd90346ad3a07c7761565.json"
     },
     {
       "id": "a145268f21b179e79d8ae3efb5580eaf",
@@ -353,6 +473,22 @@
           "path": "articles/b8c6f9c9acff13d244b6514faf2d65d0.json"
         },
         {
+          "id": "1fe6d07821d99229df5ad3a13b04fb62",
+          "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XWJSJ8XM9PBWB2HGFX3KCS/zcash-rally-etf-grayscale-privacy-coins.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T08:07:29.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/1fe6d07821d99229df5ad3a13b04fb62.json"
+        },
+        {
           "id": "78f7a83e386d3f9bd80908be49f28870",
           "title": "Here’s what happened in crypto today",
           "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
@@ -367,22 +503,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
-        },
-        {
-          "id": "a418dab97543d841e1a9d8ab19e2ee08",
-          "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-16T04:32:00.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/a418dab97543d841e1a9d8ab19e2ee08.json"
         }
       ],
       "path": "articles/a145268f21b179e79d8ae3efb5580eaf.json"

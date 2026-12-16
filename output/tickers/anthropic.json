@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T16:30:57.459Z",
+  "updated_at": "2026-12-16T16:45:54.510Z",
   "id": "anthropic",
   "symbol": "ANTHROPIC",
   "name": "Anthropic",
   "type": "company",
-  "total": 4,
+  "total": 5,
   "articles": [
     {
       "id": "61e387752d772e4712c6e73e6dc2237e",
@@ -47,6 +47,22 @@
       ],
       "published_at": "2026-12-16T16:00:00.000Z",
       "related": [
+        {
+          "id": "975aa590d984348d5f31f076f00c4448",
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "image": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-16T14:37:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/975aa590d984348d5f31f076f00c4448.json"
+        },
         {
           "id": "162fe735e9390c8e709ad00e6b89f5b2",
           "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -110,10 +126,72 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/4be3306ac66c311e1238e6cf1ad2a70d.json"
+        }
+      ],
+      "path": "articles/61e387752d772e4712c6e73e6dc2237e.json"
+    },
+    {
+      "id": "975aa590d984348d5f31f076f00c4448",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "description": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+      "reading_time_minutes": 1,
+      "breaking_score": 25,
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "meta",
+          "symbol": "META",
+          "name": "Meta",
+          "type": "company",
+          "path": "tickers/meta.json",
+          "icon": "https://logo.clearbit.com/meta.com"
         },
         {
-          "id": "e464f689bde2ab365c07550f51d95e87",
-          "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
+          "id": "googl",
+          "symbol": "GOOGL",
+          "name": "Google",
+          "type": "company",
+          "path": "tickers/googl.json",
+          "icon": "https://logo.clearbit.com/google.com"
+        },
+        {
+          "id": "openai",
+          "symbol": "OPENAI",
+          "name": "OpenAI",
+          "type": "company",
+          "path": "tickers/openai.json",
+          "icon": ""
+        },
+        {
+          "id": "anthropic",
+          "symbol": "ANTHROPIC",
+          "name": "Anthropic",
+          "type": "company",
+          "path": "tickers/anthropic.json",
+          "icon": ""
+        },
+        {
+          "id": "spacex",
+          "symbol": "SPACEX",
+          "name": "SpaceX",
+          "type": "company",
+          "path": "tickers/spacex.json",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-16T14:37:13.000Z",
+      "related": [
+        {
+          "id": "61e387752d772e4712c6e73e6dc2237e",
+          "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%",
           "image": "",
           "source": {
             "id": "coindesk",
@@ -122,13 +200,77 @@
             "icon": "https://logo.clearbit.com/coindesk.com"
           },
           "category": "crypto",
-          "published_at": "2026-12-16T16:01:47.000Z",
+          "published_at": "2026-12-16T16:00:00.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/e464f689bde2ab365c07550f51d95e87.json"
+          "path": "articles/61e387752d772e4712c6e73e6dc2237e.json"
+        },
+        {
+          "id": "4be3306ac66c311e1238e6cf1ad2a70d",
+          "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+          "image": "https://image.cnbcfm.com/api/v1/image/108441771-1792585938123-gettyimages-2204055550-UKRAINE_STARLINK.jpeg?v=1792783422&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-16T14:45:46.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4be3306ac66c311e1238e6cf1ad2a70d.json"
+        },
+        {
+          "id": "66ce4d6c2b3e69c520f4a40f58daf978",
+          "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+          "image": "https://image.cnbcfm.com/api/v1/image/108369828-1790713419578-gettyimages-2297250675-AFP_C9Q83W9.jpeg?v=1793017658&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-16T16:39:42.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/66ce4d6c2b3e69c520f4a40f58daf978.json"
+        },
+        {
+          "id": "162fe735e9390c8e709ad00e6b89f5b2",
+          "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T19:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/162fe735e9390c8e709ad00e6b89f5b2.json"
+        },
+        {
+          "id": "d5e3639508e8fae668b286f66bdd1f87",
+          "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-openai-logo-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-14T20:36:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d5e3639508e8fae668b286f66bdd1f87.json"
         }
       ],
-      "path": "articles/61e387752d772e4712c6e73e6dc2237e.json"
+      "path": "articles/975aa590d984348d5f31f076f00c4448.json"
     },
     {
       "id": "162fe735e9390c8e709ad00e6b89f5b2",
@@ -212,6 +354,22 @@
           "path": "articles/61e387752d772e4712c6e73e6dc2237e.json"
         },
         {
+          "id": "975aa590d984348d5f31f076f00c4448",
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "image": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-16T14:37:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/975aa590d984348d5f31f076f00c4448.json"
+        },
+        {
           "id": "4c5ef19b909989360fe4c7f74e10074a",
           "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/trezor-safe-7-decrypt-style-gID_7.jpg@png",
@@ -226,22 +384,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/4c5ef19b909989360fe4c7f74e10074a.json"
-        },
-        {
-          "id": "3da5d89e6118f7734a04802c3d8d1663",
-          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-16T16:18:09.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 35,
-          "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
         }
       ],
       "path": "articles/162fe735e9390c8e709ad00e6b89f5b2.json"
@@ -456,6 +598,22 @@
           "path": "articles/61e387752d772e4712c6e73e6dc2237e.json"
         },
         {
+          "id": "975aa590d984348d5f31f076f00c4448",
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "image": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-16T14:37:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/975aa590d984348d5f31f076f00c4448.json"
+        },
+        {
           "id": "3da5d89e6118f7734a04802c3d8d1663",
           "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
@@ -470,22 +628,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 35,
           "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
-        },
-        {
-          "id": "47f434fb7e5332f614c627c0ddf4b900",
-          "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-16T13:01:02.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/47f434fb7e5332f614c627c0ddf4b900.json"
         }
       ],
       "path": "articles/5105c459279325f71cc2f322f9a3773d.json"

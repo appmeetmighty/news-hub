@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-16T13:45:45.517Z",
+  "updated_at": "2026-12-16T14:01:12.137Z",
   "total": 26,
   "entities": [
-    {
-      "id": "crypto",
-      "name": "Crypto",
-      "type": "topic",
-      "icon": "",
-      "count": 33
-    },
     {
       "id": "btc",
       "symbol": "BTC",
@@ -16,7 +9,14 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 31
+      "count": 32
+    },
+    {
+      "id": "crypto",
+      "name": "Crypto",
+      "type": "topic",
+      "icon": "",
+      "count": 32
     },
     {
       "id": "regulation",
@@ -51,6 +51,15 @@
       "count": 7
     },
     {
+      "id": "mstr",
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "type": "company",
+      "path": "tickers/mstr.json",
+      "icon": "https://logo.clearbit.com/strategy.com",
+      "count": 6
+    },
+    {
       "id": "stablecoin",
       "name": "Stablecoin",
       "type": "topic",
@@ -62,15 +71,6 @@
       "name": "Blockchain",
       "type": "topic",
       "icon": "",
-      "count": 5
-    },
-    {
-      "id": "mstr",
-      "symbol": "MSTR",
-      "name": "Strategy",
-      "type": "company",
-      "path": "tickers/mstr.json",
-      "icon": "https://logo.clearbit.com/strategy.com",
       "count": 5
     },
     {
@@ -153,15 +153,6 @@
       "count": 2
     },
     {
-      "id": "bac",
-      "symbol": "BAC",
-      "name": "Bank of America",
-      "type": "company",
-      "path": "tickers/bac.json",
-      "icon": "",
-      "count": 1
-    },
-    {
       "id": "defi",
       "name": "DeFi",
       "type": "topic",
@@ -172,6 +163,15 @@
       "id": "web3",
       "name": "Web3",
       "type": "topic",
+      "icon": "",
+      "count": 1
+    },
+    {
+      "id": "bac",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "type": "company",
+      "path": "tickers/bac.json",
       "icon": "",
       "count": 1
     },

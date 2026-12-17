@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T18:01:05.528Z",
+  "updated_at": "2026-12-17T18:15:47.332Z",
   "id": "openai",
   "symbol": "OPENAI",
   "name": "OpenAI",
   "type": "company",
-  "total": 4,
+  "total": 5,
   "articles": [
     {
       "id": "1cd08387be63575a5f4d167079ca3394",
@@ -39,8 +39,24 @@
           "icon": "https://logo.clearbit.com/strategy.com"
         }
       ],
-      "published_at": "2026-12-17T17:15:05.000Z",
+      "published_at": "2026-12-17T18:13:56.000Z",
       "related": [
+        {
+          "id": "faea01dea935f2411a505ecd210da350",
+          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+          "image": "https://image.cnbcfm.com/api/v1/image/108550656-1794523778517-gettyimages-2235057491-yeh_8174_nbtnm4ab_5b1ncswd_lup7q3ar.jpeg?v=1794523864&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T18:01:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/faea01dea935f2411a505ecd210da350.json"
+        },
         {
           "id": "4eba8ad21b46b5250f7544286615b173",
           "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
@@ -104,11 +120,81 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/f4ce73a33c72daa30f66ef16c1cafce6.json"
+        }
+      ],
+      "path": "articles/1cd08387be63575a5f4d167079ca3394.json"
+    },
+    {
+      "id": "faea01dea935f2411a505ecd210da350",
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+      "description": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108550656-1794523778517-gettyimages-2235057491-yeh_8174_nbtnm4ab_5b1ncswd_lup7q3ar.jpeg?v=1794523864&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "openai",
+          "symbol": "OPENAI",
+          "name": "OpenAI",
+          "type": "company",
+          "path": "tickers/openai.json",
+          "icon": ""
         },
         {
-          "id": "c1ace0033f7a01a8f353e06abccf9634",
-          "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+          "id": "anthropic",
+          "symbol": "ANTHROPIC",
+          "name": "Anthropic",
+          "type": "company",
+          "path": "tickers/anthropic.json",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-17T18:01:52.000Z",
+      "related": [
+        {
+          "id": "1cd08387be63575a5f4d167079ca3394",
+          "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+          "image": "https://image.cnbcfm.com/api/v1/image/108571195-1797362571202-gettyimages-2310049516-kbd10411_ycuc7oss.jpeg?v=1797362628&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T18:13:56.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/1cd08387be63575a5f4d167079ca3394.json"
+        },
+        {
+          "id": "fa6c41030f9ee56da1f10303e567c97e",
+          "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+          "image": "https://image.cnbcfm.com/api/v1/image/108555162-1795094345284-gettyimages-2305289157-ANTHROPIC_IPO.jpeg?v=1795094366&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T15:08:21.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/fa6c41030f9ee56da1f10303e567c97e.json"
+        },
+        {
+          "id": "1973851a97866608389a2918f2cf2f17",
+          "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg@png",
           "source": {
             "id": "decrypt",
             "name": "Decrypt",
@@ -116,13 +202,45 @@
             "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-16T22:15:02.000Z",
+          "published_at": "2026-12-16T19:46:03.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
+          "path": "articles/1973851a97866608389a2918f2cf2f17.json"
+        },
+        {
+          "id": "162fe735e9390c8e709ad00e6b89f5b2",
+          "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T19:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/162fe735e9390c8e709ad00e6b89f5b2.json"
+        },
+        {
+          "id": "d5e3639508e8fae668b286f66bdd1f87",
+          "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-openai-logo-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-14T20:36:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d5e3639508e8fae668b286f66bdd1f87.json"
         }
       ],
-      "path": "articles/1cd08387be63575a5f4d167079ca3394.json"
+      "path": "articles/faea01dea935f2411a505ecd210da350.json"
     },
     {
       "id": "c1ace0033f7a01a8f353e06abccf9634",
@@ -194,31 +312,31 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-17T17:15:05.000Z",
+          "published_at": "2026-12-17T18:13:56.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/1cd08387be63575a5f4d167079ca3394.json"
         },
         {
-          "id": "741b56e16355df1306347eba94e3b358",
-          "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg@png",
+          "id": "faea01dea935f2411a505ecd210da350",
+          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+          "image": "https://image.cnbcfm.com/api/v1/image/108550656-1794523778517-gettyimages-2235057491-yeh_8174_nbtnm4ab_5b1ncswd_lup7q3ar.jpeg?v=1794523864&w=1920&h=1080",
           "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
           },
-          "category": "crypto",
-          "published_at": "2026-12-17T17:06:05.000Z",
+          "category": "stocks",
+          "published_at": "2026-12-17T18:01:52.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/741b56e16355df1306347eba94e3b358.json"
+          "path": "articles/faea01dea935f2411a505ecd210da350.json"
         },
         {
-          "id": "72d9c48f209a2740659f31504ab61efd",
-          "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg@png",
+          "id": "d6d1e386ae6d79c40ff411e21684ca11",
+          "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
           "source": {
             "id": "decrypt",
             "name": "Decrypt",
@@ -226,10 +344,10 @@
             "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-17T16:26:58.000Z",
+          "published_at": "2026-12-17T18:01:58.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/72d9c48f209a2740659f31504ab61efd.json"
+          "path": "articles/d6d1e386ae6d79c40ff411e21684ca11.json"
         }
       ],
       "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
@@ -318,6 +436,22 @@
           "path": "articles/d5e3639508e8fae668b286f66bdd1f87.json"
         },
         {
+          "id": "d6d1e386ae6d79c40ff411e21684ca11",
+          "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T18:01:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d6d1e386ae6d79c40ff411e21684ca11.json"
+        },
+        {
           "id": "59d3a27b139e64e3e8957ade31ce1c4b",
           "title": "Bitcoin's scariest signal is here and it has a bullish history",
           "image": "",
@@ -332,22 +466,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/59d3a27b139e64e3e8957ade31ce1c4b.json"
-        },
-        {
-          "id": "c1ace0033f7a01a8f353e06abccf9634",
-          "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-16T22:15:02.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
         }
       ],
       "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
@@ -422,31 +540,31 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-17T17:15:05.000Z",
+          "published_at": "2026-12-17T18:13:56.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/1cd08387be63575a5f4d167079ca3394.json"
         },
         {
-          "id": "741b56e16355df1306347eba94e3b358",
-          "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg@png",
+          "id": "faea01dea935f2411a505ecd210da350",
+          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+          "image": "https://image.cnbcfm.com/api/v1/image/108550656-1794523778517-gettyimages-2235057491-yeh_8174_nbtnm4ab_5b1ncswd_lup7q3ar.jpeg?v=1794523864&w=1920&h=1080",
           "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
           },
-          "category": "crypto",
-          "published_at": "2026-12-17T17:06:05.000Z",
+          "category": "stocks",
+          "published_at": "2026-12-17T18:01:52.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/741b56e16355df1306347eba94e3b358.json"
+          "path": "articles/faea01dea935f2411a505ecd210da350.json"
         },
         {
-          "id": "72d9c48f209a2740659f31504ab61efd",
-          "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg@png",
+          "id": "d6d1e386ae6d79c40ff411e21684ca11",
+          "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
           "source": {
             "id": "decrypt",
             "name": "Decrypt",
@@ -454,10 +572,10 @@
             "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-17T16:26:58.000Z",
+          "published_at": "2026-12-17T18:01:58.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/72d9c48f209a2740659f31504ab61efd.json"
+          "path": "articles/d6d1e386ae6d79c40ff411e21684ca11.json"
         }
       ],
       "path": "articles/d5e3639508e8fae668b286f66bdd1f87.json"

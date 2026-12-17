@@ -1,11 +1,137 @@
 {
-  "updated_at": "2026-12-17T22:01:13.596Z",
+  "updated_at": "2026-12-17T22:15:57.657Z",
   "id": "tsla",
   "symbol": "TSLA",
   "name": "Tesla",
   "type": "company",
-  "total": 1,
+  "total": 2,
   "articles": [
+    {
+      "id": "5a492f57f81172668596d50d5fe0346c",
+      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+      "description": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+      "reading_time_minutes": 1,
+      "breaking_score": 20,
+      "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573776-1797537791267-gettyimages-2262849824-house_gop_104_022426.jpeg?v=1797540939&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "tsla",
+          "symbol": "TSLA",
+          "name": "Tesla",
+          "type": "company",
+          "path": "tickers/tsla.json",
+          "icon": "https://logo.clearbit.com/tesla.com"
+        },
+        {
+          "id": "mstr",
+          "symbol": "MSTR",
+          "name": "Strategy",
+          "type": "company",
+          "path": "tickers/mstr.json",
+          "icon": "https://logo.clearbit.com/strategy.com"
+        },
+        {
+          "id": "spacex",
+          "symbol": "SPACEX",
+          "name": "SpaceX",
+          "type": "company",
+          "path": "tickers/spacex.json",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-17T21:40:31.000Z",
+      "related": [
+        {
+          "id": "3241f62cbdc62d8c837e7c17e84155c6",
+          "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+          "image": "https://image.cnbcfm.com/api/v1/image/108437814-1792509978035-gettyimages-2297775036-1r5_3021_gdulgt9a.jpeg?v=1792537393&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T14:25:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/3241f62cbdc62d8c837e7c17e84155c6.json"
+        },
+        {
+          "id": "1cd08387be63575a5f4d167079ca3394",
+          "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+          "image": "https://image.cnbcfm.com/api/v1/image/108571195-1797362571202-gettyimages-2310049516-kbd10411_ycuc7oss.jpeg?v=1797362628&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T19:53:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/1cd08387be63575a5f4d167079ca3394.json"
+        },
+        {
+          "id": "f4ce73a33c72daa30f66ef16c1cafce6",
+          "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T17:12:06.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f4ce73a33c72daa30f66ef16c1cafce6.json"
+        },
+        {
+          "id": "f1b85ecd544a860cf7dfe18851237527",
+          "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T10:05:34.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f1b85ecd544a860cf7dfe18851237527.json"
+        },
+        {
+          "id": "d6639e807ae44755259bc1af43ec51da",
+          "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T18:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/d6639e807ae44755259bc1af43ec51da.json"
+        }
+      ],
+      "path": "articles/5a492f57f81172668596d50d5fe0346c.json"
+    },
     {
       "id": "3241f62cbdc62d8c837e7c17e84155c6",
       "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
@@ -42,6 +168,22 @@
       "published_at": "2026-12-17T14:25:44.000Z",
       "related": [
         {
+          "id": "5a492f57f81172668596d50d5fe0346c",
+          "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573776-1797537791267-gettyimages-2262849824-house_gop_104_022426.jpeg?v=1797540939&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T21:40:31.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/5a492f57f81172668596d50d5fe0346c.json"
+        },
+        {
           "id": "7f5b68964f6b6ee8f64e9c1ba5e510f2",
           "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
           "image": "https://image.cnbcfm.com/api/v1/image/108334820-1797535574205-108334820-17840452432026-07-14t160657z_349562065_rc2sdmai519v_rtrmadp_0_usa-trump.jpg?v=1797535582&w=1920&h=1080",
@@ -58,22 +200,6 @@
           "path": "articles/7f5b68964f6b6ee8f64e9c1ba5e510f2.json"
         },
         {
-          "id": "6538ced577b3dbe75c06359d12938719",
-          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-          "image": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-17T21:58:10.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 20,
-          "path": "articles/6538ced577b3dbe75c06359d12938719.json"
-        },
-        {
           "id": "539c2ed1c6abfd7b30fbcfadf639dd29",
           "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
           "image": "https://image.cnbcfm.com/api/v1/image/108240031-1765391623150-gettyimages-2244450286-NIKE.jpeg?v=1776268376&w=1920&h=1080",
@@ -84,15 +210,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-17T21:36:52.000Z",
+          "published_at": "2026-12-17T22:15:31.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/539c2ed1c6abfd7b30fbcfadf639dd29.json"
         },
         {
-          "id": "0af09a7a6543813bbdc8f7ea6d7a9aa5",
-          "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-          "image": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080",
+          "id": "6538ced577b3dbe75c06359d12938719",
+          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+          "image": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -100,15 +226,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-17T21:33:21.000Z",
+          "published_at": "2026-12-17T22:01:34.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/0af09a7a6543813bbdc8f7ea6d7a9aa5.json"
+          "breaking_score": 20,
+          "path": "articles/6538ced577b3dbe75c06359d12938719.json"
         },
         {
-          "id": "edc3693de921a08f78d957773e23e87f",
-          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-          "image": "https://image.cnbcfm.com/api/v1/image/108573412-1797525215700-gettyimages-2309664742-AFP_E2UQ7ZF.jpeg?v=1797536049&w=1920&h=1080",
+          "id": "bba896646d2b5f66c8f10d7dea4e9f1e",
+          "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+          "image": "https://image.cnbcfm.com/api/v1/image/108337039-1784499191844-gettyimages-2286219432-AA_20072026_2888402.jpeg?v=1784499214&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -116,10 +242,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-17T21:15:30.000Z",
+          "published_at": "2026-12-17T22:00:01.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/edc3693de921a08f78d957773e23e87f.json"
+          "path": "articles/bba896646d2b5f66c8f10d7dea4e9f1e.json"
         }
       ],
       "path": "articles/3241f62cbdc62d8c837e7c17e84155c6.json"

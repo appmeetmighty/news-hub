@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T19:58:07.790Z",
+  "updated_at": "2026-12-17T20:01:01.365Z",
   "id": "ai",
   "name": "AI",
   "type": "topic",
-  "total": 21,
+  "total": 20,
   "articles": [
     {
       "id": "10fb4a57f609afc986bdebe64fb9e59e",
@@ -1413,22 +1413,6 @@
       "published_at": "2026-12-16T18:19:29.000Z",
       "related": [
         {
-          "id": "864184662ed27f0a9ce7cef8003dc71b",
-          "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-14T17:06:54.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 100,
-          "path": "articles/864184662ed27f0a9ce7cef8003dc71b.json"
-        },
-        {
           "id": "23372a22414a1d5b153c9a68bc17c475",
           "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
@@ -1491,6 +1475,22 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/741b56e16355df1306347eba94e3b358.json"
+        },
+        {
+          "id": "72d9c48f209a2740659f31504ab61efd",
+          "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T16:26:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/72d9c48f209a2740659f31504ab61efd.json"
         }
       ],
       "path": "articles/c2b6bbaa99f245322bc934a97578c2ad.json"
@@ -2294,122 +2294,6 @@
         }
       ],
       "path": "articles/57314085431f09e3e56bd81eefb7c8ed.json"
-    },
-    {
-      "id": "864184662ed27f0a9ce7cef8003dc71b",
-      "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-      "description": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
-      "reading_time_minutes": 1,
-      "breaking_score": 100,
-      "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png@png",
-      "source": {
-        "id": "decrypt",
-        "name": "Decrypt",
-        "website": "https://decrypt.co",
-        "icon": "https://logo.clearbit.com/decrypt.co"
-      },
-      "category": "crypto",
-      "entities": [
-        {
-          "id": "msft",
-          "symbol": "MSFT",
-          "name": "Microsoft",
-          "type": "company",
-          "path": "tickers/msft.json",
-          "icon": "https://logo.clearbit.com/microsoft.com"
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
-        }
-      ],
-      "published_at": "2026-12-14T17:06:54.000Z",
-      "related": [
-        {
-          "id": "c2b6bbaa99f245322bc934a97578c2ad",
-          "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-16T18:19:29.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 100,
-          "path": "articles/c2b6bbaa99f245322bc934a97578c2ad.json"
-        },
-        {
-          "id": "23372a22414a1d5b153c9a68bc17c475",
-          "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-15T15:54:09.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/23372a22414a1d5b153c9a68bc17c475.json"
-        },
-        {
-          "id": "e9f085d83028678ab45d9da1496bf44b",
-          "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T18:46:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/e9f085d83028678ab45d9da1496bf44b.json"
-        },
-        {
-          "id": "d6d1e386ae6d79c40ff411e21684ca11",
-          "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T18:01:58.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/d6d1e386ae6d79c40ff411e21684ca11.json"
-        },
-        {
-          "id": "741b56e16355df1306347eba94e3b358",
-          "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T17:06:05.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/741b56e16355df1306347eba94e3b358.json"
-        }
-      ],
-      "path": "articles/864184662ed27f0a9ce7cef8003dc71b.json"
     }
   ]
 }

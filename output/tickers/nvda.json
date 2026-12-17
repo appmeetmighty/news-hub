@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-17T14:01:12.313Z",
+  "updated_at": "2026-12-17T14:15:42.740Z",
   "id": "nvda",
   "symbol": "NVDA",
   "name": "NVIDIA",
   "type": "company",
-  "total": 5,
+  "total": 6,
   "articles": [
     {
-      "id": "8f1096d19a54788134232d1c7e74a440",
-      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-      "description": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+      "id": "eb6ab34184db93f981a4d746350d72ac",
+      "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+      "description": "Nvidia is up big premarket, and Micron reports earnings tonight.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108414319-1792072406505-108414319-1792072326279-gettyimages-2297774940-kbd15015_cmzhzqga.jpg?v=1797436737&w=1920&h=1080",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108554540-1795030907641-gettyimages-2305215715-TOMORROWX_SUMMIT.jpeg?v=1795030944&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -29,18 +29,26 @@
           "type": "company",
           "path": "tickers/nvda.json",
           "icon": "https://logo.clearbit.com/nvidia.com"
-        },
-        {
-          "id": "intc",
-          "symbol": "INTC",
-          "name": "Intel",
-          "type": "company",
-          "path": "tickers/intc.json",
-          "icon": ""
         }
       ],
-      "published_at": "2026-12-17T10:30:01.000Z",
+      "published_at": "2026-12-17T14:04:01.000Z",
       "related": [
+        {
+          "id": "8f1096d19a54788134232d1c7e74a440",
+          "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+          "image": "https://image.cnbcfm.com/api/v1/image/108414319-1792072406505-108414319-1792072326279-gettyimages-2297774940-kbd15015_cmzhzqga.jpg?v=1797436737&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T10:30:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8f1096d19a54788134232d1c7e74a440.json"
+        },
         {
           "id": "f58ec165d7c74716e9abf7e96df92fe1",
           "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -104,11 +112,49 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/5fa5b2dcf24c2dd4caf92aeb5c78fd49.json"
+        }
+      ],
+      "path": "articles/eb6ab34184db93f981a4d746350d72ac.json"
+    },
+    {
+      "id": "8f1096d19a54788134232d1c7e74a440",
+      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "description": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108414319-1792072406505-108414319-1792072326279-gettyimages-2297774940-kbd15015_cmzhzqga.jpg?v=1797436737&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
         },
         {
-          "id": "62bb364de942e7453e282a1eb14cf1b5",
-          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-          "image": "https://image.cnbcfm.com/api/v1/image/108573085-1797515486865-Untitled-3.jpg?v=1797515625&w=1920&h=1080",
+          "id": "intc",
+          "symbol": "INTC",
+          "name": "Intel",
+          "type": "company",
+          "path": "tickers/intc.json",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-17T10:30:01.000Z",
+      "related": [
+        {
+          "id": "eb6ab34184db93f981a4d746350d72ac",
+          "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+          "image": "https://image.cnbcfm.com/api/v1/image/108554540-1795030907641-gettyimages-2305215715-TOMORROWX_SUMMIT.jpeg?v=1795030944&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -116,10 +162,74 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-17T13:56:54.000Z",
+          "published_at": "2026-12-17T14:04:01.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 35,
-          "path": "articles/62bb364de942e7453e282a1eb14cf1b5.json"
+          "breaking_score": 0,
+          "path": "articles/eb6ab34184db93f981a4d746350d72ac.json"
+        },
+        {
+          "id": "f58ec165d7c74716e9abf7e96df92fe1",
+          "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T19:17:12.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f58ec165d7c74716e9abf7e96df92fe1.json"
+        },
+        {
+          "id": "684c6a93963928ddee3cadb34fc0e330",
+          "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T17:15:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/684c6a93963928ddee3cadb34fc0e330.json"
+        },
+        {
+          "id": "9bf182f5b454a761c7dd0cf5a6e645f6",
+          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T20:26:28.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9bf182f5b454a761c7dd0cf5a6e645f6.json"
+        },
+        {
+          "id": "5fa5b2dcf24c2dd4caf92aeb5c78fd49",
+          "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/most-traded-assets-on-decrypt-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T17:29:27.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5fa5b2dcf24c2dd4caf92aeb5c78fd49.json"
         }
       ],
       "path": "articles/8f1096d19a54788134232d1c7e74a440.json"
@@ -322,6 +432,22 @@
           "path": "articles/5fa5b2dcf24c2dd4caf92aeb5c78fd49.json"
         },
         {
+          "id": "eb6ab34184db93f981a4d746350d72ac",
+          "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+          "image": "https://image.cnbcfm.com/api/v1/image/108554540-1795030907641-gettyimages-2305215715-TOMORROWX_SUMMIT.jpeg?v=1795030944&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T14:04:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/eb6ab34184db93f981a4d746350d72ac.json"
+        },
+        {
           "id": "8f1096d19a54788134232d1c7e74a440",
           "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
           "image": "https://image.cnbcfm.com/api/v1/image/108414319-1792072406505-108414319-1792072326279-gettyimages-2297774940-kbd15015_cmzhzqga.jpg?v=1797436737&w=1920&h=1080",
@@ -336,22 +462,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/8f1096d19a54788134232d1c7e74a440.json"
-        },
-        {
-          "id": "d6639e807ae44755259bc1af43ec51da",
-          "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-15T18:16:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/d6639e807ae44755259bc1af43ec51da.json"
         }
       ],
       "path": "articles/684c6a93963928ddee3cadb34fc0e330.json"
@@ -438,6 +548,22 @@
           "path": "articles/5fa5b2dcf24c2dd4caf92aeb5c78fd49.json"
         },
         {
+          "id": "eb6ab34184db93f981a4d746350d72ac",
+          "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+          "image": "https://image.cnbcfm.com/api/v1/image/108554540-1795030907641-gettyimages-2305215715-TOMORROWX_SUMMIT.jpeg?v=1795030944&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T14:04:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/eb6ab34184db93f981a4d746350d72ac.json"
+        },
+        {
           "id": "8f1096d19a54788134232d1c7e74a440",
           "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
           "image": "https://image.cnbcfm.com/api/v1/image/108414319-1792072406505-108414319-1792072326279-gettyimages-2297774940-kbd15015_cmzhzqga.jpg?v=1797436737&w=1920&h=1080",
@@ -452,22 +578,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/8f1096d19a54788134232d1c7e74a440.json"
-        },
-        {
-          "id": "c1ace0033f7a01a8f353e06abccf9634",
-          "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-16T22:15:02.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
         }
       ],
       "path": "articles/9bf182f5b454a761c7dd0cf5a6e645f6.json"

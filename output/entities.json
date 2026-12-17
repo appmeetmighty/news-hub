@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:15:59.392Z",
+  "updated_at": "2026-12-17T19:30:52.350Z",
   "total": 27,
   "entities": [
     {
@@ -42,6 +42,15 @@
       "count": 8
     },
     {
+      "id": "nvda",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "type": "company",
+      "path": "tickers/nvda.json",
+      "icon": "https://logo.clearbit.com/nvidia.com",
+      "count": 7
+    },
+    {
       "id": "anthropic",
       "symbol": "ANTHROPIC",
       "name": "Anthropic",
@@ -49,15 +58,6 @@
       "path": "tickers/anthropic.json",
       "icon": "",
       "count": 7
-    },
-    {
-      "id": "nvda",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "type": "company",
-      "path": "tickers/nvda.json",
-      "icon": "https://logo.clearbit.com/nvidia.com",
-      "count": 6
     },
     {
       "id": "openai",
@@ -92,18 +92,18 @@
       "count": 3
     },
     {
-      "id": "stablecoin",
-      "name": "Stablecoin",
-      "type": "topic",
-      "icon": "",
-      "count": 2
-    },
-    {
       "id": "oil",
       "symbol": "OIL",
       "name": "Oil",
       "type": "commodity",
       "path": "tickers/oil.json",
+      "icon": "",
+      "count": 2
+    },
+    {
+      "id": "stablecoin",
+      "name": "Stablecoin",
+      "type": "topic",
       "icon": "",
       "count": 2
     },

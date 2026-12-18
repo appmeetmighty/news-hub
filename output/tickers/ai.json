@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-18T16:01:04.977Z",
+  "updated_at": "2026-12-18T16:15:54.107Z",
   "id": "ai",
   "name": "AI",
   "type": "topic",
   "total": 22,
   "articles": [
     {
-      "id": "2334406d78b005cc0b3f5c2d4829601c",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "id": "ed1a1d37001fda8f643bf635048e516a",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "description": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -22,113 +22,21 @@
       "category": "stocks",
       "entities": [
         {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
+          "id": "googl",
+          "symbol": "GOOGL",
+          "name": "Google",
+          "type": "company",
+          "path": "tickers/googl.json",
+          "icon": "https://logo.clearbit.com/google.com"
+        },
+        {
+          "id": "gemini",
+          "symbol": "GEMINI",
+          "name": "Gemini",
+          "type": "company",
+          "path": "tickers/gemini.json",
           "icon": ""
-        }
-      ],
-      "published_at": "2026-12-18T14:48:16.000Z",
-      "related": [
-        {
-          "id": "8a59c5f6ad86bf5c08b9357f297e8d80",
-          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "image": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:02:49.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/8a59c5f6ad86bf5c08b9357f297e8d80.json"
         },
-        {
-          "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
-          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-          "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:57:44.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/37f89a9ddf645145f1968b2d1b4fe8a9.json"
-        },
-        {
-          "id": "bd4b4317e1a5c28ec2fab191a58a2850",
-          "title": "Family offices butt heads as they try to boost headcount",
-          "image": "https://image.cnbcfm.com/api/v1/image/108572498-1797450799350-gettyimages-2284294105-a7404054.jpeg?v=1797450870&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:54:28.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/bd4b4317e1a5c28ec2fab191a58a2850.json"
-        },
-        {
-          "id": "6d518f8f4f94a618107619c92ab65c82",
-          "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
-          "image": "https://image.cnbcfm.com/api/v1/image/108573344-1797523623679-gettyimages-1456918619-ja5_5387_7f894f91-edc7-4394-8de5-f9003d89a3bd.jpeg?v=1797523760&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:41:19.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6d518f8f4f94a618107619c92ab65c82.json"
-        },
-        {
-          "id": "2552c8805930f41baded38dbc63e507b",
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-          "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:21:21.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/2552c8805930f41baded38dbc63e507b.json"
-        }
-      ],
-      "path": "articles/2334406d78b005cc0b3f5c2d4829601c.json"
-    },
-    {
-      "id": "54739e3a0034ae2b9e20d64400d77da4",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "description": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108574089-1797562556760-gettyimages-2310322735-vcg111690067430.jpeg?v=1797595803&w=1920&h=1080",
-      "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
-      },
-      "category": "stocks",
-      "entities": [
         {
           "id": "ai",
           "name": "AI",
@@ -136,7 +44,7 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-12-18T14:43:00.000Z",
+      "published_at": "2026-12-18T16:02:11.000Z",
       "related": [
         {
           "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
@@ -217,6 +125,222 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/8519cc79b3e177e5d55fc1deb1a49dfc.json"
+        }
+      ],
+      "path": "articles/ed1a1d37001fda8f643bf635048e516a.json"
+    },
+    {
+      "id": "2334406d78b005cc0b3f5c2d4829601c",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-18T14:48:16.000Z",
+      "related": [
+        {
+          "id": "8a59c5f6ad86bf5c08b9357f297e8d80",
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "image": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:02:49.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8a59c5f6ad86bf5c08b9357f297e8d80.json"
+        },
+        {
+          "id": "ed1a1d37001fda8f643bf635048e516a",
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T16:02:11.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/ed1a1d37001fda8f643bf635048e516a.json"
+        },
+        {
+          "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
+          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+          "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:57:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/37f89a9ddf645145f1968b2d1b4fe8a9.json"
+        },
+        {
+          "id": "bd4b4317e1a5c28ec2fab191a58a2850",
+          "title": "Family offices butt heads as they try to boost headcount",
+          "image": "https://image.cnbcfm.com/api/v1/image/108572498-1797450799350-gettyimages-2284294105-a7404054.jpeg?v=1797450870&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:54:28.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/bd4b4317e1a5c28ec2fab191a58a2850.json"
+        },
+        {
+          "id": "6d518f8f4f94a618107619c92ab65c82",
+          "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573344-1797523623679-gettyimages-1456918619-ja5_5387_7f894f91-edc7-4394-8de5-f9003d89a3bd.jpeg?v=1797523760&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:41:19.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/6d518f8f4f94a618107619c92ab65c82.json"
+        }
+      ],
+      "path": "articles/2334406d78b005cc0b3f5c2d4829601c.json"
+    },
+    {
+      "id": "54739e3a0034ae2b9e20d64400d77da4",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "description": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108574089-1797562556760-gettyimages-2310322735-vcg111690067430.jpeg?v=1797595803&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-18T14:43:00.000Z",
+      "related": [
+        {
+          "id": "ed1a1d37001fda8f643bf635048e516a",
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T16:02:11.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/ed1a1d37001fda8f643bf635048e516a.json"
+        },
+        {
+          "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
+          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+          "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:57:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/37f89a9ddf645145f1968b2d1b4fe8a9.json"
+        },
+        {
+          "id": "bd4b4317e1a5c28ec2fab191a58a2850",
+          "title": "Family offices butt heads as they try to boost headcount",
+          "image": "https://image.cnbcfm.com/api/v1/image/108572498-1797450799350-gettyimages-2284294105-a7404054.jpeg?v=1797450870&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:54:28.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/bd4b4317e1a5c28ec2fab191a58a2850.json"
+        },
+        {
+          "id": "6d518f8f4f94a618107619c92ab65c82",
+          "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573344-1797523623679-gettyimages-1456918619-ja5_5387_7f894f91-edc7-4394-8de5-f9003d89a3bd.jpeg?v=1797523760&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:41:19.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/6d518f8f4f94a618107619c92ab65c82.json"
+        },
+        {
+          "id": "2552c8805930f41baded38dbc63e507b",
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:21:21.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2552c8805930f41baded38dbc63e507b.json"
         }
       ],
       "path": "articles/54739e3a0034ae2b9e20d64400d77da4.json"
@@ -279,6 +403,22 @@
           "path": "articles/539c2ed1c6abfd7b30fbcfadf639dd29.json"
         },
         {
+          "id": "ed1a1d37001fda8f643bf635048e516a",
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T16:02:11.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/ed1a1d37001fda8f643bf635048e516a.json"
+        },
+        {
           "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
           "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
           "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
@@ -309,22 +449,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/bd4b4317e1a5c28ec2fab191a58a2850.json"
-        },
-        {
-          "id": "6d518f8f4f94a618107619c92ab65c82",
-          "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
-          "image": "https://image.cnbcfm.com/api/v1/image/108573344-1797523623679-gettyimages-1456918619-ja5_5387_7f894f91-edc7-4394-8de5-f9003d89a3bd.jpeg?v=1797523760&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:41:19.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6d518f8f4f94a618107619c92ab65c82.json"
         }
       ],
       "path": "articles/e64886741693f25475765cb31dc4d657.json"
@@ -471,6 +595,22 @@
       "published_at": "2026-12-18T13:33:23.000Z",
       "related": [
         {
+          "id": "ed1a1d37001fda8f643bf635048e516a",
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T16:02:11.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/ed1a1d37001fda8f643bf635048e516a.json"
+        },
+        {
           "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
           "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
           "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
@@ -533,22 +673,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/2552c8805930f41baded38dbc63e507b.json"
-        },
-        {
-          "id": "8519cc79b3e177e5d55fc1deb1a49dfc",
-          "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-          "image": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:15:23.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/8519cc79b3e177e5d55fc1deb1a49dfc.json"
         }
       ],
       "path": "articles/18468cac473c057ef9592fbdfac4661c.json"
@@ -668,114 +792,6 @@
         }
       ],
       "path": "articles/848bcaba0b490aff25a044002ca6fe33.json"
-    },
-    {
-      "id": "d0352e636c6f09e60169238cf86ac4fe",
-      "title": "How managers can coach their teams as AI changes the job",
-      "description": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108285456-1774970532579-Senior_business_leader_mentoring_a_Gen_Z_colleague-2254921240-Getty.jpg?v=1774970568&w=1920&h=1080",
-      "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
-      },
-      "category": "stocks",
-      "entities": [
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
-        }
-      ],
-      "published_at": "2026-12-18T12:36:59.000Z",
-      "related": [
-        {
-          "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
-          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-          "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:57:44.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/37f89a9ddf645145f1968b2d1b4fe8a9.json"
-        },
-        {
-          "id": "bd4b4317e1a5c28ec2fab191a58a2850",
-          "title": "Family offices butt heads as they try to boost headcount",
-          "image": "https://image.cnbcfm.com/api/v1/image/108572498-1797450799350-gettyimages-2284294105-a7404054.jpeg?v=1797450870&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:54:28.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/bd4b4317e1a5c28ec2fab191a58a2850.json"
-        },
-        {
-          "id": "6d518f8f4f94a618107619c92ab65c82",
-          "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
-          "image": "https://image.cnbcfm.com/api/v1/image/108573344-1797523623679-gettyimages-1456918619-ja5_5387_7f894f91-edc7-4394-8de5-f9003d89a3bd.jpeg?v=1797523760&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:41:19.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/6d518f8f4f94a618107619c92ab65c82.json"
-        },
-        {
-          "id": "2552c8805930f41baded38dbc63e507b",
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-          "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:21:21.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/2552c8805930f41baded38dbc63e507b.json"
-        },
-        {
-          "id": "8519cc79b3e177e5d55fc1deb1a49dfc",
-          "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-          "image": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T15:15:23.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/8519cc79b3e177e5d55fc1deb1a49dfc.json"
-        }
-      ],
-      "path": "articles/d0352e636c6f09e60169238cf86ac4fe.json"
     },
     {
       "id": "4001b117d01c18b3b65c9892bfe6ee8c",

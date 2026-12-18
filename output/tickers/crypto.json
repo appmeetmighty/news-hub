@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T00:15:54.744Z",
+  "updated_at": "2026-12-18T00:30:59.098Z",
   "id": "crypto",
   "name": "Crypto",
   "type": "topic",
-  "total": 21,
+  "total": 32,
   "articles": [
     {
       "id": "4001b117d01c18b3b65c9892bfe6ee8c",
@@ -193,6 +193,38 @@
           "path": "articles/e2eae592fe2d620ce272fe5eeee510f2.json"
         },
         {
+          "id": "2fdd93ec06034e2b2171cbc551860740",
+          "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-18T00:18:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/2fdd93ec06034e2b2171cbc551860740.json"
+        },
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
           "id": "8a57198291c62ffdcf0e7012873e2a7d",
           "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg",
@@ -223,41 +255,259 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/33ed54b26d66b1c08b841b7890cc8b4d.json"
-        },
-        {
-          "id": "056ae6384916a3fd1baab4ad868dd6d5",
-          "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T08:17:35.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/056ae6384916a3fd1baab4ad868dd6d5.json"
-        },
-        {
-          "id": "b0f33aea75a67e5a421885271425abd0",
-          "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-16T21:44:46.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/b0f33aea75a67e5a421885271425abd0.json"
         }
       ],
       "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
+    },
+    {
+      "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "description": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "reading_time_minutes": 1,
+      "breaking_score": 60,
+      "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "eth",
+          "symbol": "ETH",
+          "name": "Ethereum",
+          "type": "crypto",
+          "path": "tickers/eth.json",
+          "icon": "https://assets.coincap.io/assets/icons/eth@2x.png"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "stablecoin",
+          "name": "Stablecoin",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-17T20:05:41.000Z",
+      "related": [
+        {
+          "id": "72d9c48f209a2740659f31504ab61efd",
+          "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T16:26:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/72d9c48f209a2740659f31504ab61efd.json"
+        },
+        {
+          "id": "5fa5b2dcf24c2dd4caf92aeb5c78fd49",
+          "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/most-traded-assets-on-decrypt-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T17:29:27.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5fa5b2dcf24c2dd4caf92aeb5c78fd49.json"
+        },
+        {
+          "id": "3da5d89e6118f7734a04802c3d8d1663",
+          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T16:18:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 35,
+          "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
+        },
+        {
+          "id": "90e75472944a4936015dce295457c257",
+          "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T10:40:27.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/90e75472944a4936015dce295457c257.json"
+        },
+        {
+          "id": "86121e3e56a74a3ede80b021074580f4",
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:59:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/86121e3e56a74a3ede80b021074580f4.json"
+        }
+      ],
+      "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+    },
+    {
+      "id": "e9f085d83028678ab45d9da1496bf44b",
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "description": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "defi",
+          "name": "DeFi",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "regulation",
+          "name": "Regulation",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-17T18:46:03.000Z",
+      "related": [
+        {
+          "id": "a0e67d081886bd7a1306517a52e9cc8d",
+          "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-03-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T18:46:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/a0e67d081886bd7a1306517a52e9cc8d.json"
+        },
+        {
+          "id": "86121e3e56a74a3ede80b021074580f4",
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:59:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/86121e3e56a74a3ede80b021074580f4.json"
+        },
+        {
+          "id": "8221d1b1086484bf3b8bfa92c636b3c0",
+          "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:41:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8221d1b1086484bf3b8bfa92c636b3c0.json"
+        },
+        {
+          "id": "17c5029ea298b55954702ea4658c2b50",
+          "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T21:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/17c5029ea298b55954702ea4658c2b50.json"
+        },
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        }
+      ],
+      "path": "articles/e9f085d83028678ab45d9da1496bf44b.json"
     },
     {
       "id": "c9b811bf987b13238e0df78522a2d5aa",
@@ -313,6 +563,22 @@
           "path": "articles/4675f3d12425c82cc331ebc89ac75eb6.json"
         },
         {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
           "id": "a640f88f492d9fa392bc76676997a49e",
           "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
           "image": "",
@@ -329,6 +595,22 @@
           "path": "articles/a640f88f492d9fa392bc76676997a49e.json"
         },
         {
+          "id": "e6d2c7f699e018b9a6c06ec2d969af4f",
+          "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-14T22:09:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/e6d2c7f699e018b9a6c06ec2d969af4f.json"
+        },
+        {
           "id": "63d2e1dcad073867b1e78ee6c44ef3d5",
           "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg",
@@ -343,41 +625,125 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/63d2e1dcad073867b1e78ee6c44ef3d5.json"
-        },
-        {
-          "id": "4001b117d01c18b3b65c9892bfe6ee8c",
-          "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T22:02:28.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/4001b117d01c18b3b65c9892bfe6ee8c.json"
-        },
-        {
-          "id": "78f7a83e386d3f9bd80908be49f28870",
-          "title": "Here’s what happened in crypto today",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T21:59:21.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
         }
       ],
       "path": "articles/c9b811bf987b13238e0df78522a2d5aa.json"
+    },
+    {
+      "id": "d6d1e386ae6d79c40ff411e21684ca11",
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "description": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-17T18:01:58.000Z",
+      "related": [
+        {
+          "id": "3da5d89e6118f7734a04802c3d8d1663",
+          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T16:18:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 35,
+          "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
+        },
+        {
+          "id": "86121e3e56a74a3ede80b021074580f4",
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:59:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/86121e3e56a74a3ede80b021074580f4.json"
+        },
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
+          "id": "d6639e807ae44755259bc1af43ec51da",
+          "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T18:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/d6639e807ae44755259bc1af43ec51da.json"
+        },
+        {
+          "id": "6934ac85512ad9be65a054992b4aa3d7",
+          "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/bitcoin-dollar-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T17:15:36.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/6934ac85512ad9be65a054992b4aa3d7.json"
+        }
+      ],
+      "path": "articles/d6d1e386ae6d79c40ff411e21684ca11.json"
     },
     {
       "id": "f4ce73a33c72daa30f66ef16c1cafce6",
@@ -429,6 +795,22 @@
           "path": "articles/f1b85ecd544a860cf7dfe18851237527.json"
         },
         {
+          "id": "d6639e807ae44755259bc1af43ec51da",
+          "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T18:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/d6639e807ae44755259bc1af43ec51da.json"
+        },
+        {
           "id": "5a492f57f81172668596d50d5fe0346c",
           "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
           "image": "https://image.cnbcfm.com/api/v1/image/108573776-1797537791267-gettyimages-2262849824-house_gop_104_022426.jpeg?v=1797540939&w=1920&h=1080",
@@ -475,25 +857,247 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/4001b117d01c18b3b65c9892bfe6ee8c.json"
-        },
-        {
-          "id": "78f7a83e386d3f9bd80908be49f28870",
-          "title": "Here’s what happened in crypto today",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T21:59:21.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
         }
       ],
       "path": "articles/f4ce73a33c72daa30f66ef16c1cafce6.json"
+    },
+    {
+      "id": "741b56e16355df1306347eba94e3b358",
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "description": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-17T17:06:05.000Z",
+      "related": [
+        {
+          "id": "5b0141176c80617d98b657655b95969e",
+          "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T13:00:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5b0141176c80617d98b657655b95969e.json"
+        },
+        {
+          "id": "86121e3e56a74a3ede80b021074580f4",
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:59:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/86121e3e56a74a3ede80b021074580f4.json"
+        },
+        {
+          "id": "8221d1b1086484bf3b8bfa92c636b3c0",
+          "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:41:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8221d1b1086484bf3b8bfa92c636b3c0.json"
+        },
+        {
+          "id": "17c5029ea298b55954702ea4658c2b50",
+          "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T21:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/17c5029ea298b55954702ea4658c2b50.json"
+        },
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        }
+      ],
+      "path": "articles/741b56e16355df1306347eba94e3b358.json"
+    },
+    {
+      "id": "72d9c48f209a2740659f31504ab61efd",
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "description": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "eth",
+          "symbol": "ETH",
+          "name": "Ethereum",
+          "type": "crypto",
+          "path": "tickers/eth.json",
+          "icon": "https://assets.coincap.io/assets/icons/eth@2x.png"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-17T16:26:58.000Z",
+      "related": [
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
+          "id": "5fa5b2dcf24c2dd4caf92aeb5c78fd49",
+          "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/most-traded-assets-on-decrypt-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T17:29:27.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/5fa5b2dcf24c2dd4caf92aeb5c78fd49.json"
+        },
+        {
+          "id": "b9ef7d117f5d0c5c2cf1e4a5f7e4ca56",
+          "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T15:27:34.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b9ef7d117f5d0c5c2cf1e4a5f7e4ca56.json"
+        },
+        {
+          "id": "4eba8ad21b46b5250f7544286615b173",
+          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T20:36:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
+        },
+        {
+          "id": "7bbb10560537e34e22cc9a6a1eb26dab",
+          "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T11:50:46.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/7bbb10560537e34e22cc9a6a1eb26dab.json"
+        }
+      ],
+      "path": "articles/72d9c48f209a2740659f31504ab61efd.json"
     },
     {
       "id": "216b45ec461b104adff2a066b9634de9",
@@ -781,6 +1385,22 @@
           "path": "articles/4001b117d01c18b3b65c9892bfe6ee8c.json"
         },
         {
+          "id": "c0718e84e13c940e0869eb21805739c7",
+          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Hacker-hack-decrypt-style-04-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T14:01:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/c0718e84e13c940e0869eb21805739c7.json"
+        },
+        {
           "id": "78f7a83e386d3f9bd80908be49f28870",
           "title": "Here’s what happened in crypto today",
           "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
@@ -811,22 +1431,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/24891aa6a6179e0d1533a6646c56cfe6.json"
-        },
-        {
-          "id": "c9b811bf987b13238e0df78522a2d5aa",
-          "title": "Russia, Brazil move to close gaps in crypto regulation",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T18:45:33.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 50,
-          "path": "articles/c9b811bf987b13238e0df78522a2d5aa.json"
         }
       ],
       "path": "articles/1797fbe5ac0dade1cebea29bb5d44ba9.json"
@@ -897,6 +1501,38 @@
           "path": "articles/93f0c3412aae9e8a1db761d1c2ad8c76.json"
         },
         {
+          "id": "2fdd93ec06034e2b2171cbc551860740",
+          "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-18T00:18:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/2fdd93ec06034e2b2171cbc551860740.json"
+        },
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
           "id": "8a57198291c62ffdcf0e7012873e2a7d",
           "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg",
@@ -911,38 +1547,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/8a57198291c62ffdcf0e7012873e2a7d.json"
-        },
-        {
-          "id": "056ae6384916a3fd1baab4ad868dd6d5",
-          "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T08:17:35.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/056ae6384916a3fd1baab4ad868dd6d5.json"
-        },
-        {
-          "id": "b0f33aea75a67e5a421885271425abd0",
-          "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-16T21:44:46.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/b0f33aea75a67e5a421885271425abd0.json"
         }
       ],
       "path": "articles/e2eae592fe2d620ce272fe5eeee510f2.json"
@@ -1567,6 +2171,22 @@
           "path": "articles/9f7c733433e390f4f6a61e0958c0bba8.json"
         },
         {
+          "id": "2fdd93ec06034e2b2171cbc551860740",
+          "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-18T00:18:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/2fdd93ec06034e2b2171cbc551860740.json"
+        },
+        {
           "id": "4001b117d01c18b3b65c9892bfe6ee8c",
           "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
@@ -1597,25 +2217,131 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
-        },
-        {
-          "id": "24891aa6a6179e0d1533a6646c56cfe6",
-          "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T21:44:08.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/24891aa6a6179e0d1533a6646c56cfe6.json"
         }
       ],
       "path": "articles/15f6fa775b7a8e8fa7cf2871ea0bf415.json"
+    },
+    {
+      "id": "f58ec165d7c74716e9abf7e96df92fe1",
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "description": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "etf",
+          "name": "ETF",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-16T19:17:12.000Z",
+      "related": [
+        {
+          "id": "17c5029ea298b55954702ea4658c2b50",
+          "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T21:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/17c5029ea298b55954702ea4658c2b50.json"
+        },
+        {
+          "id": "684c6a93963928ddee3cadb34fc0e330",
+          "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T17:15:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/684c6a93963928ddee3cadb34fc0e330.json"
+        },
+        {
+          "id": "3da5d89e6118f7734a04802c3d8d1663",
+          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T16:18:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 35,
+          "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
+        },
+        {
+          "id": "9bf182f5b454a761c7dd0cf5a6e645f6",
+          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T20:26:28.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9bf182f5b454a761c7dd0cf5a6e645f6.json"
+        },
+        {
+          "id": "a0e67d081886bd7a1306517a52e9cc8d",
+          "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-03-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T18:46:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/a0e67d081886bd7a1306517a52e9cc8d.json"
+        }
+      ],
+      "path": "articles/f58ec165d7c74716e9abf7e96df92fe1.json"
     },
     {
       "id": "208b83f01ed3a5be53b5a1b8e21bb769",
@@ -1648,6 +2374,22 @@
       ],
       "published_at": "2026-12-16T18:50:08.000Z",
       "related": [
+        {
+          "id": "17c5029ea298b55954702ea4658c2b50",
+          "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T21:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/17c5029ea298b55954702ea4658c2b50.json"
+        },
         {
           "id": "1bfaa533f9c05e9163b835abc50440d2",
           "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
@@ -1711,22 +2453,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/216b45ec461b104adff2a066b9634de9.json"
-        },
-        {
-          "id": "0d0a9a4962c21e4485e69890f7dae8f2",
-          "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-17T16:09:17.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/0d0a9a4962c21e4485e69890f7dae8f2.json"
         }
       ],
       "path": "articles/208b83f01ed3a5be53b5a1b8e21bb769.json"
@@ -1948,6 +2674,128 @@
       "path": "articles/6574ef2193e7c1243336eb01093effe2.json"
     },
     {
+      "id": "3da5d89e6118f7734a04802c3d8d1663",
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "description": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+      "reading_time_minutes": 1,
+      "breaking_score": 35,
+      "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "etf",
+          "name": "ETF",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-16T16:18:09.000Z",
+      "related": [
+        {
+          "id": "8a57198291c62ffdcf0e7012873e2a7d",
+          "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T17:35:38.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8a57198291c62ffdcf0e7012873e2a7d.json"
+        },
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
+          "id": "d6d1e386ae6d79c40ff411e21684ca11",
+          "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T18:01:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d6d1e386ae6d79c40ff411e21684ca11.json"
+        },
+        {
+          "id": "90e75472944a4936015dce295457c257",
+          "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T10:40:27.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/90e75472944a4936015dce295457c257.json"
+        },
+        {
+          "id": "86121e3e56a74a3ede80b021074580f4",
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:59:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/86121e3e56a74a3ede80b021074580f4.json"
+        }
+      ],
+      "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
+    },
+    {
       "id": "e464f689bde2ab365c07550f51d95e87",
       "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
       "description": "",
@@ -2043,6 +2891,190 @@
           "path": "articles/6574ef2193e7c1243336eb01093effe2.json"
         },
         {
+          "id": "c0718e84e13c940e0869eb21805739c7",
+          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Hacker-hack-decrypt-style-04-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T14:01:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/c0718e84e13c940e0869eb21805739c7.json"
+        }
+      ],
+      "path": "articles/e464f689bde2ab365c07550f51d95e87.json"
+    },
+    {
+      "id": "fdcc6d4bb2f8fc78f6eba31a568b93c3",
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+      "description": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-15T20:46:03.000Z",
+      "related": [
+        {
+          "id": "d9e9bab3034b035b0d97d554d394c14f",
+          "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T09:26:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d9e9bab3034b035b0d97d554d394c14f.json"
+        },
+        {
+          "id": "86121e3e56a74a3ede80b021074580f4",
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:59:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/86121e3e56a74a3ede80b021074580f4.json"
+        },
+        {
+          "id": "8221d1b1086484bf3b8bfa92c636b3c0",
+          "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:41:13.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8221d1b1086484bf3b8bfa92c636b3c0.json"
+        },
+        {
+          "id": "78f7a83e386d3f9bd80908be49f28870",
+          "title": "Here’s what happened in crypto today",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T21:59:21.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/78f7a83e386d3f9bd80908be49f28870.json"
+        },
+        {
+          "id": "17c5029ea298b55954702ea4658c2b50",
+          "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T21:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/17c5029ea298b55954702ea4658c2b50.json"
+        }
+      ],
+      "path": "articles/fdcc6d4bb2f8fc78f6eba31a568b93c3.json"
+    },
+    {
+      "id": "c0718e84e13c940e0869eb21805739c7",
+      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "description": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
+      "reading_time_minutes": 1,
+      "breaking_score": 60,
+      "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Hacker-hack-decrypt-style-04-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-15T14:01:02.000Z",
+      "related": [
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
+          "id": "1797fbe5ac0dade1cebea29bb5d44ba9",
+          "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png",
+          "source": {
+            "id": "cointelegraph",
+            "name": "Cointelegraph",
+            "website": "https://cointelegraph.com",
+            "icon": "https://logo.clearbit.com/cointelegraph.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T14:00:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 100,
+          "path": "articles/1797fbe5ac0dade1cebea29bb5d44ba9.json"
+        },
+        {
           "id": "4001b117d01c18b3b65c9892bfe6ee8c",
           "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
@@ -2057,23 +3089,55 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/4001b117d01c18b3b65c9892bfe6ee8c.json"
+        },
+        {
+          "id": "3da5d89e6118f7734a04802c3d8d1663",
+          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T16:18:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 35,
+          "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
+        },
+        {
+          "id": "e464f689bde2ab365c07550f51d95e87",
+          "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T16:01:47.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/e464f689bde2ab365c07550f51d95e87.json"
         }
       ],
-      "path": "articles/e464f689bde2ab365c07550f51d95e87.json"
+      "path": "articles/c0718e84e13c940e0869eb21805739c7.json"
     },
     {
-      "id": "2e6d93f1a4acf524b26c91b79968c2fb",
-      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-      "description": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+      "id": "4ba85a8cfd12146e27bfed0f3645dc6d",
+      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+      "description": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg",
+      "url": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/braden-eric-peters-clavicular-decrypt-style-gID_7.jpg@png",
       "source": {
-        "id": "cointelegraph",
-        "name": "Cointelegraph",
-        "website": "https://cointelegraph.com",
-        "icon": "https://logo.clearbit.com/cointelegraph.com"
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
       },
       "category": "crypto",
       "entities": [
@@ -2092,90 +3156,314 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-12-16T08:43:09.000Z",
+      "published_at": "2026-12-15T13:38:39.000Z",
       "related": [
         {
-          "id": "8a57198291c62ffdcf0e7012873e2a7d",
-          "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg",
+          "id": "b9ef7d117f5d0c5c2cf1e4a5f7e4ca56",
+          "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
           "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-17T17:35:38.000Z",
+          "published_at": "2026-12-17T15:27:34.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/8a57198291c62ffdcf0e7012873e2a7d.json"
+          "path": "articles/b9ef7d117f5d0c5c2cf1e4a5f7e4ca56.json"
         },
         {
-          "id": "056ae6384916a3fd1baab4ad868dd6d5",
-          "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg",
+          "id": "86121e3e56a74a3ede80b021074580f4",
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
           "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-17T08:17:35.000Z",
+          "published_at": "2026-12-17T22:59:41.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/056ae6384916a3fd1baab4ad868dd6d5.json"
+          "path": "articles/86121e3e56a74a3ede80b021074580f4.json"
         },
         {
-          "id": "b0f33aea75a67e5a421885271425abd0",
-          "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg",
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
           "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-16T21:44:46.000Z",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
+          "id": "d6d1e386ae6d79c40ff411e21684ca11",
+          "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T18:01:58.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/b0f33aea75a67e5a421885271425abd0.json"
+          "path": "articles/d6d1e386ae6d79c40ff411e21684ca11.json"
         },
         {
-          "id": "03407984c79c2e56fdc505ace4309e40",
-          "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png",
+          "id": "3da5d89e6118f7734a04802c3d8d1663",
+          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
           "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-16T18:54:11.000Z",
+          "published_at": "2026-12-16T16:18:09.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/03407984c79c2e56fdc505ace4309e40.json"
-        },
-        {
-          "id": "93f0c3412aae9e8a1db761d1c2ad8c76",
-          "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg",
-          "source": {
-            "id": "cointelegraph",
-            "name": "Cointelegraph",
-            "website": "https://cointelegraph.com",
-            "icon": "https://logo.clearbit.com/cointelegraph.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-16T16:24:15.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 55,
-          "path": "articles/93f0c3412aae9e8a1db761d1c2ad8c76.json"
+          "breaking_score": 35,
+          "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
         }
       ],
-      "path": "articles/2e6d93f1a4acf524b26c91b79968c2fb.json"
+      "path": "articles/4ba85a8cfd12146e27bfed0f3645dc6d.json"
+    },
+    {
+      "id": "1bb11a2e3e3414742670f40865dcd773",
+      "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+      "description": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-crime-decrypt-style-1-gID_7.png@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-15T11:11:07.000Z",
+      "related": [
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
+          "id": "3da5d89e6118f7734a04802c3d8d1663",
+          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T16:18:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 35,
+          "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
+        },
+        {
+          "id": "c0718e84e13c940e0869eb21805739c7",
+          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Hacker-hack-decrypt-style-04-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T14:01:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/c0718e84e13c940e0869eb21805739c7.json"
+        },
+        {
+          "id": "90e75472944a4936015dce295457c257",
+          "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T10:40:27.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/90e75472944a4936015dce295457c257.json"
+        },
+        {
+          "id": "86121e3e56a74a3ede80b021074580f4",
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:59:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/86121e3e56a74a3ede80b021074580f4.json"
+        }
+      ],
+      "path": "articles/1bb11a2e3e3414742670f40865dcd773.json"
+    },
+    {
+      "id": "90e75472944a4936015dce295457c257",
+      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+      "description": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-15T10:40:27.000Z",
+      "related": [
+        {
+          "id": "5a8c08fbb5bfa2e9e1ef4f35ae0e04b8",
+          "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T20:05:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/5a8c08fbb5bfa2e9e1ef4f35ae0e04b8.json"
+        },
+        {
+          "id": "3da5d89e6118f7734a04802c3d8d1663",
+          "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T16:18:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 35,
+          "path": "articles/3da5d89e6118f7734a04802c3d8d1663.json"
+        },
+        {
+          "id": "86121e3e56a74a3ede80b021074580f4",
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T22:59:41.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/86121e3e56a74a3ede80b021074580f4.json"
+        },
+        {
+          "id": "d6d1e386ae6d79c40ff411e21684ca11",
+          "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T18:01:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d6d1e386ae6d79c40ff411e21684ca11.json"
+        },
+        {
+          "id": "d6639e807ae44755259bc1af43ec51da",
+          "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T18:16:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 25,
+          "path": "articles/d6639e807ae44755259bc1af43ec51da.json"
+        }
+      ],
+      "path": "articles/90e75472944a4936015dce295457c257.json"
     },
     {
       "id": "349e21598f4a5f7622fdfe1207b23ca7",

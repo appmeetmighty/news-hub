@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T15:15:51.205Z",
+  "updated_at": "2026-12-18T15:31:11.065Z",
   "id": "ai",
   "name": "AI",
   "type": "topic",
-  "total": 20,
+  "total": 21,
   "articles": [
     {
       "id": "2334406d78b005cc0b3f5c2d4829601c",
@@ -47,6 +47,22 @@
           "path": "articles/8a59c5f6ad86bf5c08b9357f297e8d80.json"
         },
         {
+          "id": "2552c8805930f41baded38dbc63e507b",
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:21:21.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2552c8805930f41baded38dbc63e507b.json"
+        },
+        {
           "id": "8519cc79b3e177e5d55fc1deb1a49dfc",
           "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
           "image": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080",
@@ -93,22 +109,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/d703eb9d19f8d1fe76956a59d063c369.json"
-        },
-        {
-          "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
-          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-          "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T14:54:36.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/37f89a9ddf645145f1968b2d1b4fe8a9.json"
         }
       ],
       "path": "articles/2334406d78b005cc0b3f5c2d4829601c.json"
@@ -139,6 +139,22 @@
       "published_at": "2026-12-18T14:43:00.000Z",
       "related": [
         {
+          "id": "2552c8805930f41baded38dbc63e507b",
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:21:21.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2552c8805930f41baded38dbc63e507b.json"
+        },
+        {
           "id": "8519cc79b3e177e5d55fc1deb1a49dfc",
           "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
           "image": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080",
@@ -201,11 +217,47 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/d703eb9d19f8d1fe76956a59d063c369.json"
+        }
+      ],
+      "path": "articles/54739e3a0034ae2b9e20d64400d77da4.json"
+    },
+    {
+      "id": "3281f56f0ee68cca96e3fee070d12456",
+      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "description": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564013-1796329859278-gettyimages-2308110806-kbd17903_lsdz8eqd.jpeg?v=1796329887&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
         },
         {
-          "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
-          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-          "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-18T13:49:13.000Z",
+      "related": [
+        {
+          "id": "847188b58907cf7b65e22a3a80444771",
+          "title": "What’s next for Nvidia after Lutnick’s grilling in Congress ",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573413-1797525214387-gettyimages-2310378862-ah702252_jecsmfu4.jpeg?v=1797525262&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -213,22 +265,86 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-18T14:54:36.000Z",
+          "published_at": "2026-12-18T13:24:32.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/37f89a9ddf645145f1968b2d1b4fe8a9.json"
+          "path": "articles/847188b58907cf7b65e22a3a80444771.json"
+        },
+        {
+          "id": "edc3693de921a08f78d957773e23e87f",
+          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573412-1797525215700-gettyimages-2309664742-AFP_E2UQ7ZF.jpeg?v=1797536049&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T21:15:30.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/edc3693de921a08f78d957773e23e87f.json"
+        },
+        {
+          "id": "1617cc2bff049c75849491a7499b92fa",
+          "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/alice-huang-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-18T10:31:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/1617cc2bff049c75849491a7499b92fa.json"
+        },
+        {
+          "id": "9bf182f5b454a761c7dd0cf5a6e645f6",
+          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T20:26:28.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9bf182f5b454a761c7dd0cf5a6e645f6.json"
+        },
+        {
+          "id": "17c5029ea298b55954702ea4658c2b50",
+          "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T21:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/17c5029ea298b55954702ea4658c2b50.json"
         }
       ],
-      "path": "articles/54739e3a0034ae2b9e20d64400d77da4.json"
+      "path": "articles/3281f56f0ee68cca96e3fee070d12456.json"
     },
     {
-      "id": "e64886741693f25475765cb31dc4d657",
-      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-      "description": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+      "id": "18468cac473c057ef9592fbdfac4661c",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "description": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108572277-1797439381386-gettyimages-2299604673-POLAND_KGHM.jpeg?v=1797439406&w=1920&h=1080",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -244,8 +360,24 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-12-18T14:32:46.000Z",
+      "published_at": "2026-12-18T13:33:23.000Z",
       "related": [
+        {
+          "id": "2552c8805930f41baded38dbc63e507b",
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:21:21.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2552c8805930f41baded38dbc63e507b.json"
+        },
         {
           "id": "8519cc79b3e177e5d55fc1deb1a49dfc",
           "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
@@ -261,22 +393,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/8519cc79b3e177e5d55fc1deb1a49dfc.json"
-        },
-        {
-          "id": "539c2ed1c6abfd7b30fbcfadf639dd29",
-          "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-          "image": "https://image.cnbcfm.com/api/v1/image/108240031-1765391623150-gettyimages-2244450286-NIKE.jpeg?v=1776268376&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-17T22:15:31.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/539c2ed1c6abfd7b30fbcfadf639dd29.json"
         },
         {
           "id": "787cc23b8e7903af34cd4fcf4d9d5fae",
@@ -327,7 +443,7 @@
           "path": "articles/d703eb9d19f8d1fe76956a59d063c369.json"
         }
       ],
-      "path": "articles/e64886741693f25475765cb31dc4d657.json"
+      "path": "articles/18468cac473c057ef9592fbdfac4661c.json"
     },
     {
       "id": "848bcaba0b490aff25a044002ca6fe33",
@@ -471,6 +587,22 @@
       "published_at": "2026-12-18T12:36:59.000Z",
       "related": [
         {
+          "id": "2552c8805930f41baded38dbc63e507b",
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:21:21.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2552c8805930f41baded38dbc63e507b.json"
+        },
+        {
           "id": "8519cc79b3e177e5d55fc1deb1a49dfc",
           "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
           "image": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080",
@@ -533,22 +665,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/d703eb9d19f8d1fe76956a59d063c369.json"
-        },
-        {
-          "id": "37f89a9ddf645145f1968b2d1b4fe8a9",
-          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-          "image": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-18T14:54:36.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/37f89a9ddf645145f1968b2d1b4fe8a9.json"
         }
       ],
       "path": "articles/d0352e636c6f09e60169238cf86ac4fe.json"
@@ -1536,7 +1652,7 @@
         },
         {
           "id": "0d187f15905dc7c372c753e39d422ec8",
-          "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+          "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
           "image": "",
           "source": {
             "id": "coindesk",

@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T21:01:22.310Z",
+  "updated_at": "2026-12-18T21:15:58.531Z",
   "id": "amzn",
   "symbol": "AMZN",
   "name": "Amazon",
   "type": "company",
-  "total": 1,
+  "total": 2,
   "articles": [
     {
       "id": "0004650a63f10e7f5bb401299fc408d8",
@@ -33,6 +33,22 @@
       ],
       "published_at": "2026-12-18T19:25:48.000Z",
       "related": [
+        {
+          "id": "0af09a7a6543813bbdc8f7ea6d7a9aa5",
+          "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+          "image": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-17T21:33:21.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0af09a7a6543813bbdc8f7ea6d7a9aa5.json"
+        },
         {
           "id": "bd4b4317e1a5c28ec2fab191a58a2850",
           "title": "Family offices butt heads as they try to boost headcount",
@@ -96,11 +112,41 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/925300eeec24efaa6a680ca6e6dd5a05.json"
-        },
+        }
+      ],
+      "path": "articles/0004650a63f10e7f5bb401299fc408d8.json"
+    },
+    {
+      "id": "0af09a7a6543813bbdc8f7ea6d7a9aa5",
+      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+      "description": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
         {
-          "id": "2334406d78b005cc0b3f5c2d4829601c",
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
+          "id": "amzn",
+          "symbol": "AMZN",
+          "name": "Amazon",
+          "type": "company",
+          "path": "tickers/amzn.json",
+          "icon": "https://logo.clearbit.com/amazon.com"
+        }
+      ],
+      "published_at": "2026-12-17T21:33:21.000Z",
+      "related": [
+        {
+          "id": "0004650a63f10e7f5bb401299fc408d8",
+          "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+          "image": "https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -108,13 +154,77 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-18T19:54:20.000Z",
+          "published_at": "2026-12-18T19:25:48.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/2334406d78b005cc0b3f5c2d4829601c.json"
+          "path": "articles/0004650a63f10e7f5bb401299fc408d8.json"
+        },
+        {
+          "id": "787cc23b8e7903af34cd4fcf4d9d5fae",
+          "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573482-1797527764762-gettyimages-2300205741-irs-02.jpeg?v=1797527813&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T15:08:54.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/787cc23b8e7903af34cd4fcf4d9d5fae.json"
+        },
+        {
+          "id": "54739e3a0034ae2b9e20d64400d77da4",
+          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+          "image": "https://image.cnbcfm.com/api/v1/image/108574089-1797562556760-gettyimages-2310322735-vcg111690067430.jpeg?v=1797595803&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T20:27:28.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/54739e3a0034ae2b9e20d64400d77da4.json"
+        },
+        {
+          "id": "3ba349fc7308dd1d57a8a3eb59e9da71",
+          "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+          "image": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T20:06:55.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/3ba349fc7308dd1d57a8a3eb59e9da71.json"
+        },
+        {
+          "id": "925300eeec24efaa6a680ca6e6dd5a05",
+          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+          "image": "https://image.cnbcfm.com/api/v1/image/108554718-1795040392660-gettyimages-2305774089-gra02766_apnydara.jpeg?v=1797620571&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T19:58:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/925300eeec24efaa6a680ca6e6dd5a05.json"
         }
       ],
-      "path": "articles/0004650a63f10e7f5bb401299fc408d8.json"
+      "path": "articles/0af09a7a6543813bbdc8f7ea6d7a9aa5.json"
     }
   ]
 }

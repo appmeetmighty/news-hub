@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T16:01:34.917Z",
+  "updated_at": "2026-12-19T16:15:46.932Z",
   "id": "msft",
   "symbol": "MSFT",
   "name": "Microsoft",
   "type": "company",
-  "total": 1,
+  "total": 2,
   "articles": [
     {
       "id": "925300eeec24efaa6a680ca6e6dd5a05",
@@ -39,6 +39,22 @@
       ],
       "published_at": "2026-12-18T19:58:58.000Z",
       "related": [
+        {
+          "id": "c2b6bbaa99f245322bc934a97578c2ad",
+          "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T18:19:29.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 100,
+          "path": "articles/c2b6bbaa99f245322bc934a97578c2ad.json"
+        },
         {
           "id": "70a64584b706b3eae6a172b4e68c95bc",
           "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
@@ -102,11 +118,47 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/9ab0c4a8a3565288fe8dab688fcba568.json"
+        }
+      ],
+      "path": "articles/925300eeec24efaa6a680ca6e6dd5a05.json"
+    },
+    {
+      "id": "c2b6bbaa99f245322bc934a97578c2ad",
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "description": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
+      "reading_time_minutes": 1,
+      "breaking_score": 100,
+      "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "msft",
+          "symbol": "MSFT",
+          "name": "Microsoft",
+          "type": "company",
+          "path": "tickers/msft.json",
+          "icon": "https://logo.clearbit.com/microsoft.com"
         },
         {
-          "id": "59bdce8c2bb1107902ca2ff70223c441",
-          "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-          "image": "https://image.cnbcfm.com/api/v1/image/108554433-17950251292026-11-18t173113z_1495664332_rc2gqoaucb06_rtrmadp_0_usa-congress-democrats.jpeg?v=1795026680&w=1920&h=1080",
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-16T18:19:29.000Z",
+      "related": [
+        {
+          "id": "925300eeec24efaa6a680ca6e6dd5a05",
+          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+          "image": "https://image.cnbcfm.com/api/v1/image/108554718-1795040392660-gettyimages-2305774089-gra02766_apnydara.jpeg?v=1797620571&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -114,13 +166,77 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-19T13:00:01.000Z",
+          "published_at": "2026-12-18T19:58:58.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/59bdce8c2bb1107902ca2ff70223c441.json"
+          "path": "articles/925300eeec24efaa6a680ca6e6dd5a05.json"
+        },
+        {
+          "id": "78703794261ddda8aaa23d921adacc15",
+          "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-18T13:18:36.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/78703794261ddda8aaa23d921adacc15.json"
+        },
+        {
+          "id": "23372a22414a1d5b153c9a68bc17c475",
+          "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T15:54:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/23372a22414a1d5b153c9a68bc17c475.json"
+        },
+        {
+          "id": "293230bde9a70de2c8797047541a7507",
+          "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-19T15:01:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/293230bde9a70de2c8797047541a7507.json"
+        },
+        {
+          "id": "0169296a25afd4d754876e0e31e8f198",
+          "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+          "image": "",
+          "source": {
+            "id": "coindesk",
+            "name": "CoinDesk",
+            "website": "https://www.coindesk.com",
+            "icon": "https://logo.clearbit.com/coindesk.com"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-19T15:00:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 60,
+          "path": "articles/0169296a25afd4d754876e0e31e8f198.json"
         }
       ],
-      "path": "articles/925300eeec24efaa6a680ca6e6dd5a05.json"
+      "path": "articles/c2b6bbaa99f245322bc934a97578c2ad.json"
     }
   ]
 }

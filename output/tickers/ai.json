@@ -1,10 +1,126 @@
 {
-  "updated_at": "2026-12-20T17:30:52.818Z",
+  "updated_at": "2026-12-20T17:45:48.515Z",
   "id": "ai",
   "name": "AI",
   "type": "topic",
-  "total": 19,
+  "total": 20,
   "articles": [
+    {
+      "id": "940e1a90a47b1be4551cbf7cbf6bdd19",
+      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "nvda",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "type": "company",
+          "path": "tickers/nvda.json",
+          "icon": "https://logo.clearbit.com/nvidia.com"
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-20T17:39:54.000Z",
+      "related": [
+        {
+          "id": "8d23bafff2bf8382b2e79ae29c03730e",
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573348-1797523817920-gettyimages-2309659105-LUTNICK_NVIDIA_SENATE.jpeg?v=1797628399&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-18T21:38:05.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/8d23bafff2bf8382b2e79ae29c03730e.json"
+        },
+        {
+          "id": "1617cc2bff049c75849491a7499b92fa",
+          "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/alice-huang-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-18T10:31:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/1617cc2bff049c75849491a7499b92fa.json"
+        },
+        {
+          "id": "17c5029ea298b55954702ea4658c2b50",
+          "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T21:35:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/17c5029ea298b55954702ea4658c2b50.json"
+        },
+        {
+          "id": "9bf182f5b454a761c7dd0cf5a6e645f6",
+          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-15T20:26:28.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9bf182f5b454a761c7dd0cf5a6e645f6.json"
+        },
+        {
+          "id": "f58ec165d7c74716e9abf7e96df92fe1",
+          "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T19:17:12.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/f58ec165d7c74716e9abf7e96df92fe1.json"
+        }
+      ],
+      "path": "articles/940e1a90a47b1be4551cbf7cbf6bdd19.json"
+    },
     {
       "id": "c3f9464a19fe5cb8a16afc2306f477fa",
       "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
@@ -30,6 +146,22 @@
       ],
       "published_at": "2026-12-20T13:00:01.000Z",
       "related": [
+        {
+          "id": "940e1a90a47b1be4551cbf7cbf6bdd19",
+          "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-20T17:39:54.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/940e1a90a47b1be4551cbf7cbf6bdd19.json"
+        },
         {
           "id": "709efce41227a2e1b884b5a56a230336",
           "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
@@ -93,22 +225,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/2552c8805930f41baded38dbc63e507b.json"
-        },
-        {
-          "id": "98eebe22de74c32860d9e52d90563e6c",
-          "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-          "image": "https://image.cnbcfm.com/api/v1/image/108574644-1797608485529-gettyimages-1832174411-xmas_newyear-71.jpeg?v=1797608561&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-20T13:04:02.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/98eebe22de74c32860d9e52d90563e6c.json"
         }
       ],
       "path": "articles/c3f9464a19fe5cb8a16afc2306f477fa.json"
@@ -155,6 +271,22 @@
           "path": "articles/324d97f89b9366c321296df5d16ee8ec.json"
         },
         {
+          "id": "940e1a90a47b1be4551cbf7cbf6bdd19",
+          "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-20T17:39:54.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/940e1a90a47b1be4551cbf7cbf6bdd19.json"
+        },
+        {
           "id": "709efce41227a2e1b884b5a56a230336",
           "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
           "image": "https://image.cnbcfm.com/api/v1/image/108205662-1759237536365-gettyimages-2227934490-_90a3229_lypxmfc9.jpeg?v=1797547409&w=1920&h=1080",
@@ -201,22 +333,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/0198a196ba763f54f7157dc437f4cb46.json"
-        },
-        {
-          "id": "2552c8805930f41baded38dbc63e507b",
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-          "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-20T13:08:38.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/2552c8805930f41baded38dbc63e507b.json"
         }
       ],
       "path": "articles/4beed9f683a1cd131f33ba6d21c86ed2.json"
@@ -355,6 +471,22 @@
       "published_at": "2026-12-18T21:27:34.000Z",
       "related": [
         {
+          "id": "940e1a90a47b1be4551cbf7cbf6bdd19",
+          "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-20T17:39:54.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/940e1a90a47b1be4551cbf7cbf6bdd19.json"
+        },
+        {
           "id": "709efce41227a2e1b884b5a56a230336",
           "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
           "image": "https://image.cnbcfm.com/api/v1/image/108205662-1759237536365-gettyimages-2227934490-_90a3229_lypxmfc9.jpeg?v=1797547409&w=1920&h=1080",
@@ -417,22 +549,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/2552c8805930f41baded38dbc63e507b.json"
-        },
-        {
-          "id": "98eebe22de74c32860d9e52d90563e6c",
-          "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-          "image": "https://image.cnbcfm.com/api/v1/image/108574644-1797608485529-gettyimages-1832174411-xmas_newyear-71.jpeg?v=1797608561&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-20T13:04:02.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/98eebe22de74c32860d9e52d90563e6c.json"
         }
       ],
       "path": "articles/54739e3a0034ae2b9e20d64400d77da4.json"
@@ -463,9 +579,9 @@
       "published_at": "2026-12-18T21:26:06.000Z",
       "related": [
         {
-          "id": "b029b973e481f41ee7560fdb4b3ae184",
-          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-          "image": "https://image.cnbcfm.com/api/v1/image/108574626-1797606326254-doom_Cropped.png?v=1797606366&w=1920&h=1080",
+          "id": "940e1a90a47b1be4551cbf7cbf6bdd19",
+          "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -473,10 +589,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-18T17:50:23.000Z",
+          "published_at": "2026-12-20T17:39:54.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/b029b973e481f41ee7560fdb4b3ae184.json"
+          "path": "articles/940e1a90a47b1be4551cbf7cbf6bdd19.json"
         },
         {
           "id": "709efce41227a2e1b884b5a56a230336",
@@ -749,6 +865,22 @@
           "path": "articles/2057d82a9790e2206ecbc9b659ff8c6c.json"
         },
         {
+          "id": "940e1a90a47b1be4551cbf7cbf6bdd19",
+          "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-20T17:39:54.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/940e1a90a47b1be4551cbf7cbf6bdd19.json"
+        },
+        {
           "id": "709efce41227a2e1b884b5a56a230336",
           "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
           "image": "https://image.cnbcfm.com/api/v1/image/108205662-1759237536365-gettyimages-2227934490-_90a3229_lypxmfc9.jpeg?v=1797547409&w=1920&h=1080",
@@ -763,22 +895,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/709efce41227a2e1b884b5a56a230336.json"
-        },
-        {
-          "id": "3e3bbc1604a3bf66b217951f755a995f",
-          "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
-          "image": "https://image.cnbcfm.com/api/v1/image/108573791-1797539275219-gettyimages-2282610254-dsc03018.jpeg?v=1797539284&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-20T14:00:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/3e3bbc1604a3bf66b217951f755a995f.json"
         }
       ],
       "path": "articles/925300eeec24efaa6a680ca6e6dd5a05.json"

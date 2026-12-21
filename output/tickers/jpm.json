@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:45:45.649Z",
+  "updated_at": "2026-12-21T19:01:11.869Z",
   "id": "jpm",
   "symbol": "JPM",
   "name": "JPMorgan",
@@ -7,13 +7,13 @@
   "total": 1,
   "articles": [
     {
-      "id": "a332d140ae0483ba468686f37221bee3",
-      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "description": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "id": "a75e68f3721d7cd5db40656028a4326b",
+      "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+      "description": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/106875153-1619623289180-jpm.PNG?v=1619623342&w=1920&h=1080",
+      "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108420806-1792173008957-gettyimages-1681128753-dji_0668.jpeg?v=1793974436&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -23,26 +23,28 @@
       "category": "stocks",
       "entities": [
         {
+          "id": "gs",
+          "symbol": "GS",
+          "name": "Goldman Sachs",
+          "type": "company",
+          "path": "tickers/gs.json",
+          "icon": ""
+        },
+        {
           "id": "jpm",
           "symbol": "JPM",
           "name": "JPMorgan",
           "type": "company",
           "path": "tickers/jpm.json",
           "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
         }
       ],
-      "published_at": "2026-12-17T14:30:01.000Z",
+      "published_at": "2026-12-21T18:27:13.000Z",
       "related": [
         {
-          "id": "a8de8fa462c138427efe9a3567d81bb0",
-          "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-          "image": "https://image.cnbcfm.com/api/v1/image/108555014-1795079642832-gettyimages-2215845730-AFP_47TW9CP.jpeg?v=1795079673&w=1920&h=1080",
+          "id": "483b19c09db25814d61862d06fcef257",
+          "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+          "image": "https://image.cnbcfm.com/api/v1/image/108575487-1797866713979-Gus_-_Photo_credit__Matthew_Sherman_3_1.jpg?v=1797867013&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -50,15 +52,15 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-17T23:38:20.000Z",
+          "published_at": "2026-12-21T17:51:04.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 40,
-          "path": "articles/a8de8fa462c138427efe9a3567d81bb0.json"
+          "path": "articles/483b19c09db25814d61862d06fcef257.json"
         },
         {
-          "id": "ceeb6246d9f262fcead91a341b197e58",
-          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-          "image": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080",
+          "id": "81e3639814667e25e7feb047ca3cb5e6",
+          "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+          "image": "https://image.cnbcfm.com/api/v1/image/108369147-1790647542264-gettyimages-2157278032-dscf6129.jpeg?v=1790647584&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -66,61 +68,61 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-17T23:33:36.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 25,
-          "path": "articles/ceeb6246d9f262fcead91a341b197e58.json"
-        },
-        {
-          "id": "6538ced577b3dbe75c06359d12938719",
-          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-          "image": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-17T23:21:06.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 20,
-          "path": "articles/6538ced577b3dbe75c06359d12938719.json"
-        },
-        {
-          "id": "3fe9cb6bcca3dbc1f66a64b178c0afd8",
-          "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-          "image": "https://image.cnbcfm.com/api/v1/image/107109966-NUP_198430_00164r.jpg?v=1695081285&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-17T23:15:50.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 20,
-          "path": "articles/3fe9cb6bcca3dbc1f66a64b178c0afd8.json"
-        },
-        {
-          "id": "1b1cfeea0bc2a8c9f2504e503a33d2df",
-          "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-          "image": "https://image.cnbcfm.com/api/v1/image/108573912-1797547292121-Glemway.jpg?v=1797548907&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-17T23:15:12.000Z",
+          "published_at": "2026-12-21T10:29:41.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/1b1cfeea0bc2a8c9f2504e503a33d2df.json"
+          "path": "articles/81e3639814667e25e7feb047ca3cb5e6.json"
+        },
+        {
+          "id": "2057d82a9790e2206ecbc9b659ff8c6c",
+          "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+          "image": "https://image.cnbcfm.com/api/v1/image/108212554-1760549145375-gettyimages-1330558514-cc_getty_commbank189.jpeg?v=1797640947&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-20T12:45:45.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2057d82a9790e2206ecbc9b659ff8c6c.json"
+        },
+        {
+          "id": "32320f5f74983fe8397f8ac35c16e8d1",
+          "title": "Christmas tree indicator points to cautious consumer spending",
+          "image": "https://image.cnbcfm.com/api/v1/image/108573327-1797522991978-gettyimages-2309038628-christmastreegetty_03.jpeg?v=1797523016&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-21T18:50:52.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/32320f5f74983fe8397f8ac35c16e8d1.json"
+        },
+        {
+          "id": "9d560c86ca43e7521c8c3e989ee05b87",
+          "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+          "image": "https://image.cnbcfm.com/api/v1/image/108109123-1740757749271-gettyimages-2201402825-AFP_36YN7YR.jpeg?v=1797878315&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-21T18:45:08.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/9d560c86ca43e7521c8c3e989ee05b87.json"
         }
       ],
-      "path": "articles/a332d140ae0483ba468686f37221bee3.json"
+      "path": "articles/a75e68f3721d7cd5db40656028a4326b.json"
     }
   ]
 }

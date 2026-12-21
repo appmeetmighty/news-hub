@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T01:15:45.554Z",
+  "updated_at": "2026-12-21T01:30:59.383Z",
   "articles": {
-    "generated_at": "2026-12-21T01:15:45.554Z",
+    "generated_at": "2026-12-21T01:30:59.382Z",
     "topics": [
       {
         "id": "btc",
@@ -12,7 +12,7 @@
         "articles": [
           {
             "id": "6aa0a7b624f552d382dc6c96f589299f",
-            "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+            "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
             "image": "",
             "source": {
               "id": "coindesk",
@@ -455,8 +455,22 @@
         "name": "AI",
         "type": "topic",
         "icon": "",
-        "count": 20,
+        "count": 21,
         "articles": [
+          {
+            "id": "2750840b52ac4ace77e2af387a988a0f",
+            "title": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+            "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
+            "source": {
+              "id": "cnbc",
+              "name": "CNBC",
+              "website": "https://www.cnbc.com",
+              "icon": "https://logo.clearbit.com/cnbc.com"
+            },
+            "category": "stocks",
+            "published_at": "2026-12-21T01:20:40.000Z",
+            "path": "articles/2750840b52ac4ace77e2af387a988a0f.json"
+          },
           {
             "id": "940e1a90a47b1be4551cbf7cbf6bdd19",
             "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -582,20 +596,6 @@
             "category": "crypto",
             "published_at": "2026-12-18T21:09:22.000Z",
             "path": "articles/4b7a36a1656924057dba95a204cfbfe3.json"
-          },
-          {
-            "id": "848bcaba0b490aff25a044002ca6fe33",
-            "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-claude-gID_7.jpg@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-18T13:07:43.000Z",
-            "path": "articles/848bcaba0b490aff25a044002ca6fe33.json"
           }
         ]
       },
@@ -1200,6 +1200,57 @@
         ]
       },
       {
+        "id": "openai",
+        "name": "OpenAI",
+        "type": "company",
+        "icon": "",
+        "count": 3,
+        "articles": [
+          {
+            "id": "2750840b52ac4ace77e2af387a988a0f",
+            "title": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+            "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
+            "source": {
+              "id": "cnbc",
+              "name": "CNBC",
+              "website": "https://www.cnbc.com",
+              "icon": "https://logo.clearbit.com/cnbc.com"
+            },
+            "category": "stocks",
+            "published_at": "2026-12-21T01:20:40.000Z",
+            "path": "articles/2750840b52ac4ace77e2af387a988a0f.json"
+          },
+          {
+            "id": "c1ace0033f7a01a8f353e06abccf9634",
+            "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+            "source": {
+              "id": "decrypt",
+              "name": "Decrypt",
+              "website": "https://decrypt.co",
+              "icon": "https://logo.clearbit.com/decrypt.co"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-16T22:15:02.000Z",
+            "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
+          },
+          {
+            "id": "4eba8ad21b46b5250f7544286615b173",
+            "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+            "source": {
+              "id": "decrypt",
+              "name": "Decrypt",
+              "website": "https://decrypt.co",
+              "icon": "https://logo.clearbit.com/decrypt.co"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-16T20:36:03.000Z",
+            "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
+          }
+        ]
+      },
+      {
         "id": "blockchain",
         "name": "Blockchain",
         "type": "topic",
@@ -1372,43 +1423,6 @@
             "category": "crypto",
             "published_at": "2026-12-16T13:01:02.000Z",
             "path": "articles/47f434fb7e5332f614c627c0ddf4b900.json"
-          }
-        ]
-      },
-      {
-        "id": "openai",
-        "name": "OpenAI",
-        "type": "company",
-        "icon": "",
-        "count": 2,
-        "articles": [
-          {
-            "id": "c1ace0033f7a01a8f353e06abccf9634",
-            "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-16T22:15:02.000Z",
-            "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
-          },
-          {
-            "id": "4eba8ad21b46b5250f7544286615b173",
-            "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-16T20:36:03.000Z",
-            "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
           }
         ]
       },

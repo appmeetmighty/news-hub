@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T08:30:55.807Z",
+  "updated_at": "2026-12-21T08:45:59.210Z",
   "articles": {
-    "generated_at": "2026-12-21T08:30:55.807Z",
+    "generated_at": "2026-12-21T08:45:59.210Z",
     "topics": [
       {
         "id": "btc",
         "name": "Bitcoin",
         "type": "crypto",
         "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-        "count": 34,
+        "count": 33,
         "articles": [
           {
             "id": "78f7a83e386d3f9bd80908be49f28870",
@@ -455,8 +455,22 @@
         "name": "AI",
         "type": "topic",
         "icon": "",
-        "count": 21,
+        "count": 22,
         "articles": [
+          {
+            "id": "b5d7b3fccbf97bd8408bebaf0eeb26a2",
+            "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+            "image": "",
+            "source": {
+              "id": "coindesk",
+              "name": "CoinDesk",
+              "website": "https://www.coindesk.com",
+              "icon": "https://logo.clearbit.com/coindesk.com"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-21T08:45:08.000Z",
+            "path": "articles/b5d7b3fccbf97bd8408bebaf0eeb26a2.json"
+          },
           {
             "id": "2750840b52ac4ace77e2af387a988a0f",
             "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -582,20 +596,6 @@
             "category": "stocks",
             "published_at": "2026-12-18T21:27:34.000Z",
             "path": "articles/54739e3a0034ae2b9e20d64400d77da4.json"
-          },
-          {
-            "id": "18468cac473c057ef9592fbdfac4661c",
-            "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-            "image": "https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-18T21:26:06.000Z",
-            "path": "articles/18468cac473c057ef9592fbdfac4661c.json"
           }
         ]
       },
@@ -1135,6 +1135,71 @@
         ]
       },
       {
+        "id": "openai",
+        "name": "OpenAI",
+        "type": "company",
+        "icon": "",
+        "count": 4,
+        "articles": [
+          {
+            "id": "b5d7b3fccbf97bd8408bebaf0eeb26a2",
+            "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+            "image": "",
+            "source": {
+              "id": "coindesk",
+              "name": "CoinDesk",
+              "website": "https://www.coindesk.com",
+              "icon": "https://logo.clearbit.com/coindesk.com"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-21T08:45:08.000Z",
+            "path": "articles/b5d7b3fccbf97bd8408bebaf0eeb26a2.json"
+          },
+          {
+            "id": "2750840b52ac4ace77e2af387a988a0f",
+            "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+            "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
+            "source": {
+              "id": "cnbc",
+              "name": "CNBC",
+              "website": "https://www.cnbc.com",
+              "icon": "https://logo.clearbit.com/cnbc.com"
+            },
+            "category": "stocks",
+            "published_at": "2026-12-21T08:28:12.000Z",
+            "path": "articles/2750840b52ac4ace77e2af387a988a0f.json"
+          },
+          {
+            "id": "c1ace0033f7a01a8f353e06abccf9634",
+            "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+            "source": {
+              "id": "decrypt",
+              "name": "Decrypt",
+              "website": "https://decrypt.co",
+              "icon": "https://logo.clearbit.com/decrypt.co"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-16T22:15:02.000Z",
+            "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
+          },
+          {
+            "id": "4eba8ad21b46b5250f7544286615b173",
+            "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+            "source": {
+              "id": "decrypt",
+              "name": "Decrypt",
+              "website": "https://decrypt.co",
+              "icon": "https://logo.clearbit.com/decrypt.co"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-16T20:36:03.000Z",
+            "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
+          }
+        ]
+      },
+      {
         "id": "mstr",
         "name": "Strategy",
         "type": "company",
@@ -1196,57 +1261,6 @@
             "category": "crypto",
             "published_at": "2026-12-15T18:16:03.000Z",
             "path": "articles/d6639e807ae44755259bc1af43ec51da.json"
-          }
-        ]
-      },
-      {
-        "id": "openai",
-        "name": "OpenAI",
-        "type": "company",
-        "icon": "",
-        "count": 3,
-        "articles": [
-          {
-            "id": "2750840b52ac4ace77e2af387a988a0f",
-            "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-            "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-21T08:28:12.000Z",
-            "path": "articles/2750840b52ac4ace77e2af387a988a0f.json"
-          },
-          {
-            "id": "c1ace0033f7a01a8f353e06abccf9634",
-            "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-16T22:15:02.000Z",
-            "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
-          },
-          {
-            "id": "4eba8ad21b46b5250f7544286615b173",
-            "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-16T20:36:03.000Z",
-            "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
           }
         ]
       },

@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-22T12:16:01.505Z",
+  "updated_at": "2026-12-22T12:31:03.514Z",
   "total": 22,
   "entities": [
-    {
-      "id": "regulation",
-      "name": "Regulation",
-      "type": "topic",
-      "icon": "",
-      "count": 25
-    },
-    {
-      "id": "ai",
-      "name": "AI",
-      "type": "topic",
-      "icon": "",
-      "count": 17
-    },
     {
       "id": "btc",
       "symbol": "BTC",
@@ -23,14 +9,28 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 17
+      "count": 31
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "type": "topic",
+      "icon": "",
+      "count": 27
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "type": "topic",
+      "icon": "",
+      "count": 27
     },
     {
       "id": "crypto",
       "name": "Crypto",
       "type": "topic",
       "icon": "",
-      "count": 11
+      "count": 26
     },
     {
       "id": "eth",
@@ -39,7 +39,7 @@
       "type": "crypto",
       "path": "tickers/eth.json",
       "icon": "https://assets.coincap.io/assets/icons/eth@2x.png",
-      "count": 5
+      "count": 10
     },
     {
       "id": "openai",
@@ -48,7 +48,23 @@
       "type": "company",
       "path": "tickers/openai.json",
       "icon": "",
-      "count": 4
+      "count": 6
+    },
+    {
+      "id": "nvda",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "type": "company",
+      "path": "tickers/nvda.json",
+      "icon": "https://logo.clearbit.com/nvidia.com",
+      "count": 6
+    },
+    {
+      "id": "stablecoin",
+      "name": "Stablecoin",
+      "type": "topic",
+      "icon": "",
+      "count": 5
     },
     {
       "id": "anthropic",
@@ -57,20 +73,38 @@
       "type": "company",
       "path": "tickers/anthropic.json",
       "icon": "",
-      "count": 4
+      "count": 5
     },
     {
-      "id": "stablecoin",
-      "name": "Stablecoin",
-      "type": "topic",
-      "icon": "",
-      "count": 3
+      "id": "mstr",
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "type": "company",
+      "path": "tickers/mstr.json",
+      "icon": "https://logo.clearbit.com/strategy.com",
+      "count": 4
     },
     {
       "id": "blockchain",
       "name": "Blockchain",
       "type": "topic",
       "icon": "",
+      "count": 3
+    },
+    {
+      "id": "defi",
+      "name": "DeFi",
+      "type": "topic",
+      "icon": "",
+      "count": 3
+    },
+    {
+      "id": "msft",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "type": "company",
+      "path": "tickers/msft.json",
+      "icon": "https://logo.clearbit.com/microsoft.com",
       "count": 3
     },
     {
@@ -92,20 +126,11 @@
       "count": 2
     },
     {
-      "id": "msft",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "type": "company",
-      "path": "tickers/msft.json",
-      "icon": "https://logo.clearbit.com/microsoft.com",
-      "count": 2
-    },
-    {
-      "id": "defi",
-      "name": "DeFi",
+      "id": "etf",
+      "name": "ETF",
       "type": "topic",
       "icon": "",
-      "count": 1
+      "count": 2
     },
     {
       "id": "web3",
@@ -121,15 +146,6 @@
       "type": "company",
       "path": "tickers/spacex.json",
       "icon": "",
-      "count": 1
-    },
-    {
-      "id": "nvda",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "type": "company",
-      "path": "tickers/nvda.json",
-      "icon": "https://logo.clearbit.com/nvidia.com",
       "count": 1
     },
     {
@@ -165,22 +181,6 @@
       "name": "Oil",
       "type": "commodity",
       "path": "tickers/oil.json",
-      "icon": "",
-      "count": 1
-    },
-    {
-      "id": "mstr",
-      "symbol": "MSTR",
-      "name": "Strategy",
-      "type": "company",
-      "path": "tickers/mstr.json",
-      "icon": "https://logo.clearbit.com/strategy.com",
-      "count": 1
-    },
-    {
-      "id": "etf",
-      "name": "ETF",
-      "type": "topic",
       "icon": "",
       "count": 1
     }

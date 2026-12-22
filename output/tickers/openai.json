@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22T12:16:01.498Z",
+  "updated_at": "2026-12-22T12:31:03.507Z",
   "id": "openai",
   "symbol": "OPENAI",
   "name": "OpenAI",
   "type": "company",
-  "total": 4,
+  "total": 6,
   "articles": [
     {
       "id": "2568f3332ed4d80fc79b49ebbc2de68f",
@@ -48,22 +48,6 @@
       "published_at": "2026-12-22T12:00:01.000Z",
       "related": [
         {
-          "id": "639ad5ee4c9025cb2d80ac687e5c9939",
-          "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-          "image": "https://image.cnbcfm.com/api/v1/image/108575751-1797886253790-Altman_Amodei.jpg?v=1797890308&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-21T22:51:35.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/639ad5ee4c9025cb2d80ac687e5c9939.json"
-        },
-        {
           "id": "2750840b52ac4ace77e2af387a988a0f",
           "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
           "image": "https://image.cnbcfm.com/api/v1/image/108360206-1797862671684-108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1797862682&w=1920&h=1080",
@@ -112,147 +96,39 @@
           "path": "articles/dbb274ed06908aaced8646bee6f4c4e5.json"
         },
         {
-          "id": "e17aee936257f254069251b2c7bff005",
-          "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-          "image": "",
+          "id": "91f0f5c5a89248a5c5bbc2537d172025",
+          "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg@png",
           "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-21T10:02:30.000Z",
+          "published_at": "2026-12-21T09:50:01.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/e17aee936257f254069251b2c7bff005.json"
+          "path": "articles/91f0f5c5a89248a5c5bbc2537d172025.json"
+        },
+        {
+          "id": "848bcaba0b490aff25a044002ca6fe33",
+          "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-claude-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-18T13:07:43.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/848bcaba0b490aff25a044002ca6fe33.json"
         }
       ],
       "path": "articles/2568f3332ed4d80fc79b49ebbc2de68f.json"
-    },
-    {
-      "id": "639ad5ee4c9025cb2d80ac687e5c9939",
-      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-      "description": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-      "reading_time_minutes": 1,
-      "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575751-1797886253790-Altman_Amodei.jpg?v=1797890308&w=1920&h=1080",
-      "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
-      },
-      "category": "stocks",
-      "entities": [
-        {
-          "id": "openai",
-          "symbol": "OPENAI",
-          "name": "OpenAI",
-          "type": "company",
-          "path": "tickers/openai.json",
-          "icon": ""
-        },
-        {
-          "id": "anthropic",
-          "symbol": "ANTHROPIC",
-          "name": "Anthropic",
-          "type": "company",
-          "path": "tickers/anthropic.json",
-          "icon": ""
-        },
-        {
-          "id": "ai",
-          "name": "AI",
-          "type": "topic",
-          "icon": ""
-        }
-      ],
-      "published_at": "2026-12-21T22:51:35.000Z",
-      "related": [
-        {
-          "id": "2568f3332ed4d80fc79b49ebbc2de68f",
-          "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-          "image": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-22T12:00:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/2568f3332ed4d80fc79b49ebbc2de68f.json"
-        },
-        {
-          "id": "a968b9bae3b35e6636f34b40b4918bcf",
-          "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies ",
-          "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-21T14:37:49.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/a968b9bae3b35e6636f34b40b4918bcf.json"
-        },
-        {
-          "id": "dbb274ed06908aaced8646bee6f4c4e5",
-          "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-          "image": "https://image.cnbcfm.com/api/v1/image/108556476-1795186493317-gettyimages-2305372520-AFP_D8394NF.jpeg?v=1795186549&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-21T13:15:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/dbb274ed06908aaced8646bee6f4c4e5.json"
-        },
-        {
-          "id": "2750840b52ac4ace77e2af387a988a0f",
-          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "image": "https://image.cnbcfm.com/api/v1/image/108360206-1797862671684-108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1797862682&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-21T12:26:24.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/2750840b52ac4ace77e2af387a988a0f.json"
-        },
-        {
-          "id": "e17aee936257f254069251b2c7bff005",
-          "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-          "image": "",
-          "source": {
-            "id": "coindesk",
-            "name": "CoinDesk",
-            "website": "https://www.coindesk.com",
-            "icon": "https://logo.clearbit.com/coindesk.com"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-21T10:02:30.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/e17aee936257f254069251b2c7bff005.json"
-        }
-      ],
-      "path": "articles/639ad5ee4c9025cb2d80ac687e5c9939.json"
     },
     {
       "id": "a968b9bae3b35e6636f34b40b4918bcf",
@@ -282,22 +158,6 @@
       "published_at": "2026-12-21T14:37:49.000Z",
       "related": [
         {
-          "id": "639ad5ee4c9025cb2d80ac687e5c9939",
-          "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-          "image": "https://image.cnbcfm.com/api/v1/image/108575751-1797886253790-Altman_Amodei.jpg?v=1797890308&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-21T22:51:35.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/639ad5ee4c9025cb2d80ac687e5c9939.json"
-        },
-        {
           "id": "2568f3332ed4d80fc79b49ebbc2de68f",
           "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
           "image": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&w=1920&h=1080",
@@ -330,36 +190,52 @@
           "path": "articles/2750840b52ac4ace77e2af387a988a0f.json"
         },
         {
-          "id": "f1c90b3ba984e1ef3ec5b85da9de54b2",
-          "title": "Chip stocks fall after House passes bill tightening AI export controls",
-          "image": "https://image.cnbcfm.com/api/v1/image/108149105-1747878898420-Thumbnail_5.jpg?v=1747881259&w=1920&h=1080",
+          "id": "91f0f5c5a89248a5c5bbc2537d172025",
+          "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-22T11:09:38.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-21T09:50:01.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 50,
-          "path": "articles/f1c90b3ba984e1ef3ec5b85da9de54b2.json"
+          "breaking_score": 0,
+          "path": "articles/91f0f5c5a89248a5c5bbc2537d172025.json"
         },
         {
-          "id": "c47684210ee82ee1cf94f19c76cc1dbd",
-          "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-          "image": "https://image.cnbcfm.com/api/v1/image/108575457-1797863540628-gettyimages-2212010457-AFP_43VN24T.jpeg?v=1797863741&w=1920&h=1080",
+          "id": "4eba8ad21b46b5250f7544286615b173",
+          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-22T09:23:27.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-16T20:36:03.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 60,
-          "path": "articles/c47684210ee82ee1cf94f19c76cc1dbd.json"
+          "breaking_score": 0,
+          "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
+        },
+        {
+          "id": "c1ace0033f7a01a8f353e06abccf9634",
+          "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T22:15:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
         }
       ],
       "path": "articles/a968b9bae3b35e6636f34b40b4918bcf.json"
@@ -414,20 +290,20 @@
           "path": "articles/2568f3332ed4d80fc79b49ebbc2de68f.json"
         },
         {
-          "id": "639ad5ee4c9025cb2d80ac687e5c9939",
-          "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-          "image": "https://image.cnbcfm.com/api/v1/image/108575751-1797886253790-Altman_Amodei.jpg?v=1797890308&w=1920&h=1080",
+          "id": "91f0f5c5a89248a5c5bbc2537d172025",
+          "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-21T22:51:35.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-21T09:50:01.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/639ad5ee4c9025cb2d80ac687e5c9939.json"
+          "path": "articles/91f0f5c5a89248a5c5bbc2537d172025.json"
         },
         {
           "id": "a968b9bae3b35e6636f34b40b4918bcf",
@@ -446,39 +322,383 @@
           "path": "articles/a968b9bae3b35e6636f34b40b4918bcf.json"
         },
         {
-          "id": "c47684210ee82ee1cf94f19c76cc1dbd",
-          "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-          "image": "https://image.cnbcfm.com/api/v1/image/108575457-1797863540628-gettyimages-2212010457-AFP_43VN24T.jpeg?v=1797863741&w=1920&h=1080",
+          "id": "4eba8ad21b46b5250f7544286615b173",
+          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-22T09:23:27.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 60,
-          "path": "articles/c47684210ee82ee1cf94f19c76cc1dbd.json"
-        },
-        {
-          "id": "99ee36f539b49d7229654b329648c9eb",
-          "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-          "image": "https://image.cnbcfm.com/api/v1/image/108139644-1746130974818-108139644-1746130763914-gettyimages-2201505679-ALEXA_AI_UNVEILING.jpeg?v=1770336978&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-22T00:32:05.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-16T20:36:03.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/99ee36f539b49d7229654b329648c9eb.json"
+          "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
+        },
+        {
+          "id": "c1ace0033f7a01a8f353e06abccf9634",
+          "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T22:15:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
         }
       ],
       "path": "articles/2750840b52ac4ace77e2af387a988a0f.json"
+    },
+    {
+      "id": "91f0f5c5a89248a5c5bbc2537d172025",
+      "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+      "description": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "openai",
+          "symbol": "OPENAI",
+          "name": "OpenAI",
+          "type": "company",
+          "path": "tickers/openai.json",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-21T09:50:01.000Z",
+      "related": [
+        {
+          "id": "2750840b52ac4ace77e2af387a988a0f",
+          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+          "image": "https://image.cnbcfm.com/api/v1/image/108360206-1797862671684-108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1797862682&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-21T12:26:24.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2750840b52ac4ace77e2af387a988a0f.json"
+        },
+        {
+          "id": "4eba8ad21b46b5250f7544286615b173",
+          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T20:36:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
+        },
+        {
+          "id": "c1ace0033f7a01a8f353e06abccf9634",
+          "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T22:15:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
+        },
+        {
+          "id": "2568f3332ed4d80fc79b49ebbc2de68f",
+          "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+          "image": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T12:00:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2568f3332ed4d80fc79b49ebbc2de68f.json"
+        },
+        {
+          "id": "a968b9bae3b35e6636f34b40b4918bcf",
+          "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies ",
+          "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-21T14:37:49.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/a968b9bae3b35e6636f34b40b4918bcf.json"
+        }
+      ],
+      "path": "articles/91f0f5c5a89248a5c5bbc2537d172025.json"
+    },
+    {
+      "id": "c1ace0033f7a01a8f353e06abccf9634",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "description": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "openai",
+          "symbol": "OPENAI",
+          "name": "OpenAI",
+          "type": "company",
+          "path": "tickers/openai.json",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-16T22:15:02.000Z",
+      "related": [
+        {
+          "id": "91f0f5c5a89248a5c5bbc2537d172025",
+          "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-21T09:50:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/91f0f5c5a89248a5c5bbc2537d172025.json"
+        },
+        {
+          "id": "4eba8ad21b46b5250f7544286615b173",
+          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-16T20:36:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
+        },
+        {
+          "id": "2568f3332ed4d80fc79b49ebbc2de68f",
+          "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+          "image": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T12:00:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2568f3332ed4d80fc79b49ebbc2de68f.json"
+        },
+        {
+          "id": "a968b9bae3b35e6636f34b40b4918bcf",
+          "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies ",
+          "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-21T14:37:49.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/a968b9bae3b35e6636f34b40b4918bcf.json"
+        },
+        {
+          "id": "2750840b52ac4ace77e2af387a988a0f",
+          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+          "image": "https://image.cnbcfm.com/api/v1/image/108360206-1797862671684-108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1797862682&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-21T12:26:24.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2750840b52ac4ace77e2af387a988a0f.json"
+        }
+      ],
+      "path": "articles/c1ace0033f7a01a8f353e06abccf9634.json"
+    },
+    {
+      "id": "4eba8ad21b46b5250f7544286615b173",
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "description": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "btc",
+          "symbol": "BTC",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "path": "tickers/btc.json",
+          "icon": "https://assets.coincap.io/assets/icons/btc@2x.png"
+        },
+        {
+          "id": "openai",
+          "symbol": "OPENAI",
+          "name": "OpenAI",
+          "type": "company",
+          "path": "tickers/openai.json",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-16T20:36:03.000Z",
+      "related": [
+        {
+          "id": "72d9c48f209a2740659f31504ab61efd",
+          "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T16:26:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/72d9c48f209a2740659f31504ab61efd.json"
+        },
+        {
+          "id": "91f0f5c5a89248a5c5bbc2537d172025",
+          "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-21T09:50:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/91f0f5c5a89248a5c5bbc2537d172025.json"
+        },
+        {
+          "id": "0a0523dab4feafbce4c405514096b905",
+          "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-18T12:55:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0a0523dab4feafbce4c405514096b905.json"
+        },
+        {
+          "id": "b9ef7d117f5d0c5c2cf1e4a5f7e4ca56",
+          "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-17T15:27:34.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b9ef7d117f5d0c5c2cf1e4a5f7e4ca56.json"
+        },
+        {
+          "id": "ce1f0b0c4d645666f36a5a58027e305f",
+          "title": "Top 10 Best-Performing Crypto Assets of 2026",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bull-bear-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-21T19:01:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/ce1f0b0c4d645666f36a5a58027e305f.json"
+        }
+      ],
+      "path": "articles/4eba8ad21b46b5250f7544286615b173.json"
     }
   ]
 }

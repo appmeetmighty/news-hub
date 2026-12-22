@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-22T12:01:11.662Z",
+  "updated_at": "2026-12-22T12:16:01.505Z",
   "total": 22,
   "entities": [
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "type": "topic",
+      "icon": "",
+      "count": 25
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "type": "topic",
+      "icon": "",
+      "count": 17
+    },
     {
       "id": "btc",
       "symbol": "BTC",
@@ -9,28 +23,14 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 32
-    },
-    {
-      "id": "regulation",
-      "name": "Regulation",
-      "type": "topic",
-      "icon": "",
-      "count": 27
-    },
-    {
-      "id": "ai",
-      "name": "AI",
-      "type": "topic",
-      "icon": "",
-      "count": 26
+      "count": 17
     },
     {
       "id": "crypto",
       "name": "Crypto",
       "type": "topic",
       "icon": "",
-      "count": 25
+      "count": 11
     },
     {
       "id": "eth",
@@ -39,7 +39,7 @@
       "type": "crypto",
       "path": "tickers/eth.json",
       "icon": "https://assets.coincap.io/assets/icons/eth@2x.png",
-      "count": 9
+      "count": 5
     },
     {
       "id": "openai",
@@ -48,16 +48,7 @@
       "type": "company",
       "path": "tickers/openai.json",
       "icon": "",
-      "count": 6
-    },
-    {
-      "id": "nvda",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "type": "company",
-      "path": "tickers/nvda.json",
-      "icon": "https://logo.clearbit.com/nvidia.com",
-      "count": 6
+      "count": 4
     },
     {
       "id": "anthropic",
@@ -66,43 +57,18 @@
       "type": "company",
       "path": "tickers/anthropic.json",
       "icon": "",
-      "count": 5
+      "count": 4
     },
     {
       "id": "stablecoin",
       "name": "Stablecoin",
       "type": "topic",
       "icon": "",
-      "count": 4
-    },
-    {
-      "id": "msft",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "type": "company",
-      "path": "tickers/msft.json",
-      "icon": "https://logo.clearbit.com/microsoft.com",
-      "count": 4
-    },
-    {
-      "id": "mstr",
-      "symbol": "MSTR",
-      "name": "Strategy",
-      "type": "company",
-      "path": "tickers/mstr.json",
-      "icon": "https://logo.clearbit.com/strategy.com",
-      "count": 4
+      "count": 3
     },
     {
       "id": "blockchain",
       "name": "Blockchain",
-      "type": "topic",
-      "icon": "",
-      "count": 3
-    },
-    {
-      "id": "defi",
-      "name": "DeFi",
       "type": "topic",
       "icon": "",
       "count": 3
@@ -126,11 +92,20 @@
       "count": 2
     },
     {
-      "id": "etf",
-      "name": "ETF",
+      "id": "msft",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "type": "company",
+      "path": "tickers/msft.json",
+      "icon": "https://logo.clearbit.com/microsoft.com",
+      "count": 2
+    },
+    {
+      "id": "defi",
+      "name": "DeFi",
       "type": "topic",
       "icon": "",
-      "count": 2
+      "count": 1
     },
     {
       "id": "web3",
@@ -146,6 +121,15 @@
       "type": "company",
       "path": "tickers/spacex.json",
       "icon": "",
+      "count": 1
+    },
+    {
+      "id": "nvda",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "type": "company",
+      "path": "tickers/nvda.json",
+      "icon": "https://logo.clearbit.com/nvidia.com",
       "count": 1
     },
     {
@@ -181,6 +165,22 @@
       "name": "Oil",
       "type": "commodity",
       "path": "tickers/oil.json",
+      "icon": "",
+      "count": 1
+    },
+    {
+      "id": "mstr",
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "type": "company",
+      "path": "tickers/mstr.json",
+      "icon": "https://logo.clearbit.com/strategy.com",
+      "count": 1
+    },
+    {
+      "id": "etf",
+      "name": "ETF",
+      "type": "topic",
       "icon": "",
       "count": 1
     }

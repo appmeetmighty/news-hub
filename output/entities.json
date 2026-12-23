@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-23T13:15:48.923Z",
+  "updated_at": "2026-12-23T13:31:00.912Z",
   "total": 23,
   "entities": [
+    {
+      "id": "crypto",
+      "name": "Crypto",
+      "type": "topic",
+      "icon": "",
+      "count": 33
+    },
     {
       "id": "btc",
       "symbol": "BTC",
@@ -9,13 +16,6 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 33
-    },
-    {
-      "id": "crypto",
-      "name": "Crypto",
-      "type": "topic",
-      "icon": "",
       "count": 33
     },
     {
@@ -30,7 +30,7 @@
       "name": "AI",
       "type": "topic",
       "icon": "",
-      "count": 25
+      "count": 24
     },
     {
       "id": "anthropic",
@@ -73,7 +73,16 @@
       "type": "company",
       "path": "tickers/openai.json",
       "icon": "",
-      "count": 5
+      "count": 4
+    },
+    {
+      "id": "spacex",
+      "symbol": "SPACEX",
+      "name": "SpaceX",
+      "type": "company",
+      "path": "tickers/spacex.json",
+      "icon": "",
+      "count": 3
     },
     {
       "id": "mining",
@@ -86,15 +95,6 @@
       "id": "defi",
       "name": "DeFi",
       "type": "topic",
-      "icon": "",
-      "count": 3
-    },
-    {
-      "id": "spacex",
-      "symbol": "SPACEX",
-      "name": "SpaceX",
-      "type": "company",
-      "path": "tickers/spacex.json",
       "icon": "",
       "count": 3
     },

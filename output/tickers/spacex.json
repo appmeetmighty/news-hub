@@ -1,11 +1,145 @@
 {
-  "updated_at": "2026-12-23T00:15:47.338Z",
+  "updated_at": "2026-12-23T00:31:04.846Z",
   "id": "spacex",
   "symbol": "SPACEX",
   "name": "SpaceX",
   "type": "company",
-  "total": 3,
+  "total": 4,
   "articles": [
+    {
+      "id": "b86a47e57c8fbc6edc32e182500e04b5",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "description": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "aapl",
+          "symbol": "AAPL",
+          "name": "Apple",
+          "type": "company",
+          "path": "tickers/aapl.json",
+          "icon": "https://logo.clearbit.com/apple.com"
+        },
+        {
+          "id": "amzn",
+          "symbol": "AMZN",
+          "name": "Amazon",
+          "type": "company",
+          "path": "tickers/amzn.json",
+          "icon": "https://logo.clearbit.com/amazon.com"
+        },
+        {
+          "id": "anthropic",
+          "symbol": "ANTHROPIC",
+          "name": "Anthropic",
+          "type": "company",
+          "path": "tickers/anthropic.json",
+          "icon": ""
+        },
+        {
+          "id": "spacex",
+          "symbol": "SPACEX",
+          "name": "SpaceX",
+          "type": "company",
+          "path": "tickers/spacex.json",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-22T23:56:51.000Z",
+      "related": [
+        {
+          "id": "36f3bbf3205f979e5c211c40c710c8a1",
+          "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+          "image": "https://image.cnbcfm.com/api/v1/image/108576416-1797968803874-Screenshot_2026-12-22_at_24532_PM.png?v=1797968941&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T21:20:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/36f3bbf3205f979e5c211c40c710c8a1.json"
+        },
+        {
+          "id": "e880c4db92d398b18f9637ff0879ffd8",
+          "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+          "image": "https://image.cnbcfm.com/api/v1/image/108330943-1783355527009-gettyimages-2284348424-AFP_B9DT442.jpeg?v=1783355564&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T16:46:50.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/e880c4db92d398b18f9637ff0879ffd8.json"
+        },
+        {
+          "id": "d9656ce1c0fafb24a3a4c248d86eeedd",
+          "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+          "image": "https://image.cnbcfm.com/api/v1/image/108551965-1794838276373-gettyimages-2305307388-vcg111682496861.jpeg?v=1794838318&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T14:56:38.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/d9656ce1c0fafb24a3a4c248d86eeedd.json"
+        },
+        {
+          "id": "2568f3332ed4d80fc79b49ebbc2de68f",
+          "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+          "image": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T12:54:40.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/2568f3332ed4d80fc79b49ebbc2de68f.json"
+        },
+        {
+          "id": "99ee36f539b49d7229654b329648c9eb",
+          "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "image": "https://image.cnbcfm.com/api/v1/image/108139644-1746130974818-108139644-1746130763914-gettyimages-2201505679-ALEXA_AI_UNVEILING.jpeg?v=1770336978&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T00:32:05.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/99ee36f539b49d7229654b329648c9eb.json"
+        }
+      ],
+      "path": "articles/b86a47e57c8fbc6edc32e182500e04b5.json"
+    },
     {
       "id": "36f3bbf3205f979e5c211c40c710c8a1",
       "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
@@ -66,6 +200,22 @@
           "path": "articles/d9656ce1c0fafb24a3a4c248d86eeedd.json"
         },
         {
+          "id": "b86a47e57c8fbc6edc32e182500e04b5",
+          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+          "image": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T23:56:51.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b86a47e57c8fbc6edc32e182500e04b5.json"
+        },
+        {
           "id": "928897054a0b64ce1588fb69dac0a793",
           "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
           "image": "https://image.cnbcfm.com/api/v1/image/108576301-1797958083262-Israel_Trump.jpg?v=1797958182&w=1920&h=1080",
@@ -82,9 +232,9 @@
           "path": "articles/928897054a0b64ce1588fb69dac0a793.json"
         },
         {
-          "id": "13d902c69b8a74054a808a378837cd65",
-          "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-          "image": "https://image.cnbcfm.com/api/v1/image/108571545-1797397509362-gettyimages-2207175516-img_0713.jpeg?v=1797914056&w=1920&h=1080",
+          "id": "952160c1973f4bcb8e3158f7c28539d7",
+          "title": "Cramer's lightning round: Buy IBM",
+          "image": "https://image.cnbcfm.com/api/v1/image/108437537-1792505935354-gettyimages-2285488530-US_STOCKS.jpeg?v=1792505956&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -92,26 +242,10 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-22T23:45:21.000Z",
+          "published_at": "2026-12-22T23:55:01.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/13d902c69b8a74054a808a378837cd65.json"
-        },
-        {
-          "id": "f2a015497c8853337decacec275e7881",
-          "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-          "image": "https://image.cnbcfm.com/api/v1/image/108561747-1796152380599-108561747-1796152324907-gettyimages-2307232391-AFP_D97T7NU.jpg?v=1797980425&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-22T23:24:32.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/f2a015497c8853337decacec275e7881.json"
+          "path": "articles/952160c1973f4bcb8e3158f7c28539d7.json"
         }
       ],
       "path": "articles/36f3bbf3205f979e5c211c40c710c8a1.json"
@@ -176,6 +310,22 @@
           "path": "articles/36f3bbf3205f979e5c211c40c710c8a1.json"
         },
         {
+          "id": "b86a47e57c8fbc6edc32e182500e04b5",
+          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+          "image": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T23:56:51.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b86a47e57c8fbc6edc32e182500e04b5.json"
+        },
+        {
           "id": "15d9c8e7584de41654175575547f39ff",
           "title": "Trump leaves open whether he’ll sign AI chip export control bill",
           "image": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
@@ -206,22 +356,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/928897054a0b64ce1588fb69dac0a793.json"
-        },
-        {
-          "id": "690647affe1b7415fb6f448e48b383f2",
-          "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-          "image": "https://image.cnbcfm.com/api/v1/image/107113455-NUP_198430_00728r.jpg?v=1697496177&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-22T23:12:44.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/690647affe1b7415fb6f448e48b383f2.json"
         }
       ],
       "path": "articles/e880c4db92d398b18f9637ff0879ffd8.json"
@@ -286,6 +420,22 @@
           "path": "articles/36f3bbf3205f979e5c211c40c710c8a1.json"
         },
         {
+          "id": "b86a47e57c8fbc6edc32e182500e04b5",
+          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+          "image": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-22T23:56:51.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/b86a47e57c8fbc6edc32e182500e04b5.json"
+        },
+        {
           "id": "15d9c8e7584de41654175575547f39ff",
           "title": "Trump leaves open whether he’ll sign AI chip export control bill",
           "image": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
@@ -316,22 +466,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/928897054a0b64ce1588fb69dac0a793.json"
-        },
-        {
-          "id": "13d902c69b8a74054a808a378837cd65",
-          "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-          "image": "https://image.cnbcfm.com/api/v1/image/108571545-1797397509362-gettyimages-2207175516-img_0713.jpeg?v=1797914056&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-22T23:45:21.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/13d902c69b8a74054a808a378837cd65.json"
         }
       ],
       "path": "articles/d9656ce1c0fafb24a3a4c248d86eeedd.json"

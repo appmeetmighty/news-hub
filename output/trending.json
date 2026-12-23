@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T04:45:45.922Z",
+  "updated_at": "2026-12-23T05:01:27.213Z",
   "articles": {
-    "generated_at": "2026-12-23T04:45:45.922Z",
+    "generated_at": "2026-12-23T05:01:27.213Z",
     "topics": [
       {
         "id": "crypto",
@@ -455,8 +455,22 @@
         "name": "AI",
         "type": "topic",
         "icon": "",
-        "count": 24,
+        "count": 25,
         "articles": [
+          {
+            "id": "7ecc2cd9b172c950e4d7ff1f979ea4ea",
+            "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+            "image": "https://image.cnbcfm.com/api/v1/image/108410314-1792006490122-gettyimages-2297502760-boivin-photoill261001_npTPF.jpeg?v=1792024446&w=1920&h=1080",
+            "source": {
+              "id": "cnbc",
+              "name": "CNBC",
+              "website": "https://www.cnbc.com",
+              "icon": "https://logo.clearbit.com/cnbc.com"
+            },
+            "category": "stocks",
+            "published_at": "2026-12-23T04:45:19.000Z",
+            "path": "articles/7ecc2cd9b172c950e4d7ff1f979ea4ea.json"
+          },
           {
             "id": "50d5638740eb74e96b5eff47e62f453a",
             "title": "Governments take services offline as AI hackers threaten Christmas",
@@ -582,20 +596,6 @@
             "category": "crypto",
             "published_at": "2026-12-22T17:01:03.000Z",
             "path": "articles/c846a505d4b7f8b38aa3ce0a7a3d1e28.json"
-          },
-          {
-            "id": "3d18d2c522ff9cea4f472d381a9ff719",
-            "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-            "image": "https://image.cnbcfm.com/api/v1/image/108575748-1797885925638-gettyimages-2271672785-GERMANY_HANNOVER.jpeg?v=1797886074&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-22T16:32:32.000Z",
-            "path": "articles/3d18d2c522ff9cea4f472d381a9ff719.json"
           }
         ]
       },
@@ -1014,6 +1014,71 @@
         ]
       },
       {
+        "id": "openai",
+        "name": "OpenAI",
+        "type": "company",
+        "icon": "",
+        "count": 4,
+        "articles": [
+          {
+            "id": "7ecc2cd9b172c950e4d7ff1f979ea4ea",
+            "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+            "image": "https://image.cnbcfm.com/api/v1/image/108410314-1792006490122-gettyimages-2297502760-boivin-photoill261001_npTPF.jpeg?v=1792024446&w=1920&h=1080",
+            "source": {
+              "id": "cnbc",
+              "name": "CNBC",
+              "website": "https://www.cnbc.com",
+              "icon": "https://logo.clearbit.com/cnbc.com"
+            },
+            "category": "stocks",
+            "published_at": "2026-12-23T04:45:19.000Z",
+            "path": "articles/7ecc2cd9b172c950e4d7ff1f979ea4ea.json"
+          },
+          {
+            "id": "541f483127468d8ffbeeaf59ec226c6f",
+            "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+            "image": "",
+            "source": {
+              "id": "coindesk",
+              "name": "CoinDesk",
+              "website": "https://www.coindesk.com",
+              "icon": "https://logo.clearbit.com/coindesk.com"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-22T22:04:29.000Z",
+            "path": "articles/541f483127468d8ffbeeaf59ec226c6f.json"
+          },
+          {
+            "id": "2568f3332ed4d80fc79b49ebbc2de68f",
+            "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+            "image": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&w=1920&h=1080",
+            "source": {
+              "id": "cnbc",
+              "name": "CNBC",
+              "website": "https://www.cnbc.com",
+              "icon": "https://logo.clearbit.com/cnbc.com"
+            },
+            "category": "stocks",
+            "published_at": "2026-12-22T12:54:40.000Z",
+            "path": "articles/2568f3332ed4d80fc79b49ebbc2de68f.json"
+          },
+          {
+            "id": "91f0f5c5a89248a5c5bbc2537d172025",
+            "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg@png",
+            "source": {
+              "id": "decrypt",
+              "name": "Decrypt",
+              "website": "https://decrypt.co",
+              "icon": "https://logo.clearbit.com/decrypt.co"
+            },
+            "category": "crypto",
+            "published_at": "2026-12-21T09:50:01.000Z",
+            "path": "articles/91f0f5c5a89248a5c5bbc2537d172025.json"
+          }
+        ]
+      },
+      {
         "id": "spacex",
         "name": "SpaceX",
         "type": "company",
@@ -1177,57 +1242,6 @@
             "category": "crypto",
             "published_at": "2026-12-17T18:46:03.000Z",
             "path": "articles/e9f085d83028678ab45d9da1496bf44b.json"
-          }
-        ]
-      },
-      {
-        "id": "openai",
-        "name": "OpenAI",
-        "type": "company",
-        "icon": "",
-        "count": 3,
-        "articles": [
-          {
-            "id": "541f483127468d8ffbeeaf59ec226c6f",
-            "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-            "image": "",
-            "source": {
-              "id": "coindesk",
-              "name": "CoinDesk",
-              "website": "https://www.coindesk.com",
-              "icon": "https://logo.clearbit.com/coindesk.com"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-22T22:04:29.000Z",
-            "path": "articles/541f483127468d8ffbeeaf59ec226c6f.json"
-          },
-          {
-            "id": "2568f3332ed4d80fc79b49ebbc2de68f",
-            "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-            "image": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&w=1920&h=1080",
-            "source": {
-              "id": "cnbc",
-              "name": "CNBC",
-              "website": "https://www.cnbc.com",
-              "icon": "https://logo.clearbit.com/cnbc.com"
-            },
-            "category": "stocks",
-            "published_at": "2026-12-22T12:54:40.000Z",
-            "path": "articles/2568f3332ed4d80fc79b49ebbc2de68f.json"
-          },
-          {
-            "id": "91f0f5c5a89248a5c5bbc2537d172025",
-            "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
-            "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg@png",
-            "source": {
-              "id": "decrypt",
-              "name": "Decrypt",
-              "website": "https://decrypt.co",
-              "icon": "https://logo.clearbit.com/decrypt.co"
-            },
-            "category": "crypto",
-            "published_at": "2026-12-21T09:50:01.000Z",
-            "path": "articles/91f0f5c5a89248a5c5bbc2537d172025.json"
           }
         ]
       },

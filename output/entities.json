@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-23T10:31:00.920Z",
+  "updated_at": "2026-12-23T10:45:52.990Z",
   "total": 23,
   "entities": [
+    {
+      "id": "btc",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "type": "crypto",
+      "path": "tickers/btc.json",
+      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
+      "count": 33
+    },
     {
       "id": "crypto",
       "name": "Crypto",
@@ -10,20 +19,11 @@
       "count": 33
     },
     {
-      "id": "btc",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "type": "crypto",
-      "path": "tickers/btc.json",
-      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 32
-    },
-    {
       "id": "ai",
       "name": "AI",
       "type": "topic",
       "icon": "",
-      "count": 26
+      "count": 27
     },
     {
       "id": "regulation",
@@ -48,7 +48,7 @@
       "type": "company",
       "path": "tickers/anthropic.json",
       "icon": "",
-      "count": 8
+      "count": 9
     },
     {
       "id": "stablecoin",

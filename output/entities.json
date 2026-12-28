@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T22:01:10.598Z",
-  "total": 19,
+  "updated_at": "2026-12-28T22:16:06.806Z",
+  "total": 21,
   "entities": [
     {
       "id": "btc",
@@ -126,9 +126,20 @@
       "count": 2
     },
     {
-      "id": "etf",
-      "name": "ETF",
-      "type": "topic",
+      "id": "googl",
+      "symbol": "GOOGL",
+      "name": "Google",
+      "type": "company",
+      "path": "tickers/googl.json",
+      "icon": "https://logo.clearbit.com/google.com",
+      "count": 1
+    },
+    {
+      "id": "gemini",
+      "symbol": "GEMINI",
+      "name": "Gemini",
+      "type": "company",
+      "path": "tickers/gemini.json",
       "icon": "",
       "count": 1
     },
@@ -142,6 +153,13 @@
     {
       "id": "web3",
       "name": "Web3",
+      "type": "topic",
+      "icon": "",
+      "count": 1
+    },
+    {
+      "id": "etf",
+      "name": "ETF",
       "type": "topic",
       "icon": "",
       "count": 1

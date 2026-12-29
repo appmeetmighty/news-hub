@@ -1,11 +1,135 @@
 {
-  "updated_at": "2026-12-29T16:31:01.377Z",
+  "updated_at": "2026-12-29T16:45:50.497Z",
   "id": "gemini",
   "symbol": "GEMINI",
   "name": "Gemini",
   "type": "company",
-  "total": 1,
+  "total": 2,
   "articles": [
+    {
+      "id": "90cba5052731e4423bcb4d737fc24863",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "googl",
+          "symbol": "GOOGL",
+          "name": "Google",
+          "type": "company",
+          "path": "tickers/googl.json",
+          "icon": "https://logo.clearbit.com/google.com"
+        },
+        {
+          "id": "gemini",
+          "symbol": "GEMINI",
+          "name": "Gemini",
+          "type": "company",
+          "path": "tickers/gemini.json",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-29T16:11:44.000Z",
+      "related": [
+        {
+          "id": "982fbfec4ddc407434a27ebbd21f867e",
+          "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-google-3-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-28T22:12:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/982fbfec4ddc407434a27ebbd21f867e.json"
+        },
+        {
+          "id": "4e58185d9eeafb9fb0870b02883fc8ca",
+          "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+          "image": "https://image.cnbcfm.com/api/v1/image/108556053-1795128045103-gettyimages-2305372223-AFP_D8394NH.jpeg?v=1795128098&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-29T16:16:00.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/4e58185d9eeafb9fb0870b02883fc8ca.json"
+        },
+        {
+          "id": "1f59f713dd2df3caacd1fbccad20d459",
+          "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+          "image": "https://image.cnbcfm.com/api/v1/image/108383342-1791581771772-Untitled-1.jpg?v=1791581785&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-29T16:12:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/1f59f713dd2df3caacd1fbccad20d459.json"
+        },
+        {
+          "id": "de1ce4d5353eda4e17d59d9f74fb5e78",
+          "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+          "image": "https://image.cnbcfm.com/api/v1/image/108577853-david_Levine_3.jpg?v=1798482498&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-29T14:59:51.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/de1ce4d5353eda4e17d59d9f74fb5e78.json"
+        },
+        {
+          "id": "78c1c1356795cd5c2cacb6d8b0184905",
+          "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+          "image": "https://image.cnbcfm.com/api/v1/image/108476443-1793217956563-gettyimages-2301920785-KALSHI_MIDTERMS.jpeg?v=1794250769&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-29T14:51:07.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/78c1c1356795cd5c2cacb6d8b0184905.json"
+        }
+      ],
+      "path": "articles/90cba5052731e4423bcb4d737fc24863.json"
+    },
     {
       "id": "982fbfec4ddc407434a27ebbd21f867e",
       "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -41,6 +165,22 @@
       ],
       "published_at": "2026-12-28T22:12:01.000Z",
       "related": [
+        {
+          "id": "90cba5052731e4423bcb4d737fc24863",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-29T16:11:44.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/90cba5052731e4423bcb4d737fc24863.json"
+        },
         {
           "id": "4e58185d9eeafb9fb0870b02883fc8ca",
           "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -90,9 +230,9 @@
           "path": "articles/4fdef9b1fcae4906101f7b7a86681cb1.json"
         },
         {
-          "id": "cc52954b59c9f02d516942ea64abd0db",
-          "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/us-capitol-decrypt-style-02-gID_7.jpg@png",
+          "id": "570db6cad935c3095b4c9856e8de006a",
+          "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/tom-lee-decrypt-style-gID_7.jpg@png",
           "source": {
             "id": "decrypt",
             "name": "Decrypt",
@@ -100,26 +240,10 @@
             "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-29T12:01:46.000Z",
+          "published_at": "2026-12-29T16:34:37.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/cc52954b59c9f02d516942ea64abd0db.json"
-        },
-        {
-          "id": "c8e75aa34d28020599525d388efe8b79",
-          "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/hackers-coin-gID_5-pID_4.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-29T12:01:04.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 60,
-          "path": "articles/c8e75aa34d28020599525d388efe8b79.json"
+          "path": "articles/570db6cad935c3095b4c9856e8de006a.json"
         }
       ],
       "path": "articles/982fbfec4ddc407434a27ebbd21f867e.json"

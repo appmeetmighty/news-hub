@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:31:01.378Z",
+  "updated_at": "2026-12-29T16:45:50.505Z",
   "total": 23,
   "entities": [
     {
@@ -33,19 +33,19 @@
       "count": 22
     },
     {
-      "id": "mining",
-      "name": "Mining",
-      "type": "topic",
-      "icon": "",
-      "count": 7
-    },
-    {
       "id": "eth",
       "symbol": "ETH",
       "name": "Ethereum",
       "type": "crypto",
       "path": "tickers/eth.json",
       "icon": "https://assets.coincap.io/assets/icons/eth@2x.png",
+      "count": 8
+    },
+    {
+      "id": "mining",
+      "name": "Mining",
+      "type": "topic",
+      "icon": "",
       "count": 7
     },
     {
@@ -99,6 +99,15 @@
       "count": 4
     },
     {
+      "id": "googl",
+      "symbol": "GOOGL",
+      "name": "Google",
+      "type": "company",
+      "path": "tickers/googl.json",
+      "icon": "https://logo.clearbit.com/google.com",
+      "count": 3
+    },
+    {
       "id": "gold",
       "symbol": "GOLD",
       "name": "Gold",
@@ -117,12 +126,12 @@
       "count": 3
     },
     {
-      "id": "googl",
-      "symbol": "GOOGL",
-      "name": "Google",
+      "id": "gemini",
+      "symbol": "GEMINI",
+      "name": "Gemini",
       "type": "company",
-      "path": "tickers/googl.json",
-      "icon": "https://logo.clearbit.com/google.com",
+      "path": "tickers/gemini.json",
+      "icon": "",
       "count": 2
     },
     {
@@ -163,15 +172,6 @@
       "name": "OpenAI",
       "type": "company",
       "path": "tickers/openai.json",
-      "icon": "",
-      "count": 1
-    },
-    {
-      "id": "gemini",
-      "symbol": "GEMINI",
-      "name": "Gemini",
-      "type": "company",
-      "path": "tickers/gemini.json",
       "icon": "",
       "count": 1
     },

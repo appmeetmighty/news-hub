@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:15:54.833Z",
+  "updated_at": "2026-12-30T17:31:05.842Z",
   "total": 26,
   "entities": [
     {
@@ -23,7 +23,7 @@
       "name": "Regulation",
       "type": "topic",
       "icon": "",
-      "count": 24
+      "count": 25
     },
     {
       "id": "ai",
@@ -67,6 +67,24 @@
       "count": 5
     },
     {
+      "id": "googl",
+      "symbol": "GOOGL",
+      "name": "Google",
+      "type": "company",
+      "path": "tickers/googl.json",
+      "icon": "https://logo.clearbit.com/google.com",
+      "count": 4
+    },
+    {
+      "id": "gemini",
+      "symbol": "GEMINI",
+      "name": "Gemini",
+      "type": "company",
+      "path": "tickers/gemini.json",
+      "icon": "",
+      "count": 4
+    },
+    {
       "id": "doge",
       "symbol": "DOGE",
       "name": "Dogecoin",
@@ -99,22 +117,13 @@
       "count": 3
     },
     {
-      "id": "googl",
-      "symbol": "GOOGL",
-      "name": "Google",
-      "type": "company",
-      "path": "tickers/googl.json",
-      "icon": "https://logo.clearbit.com/google.com",
-      "count": 3
-    },
-    {
-      "id": "gemini",
-      "symbol": "GEMINI",
-      "name": "Gemini",
-      "type": "company",
-      "path": "tickers/gemini.json",
+      "id": "oil",
+      "symbol": "OIL",
+      "name": "Oil",
+      "type": "commodity",
+      "path": "tickers/oil.json",
       "icon": "",
-      "count": 3
+      "count": 2
     },
     {
       "id": "nvda",
@@ -207,15 +216,6 @@
       "type": "company",
       "path": "tickers/amzn.json",
       "icon": "https://logo.clearbit.com/amazon.com",
-      "count": 1
-    },
-    {
-      "id": "oil",
-      "symbol": "OIL",
-      "name": "Oil",
-      "type": "commodity",
-      "path": "tickers/oil.json",
-      "icon": "",
       "count": 1
     }
   ]

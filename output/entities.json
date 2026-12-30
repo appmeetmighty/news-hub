@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T05:01:11.655Z",
-  "total": 24,
+  "updated_at": "2026-12-30T05:15:49.911Z",
+  "total": 22,
   "entities": [
     {
       "id": "btc",
@@ -19,15 +19,15 @@
       "count": 27
     },
     {
-      "id": "regulation",
-      "name": "Regulation",
-      "type": "topic",
-      "icon": "",
-      "count": 24
-    },
-    {
       "id": "ai",
       "name": "AI",
+      "type": "topic",
+      "icon": "",
+      "count": 23
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
       "type": "topic",
       "icon": "",
       "count": 23
@@ -42,6 +42,15 @@
       "count": 8
     },
     {
+      "id": "sol",
+      "symbol": "SOL",
+      "name": "Solana",
+      "type": "crypto",
+      "path": "tickers/sol.json",
+      "icon": "https://assets.coincap.io/assets/icons/sol@2x.png",
+      "count": 7
+    },
+    {
       "id": "anthropic",
       "symbol": "ANTHROPIC",
       "name": "Anthropic",
@@ -49,22 +58,6 @@
       "path": "tickers/anthropic.json",
       "icon": "",
       "count": 6
-    },
-    {
-      "id": "sol",
-      "symbol": "SOL",
-      "name": "Solana",
-      "type": "crypto",
-      "path": "tickers/sol.json",
-      "icon": "https://assets.coincap.io/assets/icons/sol@2x.png",
-      "count": 6
-    },
-    {
-      "id": "blockchain",
-      "name": "Blockchain",
-      "type": "topic",
-      "icon": "",
-      "count": 5
     },
     {
       "id": "stablecoin",
@@ -90,6 +83,13 @@
       "count": 4
     },
     {
+      "id": "blockchain",
+      "name": "Blockchain",
+      "type": "topic",
+      "icon": "",
+      "count": 4
+    },
+    {
       "id": "oil",
       "symbol": "OIL",
       "name": "Oil",
@@ -99,13 +99,13 @@
       "count": 4
     },
     {
-      "id": "xrp",
-      "symbol": "XRP",
-      "name": "XRP",
+      "id": "doge",
+      "symbol": "DOGE",
+      "name": "Dogecoin",
       "type": "crypto",
-      "path": "tickers/xrp.json",
-      "icon": "https://assets.coincap.io/assets/icons/xrp@2x.png",
-      "count": 4
+      "path": "tickers/doge.json",
+      "icon": "https://assets.coincap.io/assets/icons/doge@2x.png",
+      "count": 3
     },
     {
       "id": "mstr",
@@ -144,13 +144,13 @@
       "count": 3
     },
     {
-      "id": "doge",
-      "symbol": "DOGE",
-      "name": "Dogecoin",
+      "id": "xrp",
+      "symbol": "XRP",
+      "name": "XRP",
       "type": "crypto",
-      "path": "tickers/doge.json",
-      "icon": "https://assets.coincap.io/assets/icons/doge@2x.png",
-      "count": 2
+      "path": "tickers/xrp.json",
+      "icon": "https://assets.coincap.io/assets/icons/xrp@2x.png",
+      "count": 3
     },
     {
       "id": "etf",
@@ -166,20 +166,6 @@
       "type": "company",
       "path": "tickers/msft.json",
       "icon": "https://logo.clearbit.com/microsoft.com",
-      "count": 1
-    },
-    {
-      "id": "defi",
-      "name": "DeFi",
-      "type": "topic",
-      "icon": "",
-      "count": 1
-    },
-    {
-      "id": "web3",
-      "name": "Web3",
-      "type": "topic",
-      "icon": "",
       "count": 1
     },
     {

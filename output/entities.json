@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-30T19:31:03.433Z",
+  "updated_at": "2026-12-30T19:45:51.591Z",
   "total": 29,
   "entities": [
+    {
+      "id": "crypto",
+      "name": "Crypto",
+      "type": "topic",
+      "icon": "",
+      "count": 26
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "type": "topic",
+      "icon": "",
+      "count": 25
+    },
     {
       "id": "btc",
       "symbol": "BTC",
@@ -9,21 +23,7 @@
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 27
-    },
-    {
-      "id": "crypto",
-      "name": "Crypto",
-      "type": "topic",
-      "icon": "",
-      "count": 27
-    },
-    {
-      "id": "regulation",
-      "name": "Regulation",
-      "type": "topic",
-      "icon": "",
-      "count": 24
+      "count": 25
     },
     {
       "id": "ai",
@@ -33,6 +33,13 @@
       "count": 23
     },
     {
+      "id": "stablecoin",
+      "name": "Stablecoin",
+      "type": "topic",
+      "icon": "",
+      "count": 8
+    },
+    {
       "id": "sol",
       "symbol": "SOL",
       "name": "Solana",
@@ -40,13 +47,6 @@
       "path": "tickers/sol.json",
       "icon": "https://assets.coincap.io/assets/icons/sol@2x.png",
       "count": 8
-    },
-    {
-      "id": "stablecoin",
-      "name": "Stablecoin",
-      "type": "topic",
-      "icon": "",
-      "count": 7
     },
     {
       "id": "eth",
@@ -94,15 +94,15 @@
       "count": 4
     },
     {
-      "id": "mining",
-      "name": "Mining",
-      "type": "topic",
-      "icon": "",
-      "count": 4
-    },
-    {
       "id": "blockchain",
       "name": "Blockchain",
+      "type": "topic",
+      "icon": "",
+      "count": 3
+    },
+    {
+      "id": "mining",
+      "name": "Mining",
       "type": "topic",
       "icon": "",
       "count": 3
@@ -115,6 +115,24 @@
       "path": "tickers/xrp.json",
       "icon": "https://assets.coincap.io/assets/icons/xrp@2x.png",
       "count": 3
+    },
+    {
+      "id": "tsla",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "type": "company",
+      "path": "tickers/tsla.json",
+      "icon": "https://logo.clearbit.com/tesla.com",
+      "count": 2
+    },
+    {
+      "id": "spacex",
+      "symbol": "SPACEX",
+      "name": "SpaceX",
+      "type": "company",
+      "path": "tickers/spacex.json",
+      "icon": "",
+      "count": 2
     },
     {
       "id": "oil",
@@ -153,29 +171,11 @@
       "count": 1
     },
     {
-      "id": "tsla",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "type": "company",
-      "path": "tickers/tsla.json",
-      "icon": "https://logo.clearbit.com/tesla.com",
-      "count": 1
-    },
-    {
       "id": "xai",
       "symbol": "XAI",
       "name": "xAI",
       "type": "company",
       "path": "tickers/xai.json",
-      "icon": "",
-      "count": 1
-    },
-    {
-      "id": "spacex",
-      "symbol": "SPACEX",
-      "name": "SpaceX",
-      "type": "company",
-      "path": "tickers/spacex.json",
       "icon": "",
       "count": 1
     },

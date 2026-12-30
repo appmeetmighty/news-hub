@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:15:52.573Z",
+  "updated_at": "2026-12-30T18:01:10.756Z",
   "id": "spacex",
   "symbol": "SPACEX",
   "name": "SpaceX",
@@ -7,28 +7,28 @@
   "total": 1,
   "articles": [
     {
-      "id": "4e58185d9eeafb9fb0870b02883fc8ca",
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "description": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "id": "30e4d04102cec4c895398b502dc9c1d8",
+      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "description": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556053-1795128045103-gettyimages-2305372223-AFP_D8394NH.jpeg?v=1795128098&w=1920&h=1080",
+      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-spacex-gID_7.png@png",
       "source": {
-        "id": "cnbc",
-        "name": "CNBC",
-        "website": "https://www.cnbc.com",
-        "icon": "https://logo.clearbit.com/cnbc.com"
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
       },
-      "category": "stocks",
+      "category": "crypto",
       "entities": [
         {
-          "id": "googl",
-          "symbol": "GOOGL",
-          "name": "Google",
+          "id": "tsla",
+          "symbol": "TSLA",
+          "name": "Tesla",
           "type": "company",
-          "path": "tickers/googl.json",
-          "icon": "https://logo.clearbit.com/google.com"
+          "path": "tickers/tsla.json",
+          "icon": "https://logo.clearbit.com/tesla.com"
         },
         {
           "id": "anthropic",
@@ -36,6 +36,14 @@
           "name": "Anthropic",
           "type": "company",
           "path": "tickers/anthropic.json",
+          "icon": ""
+        },
+        {
+          "id": "xai",
+          "symbol": "XAI",
+          "name": "xAI",
+          "type": "company",
+          "path": "tickers/xai.json",
           "icon": ""
         },
         {
@@ -53,24 +61,8 @@
           "icon": ""
         }
       ],
-      "published_at": "2026-12-29T16:16:00.000Z",
+      "published_at": "2026-12-30T17:46:32.000Z",
       "related": [
-        {
-          "id": "90cba5052731e4423bcb4d737fc24863",
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-29T18:51:49.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/90cba5052731e4423bcb4d737fc24863.json"
-        },
         {
           "id": "742ac057bb3a6e60fc37f765a058fcb1",
           "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
@@ -86,22 +78,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/742ac057bb3a6e60fc37f765a058fcb1.json"
-        },
-        {
-          "id": "982fbfec4ddc407434a27ebbd21f867e",
-          "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-google-3-gID_7.png@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-28T22:12:01.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/982fbfec4ddc407434a27ebbd21f867e.json"
         },
         {
           "id": "a8c8660ff9ebcc2e1bcd0b85bb332b24",
@@ -120,9 +96,9 @@
           "path": "articles/a8c8660ff9ebcc2e1bcd0b85bb332b24.json"
         },
         {
-          "id": "e096d05f3dd779f642114b98b0fb2af4",
-          "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-decrypt-style-03-gID_7.jpg@png",
+          "id": "de70d12499e0e3887bc2e0a46522d7c1",
+          "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-gID_7.jpg@png",
           "source": {
             "id": "decrypt",
             "name": "Decrypt",
@@ -130,13 +106,45 @@
             "icon": "https://logo.clearbit.com/decrypt.co"
           },
           "category": "crypto",
-          "published_at": "2026-12-23T10:43:50.000Z",
+          "published_at": "2026-12-23T13:16:26.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 20,
-          "path": "articles/e096d05f3dd779f642114b98b0fb2af4.json"
+          "breaking_score": 0,
+          "path": "articles/de70d12499e0e3887bc2e0a46522d7c1.json"
+        },
+        {
+          "id": "33d8f2b445f645166d5195d87bb1c75b",
+          "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+          "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-30T10:31:09.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/33d8f2b445f645166d5195d87bb1c75b.json"
+        },
+        {
+          "id": "6c437009ddfca21766e27f333e475494",
+          "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+          "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-29T22:24:58.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/6c437009ddfca21766e27f333e475494.json"
         }
       ],
-      "path": "articles/4e58185d9eeafb9fb0870b02883fc8ca.json"
+      "path": "articles/30e4d04102cec4c895398b502dc9c1d8.json"
     }
   ]
 }

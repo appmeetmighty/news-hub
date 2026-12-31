@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T23:31:05.709Z",
+  "updated_at": "2026-12-31T23:45:49.408Z",
   "id": "oil",
   "symbol": "OIL",
   "name": "Oil",
   "type": "commodity",
-  "total": 2,
+  "total": 3,
   "articles": [
     {
       "id": "246c16624d43e333ea0eda8d4852e7cd",
@@ -48,6 +48,22 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/18ec1838910e8bb2ecf38ec01e658fcf.json"
+        },
+        {
+          "id": "037d65e03d94feba6bda37a754b7afa8",
+          "title": "The 10 Most-Hyped Crypto Projects of 2026",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-25T18:01:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/037d65e03d94feba6bda37a754b7afa8.json"
         },
         {
           "id": "3da50f884730dfbbdd41223c662519d0",
@@ -96,22 +112,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/ea084c09ac2276253c9d92ca4befe1af.json"
-        },
-        {
-          "id": "b7bf623b2b667e098e307e986a99a7d7",
-          "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-          "image": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-31T19:21:31.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/b7bf623b2b667e098e307e986a99a7d7.json"
         }
       ],
       "path": "articles/246c16624d43e333ea0eda8d4852e7cd.json"
@@ -160,6 +160,22 @@
           "path": "articles/246c16624d43e333ea0eda8d4852e7cd.json"
         },
         {
+          "id": "037d65e03d94feba6bda37a754b7afa8",
+          "title": "The 10 Most-Hyped Crypto Projects of 2026",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-25T18:01:02.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/037d65e03d94feba6bda37a754b7afa8.json"
+        },
+        {
           "id": "4778186bf649351e3ac5aa5c3c3d85a3",
           "title": "Trump hikes Canada auto tariffs to 35%",
           "image": "https://image.cnbcfm.com/api/v1/image/108579789-1798756159409-gettyimages-2208844252-CANADA-NIAGARA_FALLS-US-AUTO_IMPORTS-COUNTERMEASURES.jpeg?v=1798756290&w=1920&h=1080",
@@ -206,11 +222,53 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/92108b0703dc3b77a64daa331224b89a.json"
+        }
+      ],
+      "path": "articles/18ec1838910e8bb2ecf38ec01e658fcf.json"
+    },
+    {
+      "id": "037d65e03d94feba6bda37a754b7afa8",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "description": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg@png",
+      "source": {
+        "id": "decrypt",
+        "name": "Decrypt",
+        "website": "https://decrypt.co",
+        "icon": "https://logo.clearbit.com/decrypt.co"
+      },
+      "category": "crypto",
+      "entities": [
+        {
+          "id": "oil",
+          "symbol": "OIL",
+          "name": "Oil",
+          "type": "commodity",
+          "path": "tickers/oil.json",
+          "icon": ""
         },
         {
-          "id": "b7bf623b2b667e098e307e986a99a7d7",
-          "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-          "image": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
+          "id": "crypto",
+          "name": "Crypto",
+          "type": "topic",
+          "icon": ""
+        },
+        {
+          "id": "blockchain",
+          "name": "Blockchain",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-25T18:01:02.000Z",
+      "related": [
+        {
+          "id": "246c16624d43e333ea0eda8d4852e7cd",
+          "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+          "image": "https://image.cnbcfm.com/api/v1/image/108369309-1790685904761-gettyimages-2297099853-US_DIESEL.jpeg?v=1790685980&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -218,13 +276,77 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-31T19:21:31.000Z",
+          "published_at": "2026-12-31T20:07:56.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/b7bf623b2b667e098e307e986a99a7d7.json"
+          "path": "articles/246c16624d43e333ea0eda8d4852e7cd.json"
+        },
+        {
+          "id": "18ec1838910e8bb2ecf38ec01e658fcf",
+          "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+          "image": "https://image.cnbcfm.com/api/v1/image/108338459-1784723158512-gettyimages-2269014014-ed_602084.jpeg?v=1784723187&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-31T17:45:33.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/18ec1838910e8bb2ecf38ec01e658fcf.json"
+        },
+        {
+          "id": "bb84442f3bcf23d0737f06ee46ff7001",
+          "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/bitcoin-etf-decrypt-style-01-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-30T11:01:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/bb84442f3bcf23d0737f06ee46ff7001.json"
+        },
+        {
+          "id": "cc52954b59c9f02d516942ea64abd0db",
+          "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/us-capitol-decrypt-style-02-gID_7.jpg@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-29T12:01:46.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/cc52954b59c9f02d516942ea64abd0db.json"
+        },
+        {
+          "id": "89d5c19dac6a2ab3481610b850219c63",
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-11-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-31T18:01:03.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/89d5c19dac6a2ab3481610b850219c63.json"
         }
       ],
-      "path": "articles/18ec1838910e8bb2ecf38ec01e658fcf.json"
+      "path": "articles/037d65e03d94feba6bda37a754b7afa8.json"
     }
   ]
 }

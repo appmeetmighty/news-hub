@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T16:46:12.818Z",
+  "updated_at": "2026-12-31T17:01:09.320Z",
   "id": "googl",
   "symbol": "GOOGL",
   "name": "Google",
   "type": "company",
-  "total": 3,
+  "total": 4,
   "articles": [
     {
       "id": "2559ae9680ae5b8778fd009c77c68d9b",
@@ -47,6 +47,22 @@
       ],
       "published_at": "2026-12-30T18:24:15.000Z",
       "related": [
+        {
+          "id": "90cba5052731e4423bcb4d737fc24863",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-29T21:08:46.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/90cba5052731e4423bcb4d737fc24863.json"
+        },
         {
           "id": "982fbfec4ddc407434a27ebbd21f867e",
           "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -96,9 +112,9 @@
           "path": "articles/2f6d8490d2d5745de27052bd9c65b9da.json"
         },
         {
-          "id": "18ec1838910e8bb2ecf38ec01e658fcf",
-          "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-          "image": "https://image.cnbcfm.com/api/v1/image/108338459-1784723158512-gettyimages-2269014014-ed_602084.jpeg?v=1784723187&w=1920&h=1080",
+          "id": "0937d3257c8d4821ec66f391aa8ffccd",
+          "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+          "image": "https://image.cnbcfm.com/api/v1/image/108579424-1798686387804-gettyimages-2308257933-vcg111686904856.jpeg?v=1798686411&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -106,29 +122,137 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-31T16:41:58.000Z",
+          "published_at": "2026-12-31T16:59:59.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/18ec1838910e8bb2ecf38ec01e658fcf.json"
-        },
-        {
-          "id": "52f5bbd6ec5092740ed10952084e9031",
-          "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
-          "image": "https://image.cnbcfm.com/api/v1/image/108126999-17437959902025-04-04t194522z_1966743906_rc27rda17sjy_rtrmadp_0_usa-stocks.jpeg?v=1747687355&w=1920&h=1080",
-          "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
-          },
-          "category": "stocks",
-          "published_at": "2026-12-31T16:15:11.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/52f5bbd6ec5092740ed10952084e9031.json"
+          "path": "articles/0937d3257c8d4821ec66f391aa8ffccd.json"
         }
       ],
       "path": "articles/2559ae9680ae5b8778fd009c77c68d9b.json"
+    },
+    {
+      "id": "90cba5052731e4423bcb4d737fc24863",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "reading_time_minutes": 1,
+      "breaking_score": 0,
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+      "source": {
+        "id": "cnbc",
+        "name": "CNBC",
+        "website": "https://www.cnbc.com",
+        "icon": "https://logo.clearbit.com/cnbc.com"
+      },
+      "category": "stocks",
+      "entities": [
+        {
+          "id": "googl",
+          "symbol": "GOOGL",
+          "name": "Google",
+          "type": "company",
+          "path": "tickers/googl.json",
+          "icon": "https://logo.clearbit.com/google.com"
+        },
+        {
+          "id": "gemini",
+          "symbol": "GEMINI",
+          "name": "Gemini",
+          "type": "company",
+          "path": "tickers/gemini.json",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
+        }
+      ],
+      "published_at": "2026-12-29T21:08:46.000Z",
+      "related": [
+        {
+          "id": "2559ae9680ae5b8778fd009c77c68d9b",
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "image": "https://image.cnbcfm.com/api/v1/image/108338700-1784743358981-gettyimages-2276601971-GOOGLE_IO.jpeg?v=1784743385&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-30T18:24:15.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 15,
+          "path": "articles/2559ae9680ae5b8778fd009c77c68d9b.json"
+        },
+        {
+          "id": "1eed88be5168f4c54e8d6aa4d9552f73",
+          "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-29T20:34:57.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 40,
+          "path": "articles/1eed88be5168f4c54e8d6aa4d9552f73.json"
+        },
+        {
+          "id": "982fbfec4ddc407434a27ebbd21f867e",
+          "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-google-3-gID_7.png@png",
+          "source": {
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
+          },
+          "category": "crypto",
+          "published_at": "2026-12-28T22:12:01.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/982fbfec4ddc407434a27ebbd21f867e.json"
+        },
+        {
+          "id": "0937d3257c8d4821ec66f391aa8ffccd",
+          "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+          "image": "https://image.cnbcfm.com/api/v1/image/108579424-1798686387804-gettyimages-2308257933-vcg111686904856.jpeg?v=1798686411&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-31T16:59:59.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/0937d3257c8d4821ec66f391aa8ffccd.json"
+        },
+        {
+          "id": "b7bf623b2b667e098e307e986a99a7d7",
+          "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+          "image": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-31T16:59:16.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 20,
+          "path": "articles/b7bf623b2b667e098e307e986a99a7d7.json"
+        }
+      ],
+      "path": "articles/90cba5052731e4423bcb4d737fc24863.json"
     },
     {
       "id": "1eed88be5168f4c54e8d6aa4d9552f73",
@@ -188,6 +312,22 @@
           "path": "articles/982fbfec4ddc407434a27ebbd21f867e.json"
         },
         {
+          "id": "90cba5052731e4423bcb4d737fc24863",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-29T21:08:46.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/90cba5052731e4423bcb4d737fc24863.json"
+        },
+        {
           "id": "2559ae9680ae5b8778fd009c77c68d9b",
           "title": "Google says the Gemini hack was material. It hasn’t said why",
           "image": "https://image.cnbcfm.com/api/v1/image/108338700-1784743358981-gettyimages-2276601971-GOOGLE_IO.jpeg?v=1784743385&w=1920&h=1080",
@@ -234,22 +374,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 75,
           "path": "articles/85ff0ea0d17d9bee3267d872731dfda3.json"
-        },
-        {
-          "id": "4cc12577093e2c9128ac1e97df6f28c2",
-          "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/panic-decrypt-style-02-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-31T16:01:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/4cc12577093e2c9128ac1e97df6f28c2.json"
         }
       ],
       "path": "articles/1eed88be5168f4c54e8d6aa4d9552f73.json"
@@ -322,6 +446,22 @@
           "path": "articles/2559ae9680ae5b8778fd009c77c68d9b.json"
         },
         {
+          "id": "90cba5052731e4423bcb4d737fc24863",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+          "source": {
+            "id": "cnbc",
+            "name": "CNBC",
+            "website": "https://www.cnbc.com",
+            "icon": "https://logo.clearbit.com/cnbc.com"
+          },
+          "category": "stocks",
+          "published_at": "2026-12-29T21:08:46.000Z",
+          "reading_time_minutes": 1,
+          "breaking_score": 0,
+          "path": "articles/90cba5052731e4423bcb4d737fc24863.json"
+        },
+        {
           "id": "a8c8660ff9ebcc2e1bcd0b85bb332b24",
           "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
           "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png",
@@ -352,22 +492,6 @@
           "reading_time_minutes": 1,
           "breaking_score": 0,
           "path": "articles/4fdef9b1fcae4906101f7b7a86681cb1.json"
-        },
-        {
-          "id": "4cc12577093e2c9128ac1e97df6f28c2",
-          "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/panic-decrypt-style-02-gID_7.jpg@png",
-          "source": {
-            "id": "decrypt",
-            "name": "Decrypt",
-            "website": "https://decrypt.co",
-            "icon": "https://logo.clearbit.com/decrypt.co"
-          },
-          "category": "crypto",
-          "published_at": "2026-12-31T16:01:03.000Z",
-          "reading_time_minutes": 1,
-          "breaking_score": 0,
-          "path": "articles/4cc12577093e2c9128ac1e97df6f28c2.json"
         }
       ],
       "path": "articles/982fbfec4ddc407434a27ebbd21f867e.json"

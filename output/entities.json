@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-31T18:01:04.981Z",
+  "updated_at": "2026-12-31T18:15:47.519Z",
   "total": 27,
   "entities": [
+    {
+      "id": "crypto",
+      "name": "Crypto",
+      "type": "topic",
+      "icon": "",
+      "count": 25
+    },
     {
       "id": "regulation",
       "name": "Regulation",
@@ -10,20 +17,13 @@
       "count": 25
     },
     {
-      "id": "crypto",
-      "name": "Crypto",
-      "type": "topic",
-      "icon": "",
-      "count": 24
-    },
-    {
       "id": "btc",
       "symbol": "BTC",
       "name": "Bitcoin",
       "type": "crypto",
       "path": "tickers/btc.json",
       "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 23
+      "count": 24
     },
     {
       "id": "ai",
@@ -33,20 +33,20 @@
       "count": 20
     },
     {
+      "id": "stablecoin",
+      "name": "Stablecoin",
+      "type": "topic",
+      "icon": "",
+      "count": 6
+    },
+    {
       "id": "eth",
       "symbol": "ETH",
       "name": "Ethereum",
       "type": "crypto",
       "path": "tickers/eth.json",
       "icon": "https://assets.coincap.io/assets/icons/eth@2x.png",
-      "count": 6
-    },
-    {
-      "id": "stablecoin",
-      "name": "Stablecoin",
-      "type": "topic",
-      "icon": "",
-      "count": 6
+      "count": 5
     },
     {
       "id": "anthropic",
@@ -64,7 +64,7 @@
       "type": "crypto",
       "path": "tickers/sol.json",
       "icon": "https://assets.coincap.io/assets/icons/sol@2x.png",
-      "count": 5
+      "count": 4
     },
     {
       "id": "googl",
@@ -82,15 +82,6 @@
       "type": "company",
       "path": "tickers/gemini.json",
       "icon": "",
-      "count": 3
-    },
-    {
-      "id": "doge",
-      "symbol": "DOGE",
-      "name": "Dogecoin",
-      "type": "crypto",
-      "path": "tickers/doge.json",
-      "icon": "https://assets.coincap.io/assets/icons/doge@2x.png",
       "count": 3
     },
     {
@@ -119,10 +110,12 @@
       "count": 2
     },
     {
-      "id": "etf",
-      "name": "ETF",
-      "type": "topic",
-      "icon": "",
+      "id": "doge",
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "type": "crypto",
+      "path": "tickers/doge.json",
+      "icon": "https://assets.coincap.io/assets/icons/doge@2x.png",
       "count": 2
     },
     {
@@ -151,6 +144,13 @@
     {
       "id": "web3",
       "name": "Web3",
+      "type": "topic",
+      "icon": "",
+      "count": 1
+    },
+    {
+      "id": "etf",
+      "name": "ETF",
       "type": "topic",
       "icon": "",
       "count": 1

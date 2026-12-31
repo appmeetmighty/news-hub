@@ -1,16 +1,7 @@
 {
-  "updated_at": "2026-12-31T07:15:52.514Z",
+  "updated_at": "2026-12-31T07:31:01.561Z",
   "total": 28,
   "entities": [
-    {
-      "id": "btc",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "type": "crypto",
-      "path": "tickers/btc.json",
-      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
-      "count": 25
-    },
     {
       "id": "crypto",
       "name": "Crypto",
@@ -24,6 +15,15 @@
       "type": "topic",
       "icon": "",
       "count": 25
+    },
+    {
+      "id": "btc",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "type": "crypto",
+      "path": "tickers/btc.json",
+      "icon": "https://assets.coincap.io/assets/icons/btc@2x.png",
+      "count": 24
     },
     {
       "id": "ai",
@@ -110,15 +110,6 @@
       "count": 2
     },
     {
-      "id": "gold",
-      "symbol": "GOLD",
-      "name": "Gold",
-      "type": "commodity",
-      "path": "tickers/gold.json",
-      "icon": "",
-      "count": 2
-    },
-    {
       "id": "meta",
       "symbol": "META",
       "name": "Meta",
@@ -188,6 +179,15 @@
       "id": "web3",
       "name": "Web3",
       "type": "topic",
+      "icon": "",
+      "count": 1
+    },
+    {
+      "id": "gold",
+      "symbol": "GOLD",
+      "name": "Gold",
+      "type": "commodity",
+      "path": "tickers/gold.json",
       "icon": "",
       "count": 1
     },

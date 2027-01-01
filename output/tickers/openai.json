@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:45:52.568Z",
+  "updated_at": "2027-01-01T13:01:18.655Z",
   "id": "openai",
   "symbol": "OPENAI",
   "name": "OpenAI",
@@ -7,13 +7,13 @@
   "total": 1,
   "articles": [
     {
-      "id": "e6b72a7318550a65a8a16b4ab108ad18",
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "description": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "id": "4850abc4365765b42a9f91a56e7be1de",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
       "reading_time_minutes": 1,
       "breaking_score": 0,
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
       "source": {
         "id": "cnbc",
         "name": "CNBC",
@@ -23,12 +23,20 @@
       "category": "stocks",
       "entities": [
         {
-          "id": "nvda",
-          "symbol": "NVDA",
-          "name": "NVIDIA",
+          "id": "meta",
+          "symbol": "META",
+          "name": "Meta",
           "type": "company",
-          "path": "tickers/nvda.json",
-          "icon": "https://logo.clearbit.com/nvidia.com"
+          "path": "tickers/meta.json",
+          "icon": "https://logo.clearbit.com/meta.com"
+        },
+        {
+          "id": "googl",
+          "symbol": "GOOGL",
+          "name": "Google",
+          "type": "company",
+          "path": "tickers/googl.json",
+          "icon": "https://logo.clearbit.com/google.com"
         },
         {
           "id": "openai",
@@ -37,14 +45,28 @@
           "type": "company",
           "path": "tickers/openai.json",
           "icon": ""
+        },
+        {
+          "id": "anthropic",
+          "symbol": "ANTHROPIC",
+          "name": "Anthropic",
+          "type": "company",
+          "path": "tickers/anthropic.json",
+          "icon": ""
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "type": "topic",
+          "icon": ""
         }
       ],
-      "published_at": "2026-12-30T13:33:31.000Z",
+      "published_at": "2027-01-01T11:00:01.000Z",
       "related": [
         {
-          "id": "2f6d8490d2d5745de27052bd9c65b9da",
-          "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-          "image": "https://image.cnbcfm.com/api/v1/image/107099481-1659689318796-gettyimages-1234739536-porzycki-internet210817_nppzM.jpeg?v=1752678714&w=1920&h=1080",
+          "id": "2559ae9680ae5b8778fd009c77c68d9b",
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "image": "https://image.cnbcfm.com/api/v1/image/108338700-1784743358981-gettyimages-2276601971-GOOGLE_IO.jpeg?v=1784743385&w=1920&h=1080",
           "source": {
             "id": "cnbc",
             "name": "CNBC",
@@ -52,77 +74,77 @@
             "icon": "https://logo.clearbit.com/cnbc.com"
           },
           "category": "stocks",
-          "published_at": "2026-12-31T03:26:20.000Z",
+          "published_at": "2026-12-30T18:24:15.000Z",
           "reading_time_minutes": 1,
-          "breaking_score": 90,
-          "path": "articles/2f6d8490d2d5745de27052bd9c65b9da.json"
+          "breaking_score": 15,
+          "path": "articles/2559ae9680ae5b8778fd009c77c68d9b.json"
         },
         {
-          "id": "246c16624d43e333ea0eda8d4852e7cd",
-          "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-          "image": "https://image.cnbcfm.com/api/v1/image/108369309-1790685904761-gettyimages-2297099853-US_DIESEL.jpeg?v=1790685980&w=1920&h=1080",
+          "id": "742ac057bb3a6e60fc37f765a058fcb1",
+          "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-31T20:07:56.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-29T17:30:20.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/246c16624d43e333ea0eda8d4852e7cd.json"
+          "path": "articles/742ac057bb3a6e60fc37f765a058fcb1.json"
         },
         {
-          "id": "92108b0703dc3b77a64daa331224b89a",
-          "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-          "image": "https://image.cnbcfm.com/api/v1/image/108363239-1789497350920-gettyimages-2294936463-DREAMFORCE_2026.jpeg?v=1795450780&w=1920&h=1080",
+          "id": "982fbfec4ddc407434a27ebbd21f867e",
+          "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-google-3-gID_7.png@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-31T19:29:07.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-28T22:12:01.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/92108b0703dc3b77a64daa331224b89a.json"
+          "path": "articles/982fbfec4ddc407434a27ebbd21f867e.json"
         },
         {
-          "id": "b7bf623b2b667e098e307e986a99a7d7",
-          "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-          "image": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
+          "id": "a8c8660ff9ebcc2e1bcd0b85bb332b24",
+          "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-31T19:21:31.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-28T18:56:30.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/b7bf623b2b667e098e307e986a99a7d7.json"
+          "path": "articles/a8c8660ff9ebcc2e1bcd0b85bb332b24.json"
         },
         {
-          "id": "3f8bf747d2c88ea64115495d00c05c1c",
-          "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-          "image": "https://image.cnbcfm.com/api/v1/image/108317066-1780605174833-gettyimages-2279864315-dji_20260604142551_0391_d_jnno5jik.jpeg?v=1780605378&w=1920&h=1080",
+          "id": "0c482d9b4dcde625762b0dc9871a70e7",
+          "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+          "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/08/meta-logo-decrypt-style-02-gID_7.jpg@png",
           "source": {
-            "id": "cnbc",
-            "name": "CNBC",
-            "website": "https://www.cnbc.com",
-            "icon": "https://logo.clearbit.com/cnbc.com"
+            "id": "decrypt",
+            "name": "Decrypt",
+            "website": "https://decrypt.co",
+            "icon": "https://logo.clearbit.com/decrypt.co"
           },
-          "category": "stocks",
-          "published_at": "2026-12-31T18:06:35.000Z",
+          "category": "crypto",
+          "published_at": "2026-12-30T20:56:52.000Z",
           "reading_time_minutes": 1,
           "breaking_score": 0,
-          "path": "articles/3f8bf747d2c88ea64115495d00c05c1c.json"
+          "path": "articles/0c482d9b4dcde625762b0dc9871a70e7.json"
         }
       ],
-      "path": "articles/e6b72a7318550a65a8a16b4ab108ad18.json"
+      "path": "articles/4850abc4365765b42a9f91a56e7be1de.json"
     }
   ]
 }
